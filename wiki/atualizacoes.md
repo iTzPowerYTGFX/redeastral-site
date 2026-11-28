@@ -6,6 +6,22 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.14.1 — Chat de voz e bigorna mais barata
+
+*29/11/2026*
+
+**Chat de voz por proximidade**
+- Agora dá para **falar** com quem está perto de você no jogo, no **Java** e no **Bedrock**.
+- **Bedrock**: use `/voice`, pegue o código e conecte pelo navegador. **Java**: instale o mod **Simple Voice Chat** (ou use o `/voice` também).
+- Passo a passo completo em [Chat de voz](voicechat.md).
+
+**Bigorna**
+- Consertar com o **material** do item (barra de netherite, diamante, barra de ferro...) custa só **1 nível por material** usado (+1 se renomear junto).
+- O conserto com material **não fica mais caro** a cada uso, e itens com **"Caro demais!"** voltam a poder ser consertados.
+
+**Tanques**
+- Corrigidos os modelos do **T-90A**, **TOS-1A** e **Humvee** no Java (partes gigantes e fora do lugar).
+
 ## v1.14.0 — Tanques novos, armadura que ataca sozinha e limpeza total
 
 *28/11/2026*

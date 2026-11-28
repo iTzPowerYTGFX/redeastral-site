@@ -710,6 +710,8 @@ Livro em cima de outro livro funciona igual (II + II = III), com a mesma regra d
 
 A **bigorna** não aceita mais os livros novos. Ela continua para consertar, renomear e para livros normais do Minecraft.
 
+Consertar com o **material** do item (barra de netherite, diamante, barra de ferro...) custa só **1 nível por material** usado (+1 se renomear) e **não fica mais caro** a cada conserto.
+
 ## Bigorna (livros normais)
 
 Na bigorna só juntam os encantamentos **normais do Minecraft**. Se o item ou livro da direita tiver encantamento do servidor, a bigorna não dá resultado (use o arrastar).
