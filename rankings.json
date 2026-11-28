@@ -1,13 +1,13 @@
 {
-  "atualizado": "2026-11-28T18:09:18Z",
+  "atualizado": "2026-11-28T18:18:58Z",
   "mes": {"id": "2026-11", "nome": "Novembro de 2026", "inicio": "2026-11-01T03:00:00Z", "fim": "2026-12-01T03:00:00Z", "premios": true},
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 28501},
+      {"nome": "DullLucasdeolro", "valor": 28508},
       {"nome": "TagaYato_", "valor": 22606},
       {"nome": "_MitKan22", "valor": 20519},
-      {"nome": "_Flos7304", "valor": 15385},
+      {"nome": "_Flos7304", "valor": 15393},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7399},
       {"nome": "_Jpzin001", "valor": 5794},
@@ -16,8 +16,8 @@
       {"nome": "_Maya06908", "valor": 3464}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 15494},
-      {"nome": "_Flos7304", "valor": 14000},
+      {"nome": "DullLucasdeolro", "valor": 15501},
+      {"nome": "_Flos7304", "valor": 14008},
       {"nome": "TagaYato_", "valor": 10677},
       {"nome": "_MitKan22", "valor": 9455},
       {"nome": "_Jpzin001", "valor": 4551},
@@ -50,7 +50,7 @@
       {"nome": "_Foxyismyname553", "valor": 163780.28},
       {"nome": "_M_na_voz", "valor": 139617.83},
       {"nome": "_TioDoPave9665", "valor": 72314.89},
-      {"nome": "_Flos7304", "valor": 57255.66},
+      {"nome": "_Flos7304", "valor": 47117.10},
       {"nome": "_Dxvi779974", "valor": 41950}
      ],
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
@@ -58,7 +58,7 @@
      "jogadores": [
       {"nome": "_MitKan22", "valor": 719.09, "texto": "Rank 719"},
       {"nome": "_Jpzin001", "valor": 600.01, "texto": "Rank 600"},
-      {"nome": "DullLucasdeolro", "valor": 392.01, "texto": "Rank 392"},
+      {"nome": "DullLucasdeolro", "valor": 392.02, "texto": "Rank 392"},
       {"nome": "TagaYato_", "valor": 332.02, "texto": "Rank 332"},
       {"nome": "_Flos7304", "valor": 156.00, "texto": "Rank 156"},
       {"nome": "_Kroven_1611", "valor": 101.00, "texto": "Rank 101"},
@@ -333,12 +333,12 @@
     {"id": "hab-alquimia", "titulo": "Alquimia", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
       {"nome": "_Flos7304", "valor": 200},
-      {"nome": "DullLucasdeolro", "valor": 146},
+      {"nome": "DullLucasdeolro", "valor": 148},
       {"nome": "_MitKan22", "valor": 100}
      ],
      "mes": [
       {"nome": "_Flos7304", "valor": 200},
-      {"nome": "DullLucasdeolro", "valor": 146}
+      {"nome": "DullLucasdeolro", "valor": 148}
      ],
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
     {"id": "hab-encantamento", "titulo": "Encantamento", "formato": "nivel", "grupo": "Habilidades",
@@ -415,7 +415,7 @@
       {"nome": "_MitKan22", "valor": 237297},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11531},
-      {"nome": "_Flos7304", "valor": 5307},
+      {"nome": "_Flos7304", "valor": 5308},
       {"nome": "Shen_Kaizhang", "valor": 4402},
       {"nome": "_Afton2460", "valor": 3807},
       {"nome": "_Sayko_ax", "valor": 3688}
@@ -426,7 +426,7 @@
       {"nome": "TagaYato_", "valor": 262690},
       {"nome": "_MitKan22", "valor": 215641},
       {"nome": "_Kroven_1611", "valor": 10754},
-      {"nome": "_Flos7304", "valor": 5297},
+      {"nome": "_Flos7304", "valor": 5298},
       {"nome": "_Sayko_ax", "valor": 2393},
       {"nome": "_Maya06908", "valor": 412},
       {"nome": "_Foxyismyname553", "valor": 293},
