@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28T18:50:22Z",
+  "atualizado": "2026-11-28T18:59:17Z",
   "mes": {"id": "2026-11", "nome": "Novembro de 2026", "inicio": "2026-11-01T03:00:00Z", "fim": "2026-12-01T03:00:00Z", "premios": true},
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
@@ -7,7 +7,7 @@
       {"nome": "DullLucasdeolro", "valor": 28530},
       {"nome": "TagaYato_", "valor": 22606},
       {"nome": "_MitKan22", "valor": 20519},
-      {"nome": "_Flos7304", "valor": 15416},
+      {"nome": "_Flos7304", "valor": 15426},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7399},
       {"nome": "_Jpzin001", "valor": 5794},
@@ -17,7 +17,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 15523},
-      {"nome": "_Flos7304", "valor": 14031},
+      {"nome": "_Flos7304", "valor": 14041},
       {"nome": "TagaYato_", "valor": 10677},
       {"nome": "_MitKan22", "valor": 9455},
       {"nome": "_Jpzin001", "valor": 4551},
@@ -415,7 +415,7 @@
       {"nome": "_MitKan22", "valor": 237297},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11531},
-      {"nome": "_Flos7304", "valor": 5309},
+      {"nome": "_Flos7304", "valor": 5316},
       {"nome": "Shen_Kaizhang", "valor": 4402},
       {"nome": "_Afton2460", "valor": 3807},
       {"nome": "_Sayko_ax", "valor": 3688}
@@ -426,7 +426,7 @@
       {"nome": "TagaYato_", "valor": 262690},
       {"nome": "_MitKan22", "valor": 215641},
       {"nome": "_Kroven_1611", "valor": 10754},
-      {"nome": "_Flos7304", "valor": 5299},
+      {"nome": "_Flos7304", "valor": 5306},
       {"nome": "_Sayko_ax", "valor": 2393},
       {"nome": "_Maya06908", "valor": 412},
       {"nome": "_Foxyismyname553", "valor": 293},
