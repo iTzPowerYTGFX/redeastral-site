@@ -908,14 +908,15 @@ function showPage(p) {
     }, { once: true });
   });
 }
-/* <!-- recolher --> logo acima de um "## Título": a seção vira um bloco com botão Mostrar/Esconder (só na página pública) */
+/* <!-- recolher --> logo acima de um "## Título": a seção vira um bloco com botão Mostrar/Esconder (só na página pública).
+   <!-- recolher aberto -->: igual, mas já começa aberto. Dentro dele, cada "### Subtítulo" vira um botão (aba). */
 function recolher(art, src) {
-  if (!art || !/<!--\s*recolher\s*-->/i.test(src)) return;
-  const L = src.replace(/\r/g, "").split("\n"), marca = new Set();
-  L.forEach((l, k) => { if (/^\s*<!--\s*recolher\s*-->\s*$/i.test(l)) { let j = k + 1; while (j < L.length && !L[j].trim()) j++; marca.add(j); } });
+  if (!art || !/<!--\s*recolher(\s+aberto)?\s*-->/i.test(src)) return;
+  const L = src.replace(/\r/g, "").split("\n"), marca = new Map();
+  L.forEach((l, k) => { const mr = l.match(/^\s*<!--\s*recolher(\s+aberto)?\s*-->\s*$/i); if (mr) { let j = k + 1; while (j < L.length && !L[j].trim()) j++; marca.set(j, !!mr[1]); } });
   [...art.querySelectorAll(":scope > h2[data-line]")].filter(h => marca.has(+h.dataset.line)).forEach(h => {
     const d = document.createElement("details"), sm = document.createElement("summary"), corpo = document.createElement("div");
-    d.className = "recolhe"; corpo.className = "recolhe-corpo";
+    d.className = "recolhe"; corpo.className = "recolhe-corpo"; d.open = marca.get(+h.dataset.line);
     let n = h.nextElementSibling;
     while (n && !/^H[12]$/.test(n.tagName) && !n.classList.contains("divisor")) { const prox = n.nextElementSibling; corpo.appendChild(n); n = prox; }
     const qtd = corpo.querySelectorAll("tbody tr, :scope > ul > li").length;
