@@ -6,7 +6,7 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
-## v1.14.1 — Chat de voz e bigorna mais barata
+## v1.14.5 — Chat de voz e bigorna mais barata
 
 *29/11/2026*
 
