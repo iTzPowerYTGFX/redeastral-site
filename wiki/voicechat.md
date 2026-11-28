@@ -53,6 +53,20 @@ Você só faz o código de novo se trocar de celular, trocar de navegador ou lim
 
 > Atenção: a página do navegador **tem que ficar aberta** enquanto você joga. No celular, não feche o navegador. Fechou, a voz cai.
 
+### App para Android (opcional)
+
+No Android dá para usar um **app** no lugar do navegador. A vantagem: não precisa deixar o navegador aberto.
+
+**[Baixar o app Bedrock Simple Voice (APK para Android)](https://voice.byterider.xyz/downloads/BedrockSimpleVoice-Android.apk)**
+
+1. Toque no link acima e baixe o arquivo **.apk**.
+2. Abra o arquivo baixado. Se o Android avisar, permita **instalar apps desta fonte** (o app não está na Play Store).
+3. Abra o app e conecte com o **código** do `/voice` (ou leia o QR code).
+
+- Precisa de **Android 8.0** ou mais novo.
+- **iPhone e iPad** não têm app: use o navegador (passo 3 acima).
+- Se a voz cair com a tela apagada, tire o app da **economia de bateria** nas configurações do celular.
+
 ### Botões do menu
 
 - **Connect device**: gera o código para ligar um aparelho.
