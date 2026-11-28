@@ -61,11 +61,15 @@ No Android dá para usar um **app** no lugar do navegador. A vantagem: não prec
 
 1. Toque no link acima e baixe o arquivo **.apk**.
 2. Abra o arquivo baixado. Se o Android avisar, permita **instalar apps desta fonte** (o app não está na Play Store).
-3. Abra o app e conecte com o **código** do `/voice` (ou leia o QR code).
+3. Ao abrir o app pela primeira vez, ele pede **3 permissões**. Aceite as três:
+   - **Sobreposição a outros apps** (ou "Exibir sobre outros apps"): deixa o app funcionando por cima do Minecraft enquanto você joga.
+   - **Microfone**: sem ela ninguém te ouve.
+   - **Ignorar otimização de bateria**: impede o Android de fechar o app quando você está no jogo ou com a tela apagada.
+4. Conecte com o **código** do `/voice` (ou leia o QR code).
 
 - Precisa de **Android 8.0** ou mais novo.
 - **iPhone e iPad** não têm app: use o navegador (passo 3 acima).
-- Se a voz cair com a tela apagada, tire o app da **economia de bateria** nas configurações do celular.
+- Recusou alguma permissão sem querer? Vá em **Configurações do celular → Apps → Bedrock Simple Voice → Permissões** e ative de novo.
 
 ### Botões do menu
 
