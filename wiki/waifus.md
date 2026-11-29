@@ -145,6 +145,8 @@ Sempre tem até **3 personagens do servidor** à venda (trocam de tempos em temp
 
 Vender: botão **Vender uma personagem**, escolha e digite o preço (no Bedrock aparece um campo).
 
+Preço: pode usar **20k**, **1.5m** ou **1,5m** (= 1.500.000), ou o número inteiro (**20.000**).
+
 Preço mínimo: **15.000** (comum) e **30.000** (rara).
 
 O equipamento, os boosts e o baú dela voltam para você antes de anunciar. Você recebe as moedas mesmo offline.

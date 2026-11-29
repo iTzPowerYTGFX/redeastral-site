@@ -2,7 +2,7 @@
 
 Mochilas da Bolsa à Netherite, com páginas e melhorias.
 
-<!-- busca: astralmochilas, mochila, bolsa, melhorias, upgrades -->
+<!-- busca: astralmochilas, mochila, bolsa, melhorias, upgrades, cadeado, protegida, dropável, dropavel, perdi mochila, mochila sumiu -->
 <!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
 
 ## Como funciona
@@ -16,7 +16,30 @@ Também dá para abrir a que está na mão com `/mochila`.
 
 Não dá para guardar uma mochila dentro de outra.
 
-- **Ao morrer, suas mochilas não caem no chão**: elas voltam para você quando renasce, com tudo dentro.
+- **Ao morrer, suas mochilas protegidas não caem no chão**: elas voltam para você quando renasce, com tudo dentro.
+
+## Protegida ou dropável (cadeado)
+
+Cada mochila tem um **cadeado** no menu de melhorias (**agache + clique direito** com ela). Ele fica no **canto de cima, à direita**. Clique para trocar entre os dois modos:
+
+| Modo | Jogar fora (Q ou arrastar) | Ao morrer sem keepInventory |
+|---|---|---|
+| 🔒 **Protegida** (padrão) | Não deixa: nada de cair sem querer | **Volta com você** quando renasce |
+| 🔓 **Dropável** | Pode (por exemplo, para dar a um amigo) | **Cai no chão** |
+
+A descrição da mochila mostra em qual modo ela está.
+
+> Dica: quer dar a mochila para alguém? Deixe ela **dropável**, jogue para a pessoa e peça para ela **proteger** de novo.
+
+## Mochila no chão não some
+
+Se uma mochila estiver no chão (você jogou fora ou ela caiu ao morrer):
+
+- **Não some** com o tempo e a **limpeza** do servidor não apaga.
+- **Não queima** (lava e fogo) e **não quebra** (cacto e explosão).
+- **Brilha**, para ficar fácil de achar.
+- Se cair no **void** ou ficar na **lava**, ela **volta para o dono** (direto no inventário).
+- Inventário cheio ou dono offline? Ela fica guardada e chega **quando abrir espaço** ou **quando o dono entrar** no servidor.
 
 ## Os 7 níveis
 

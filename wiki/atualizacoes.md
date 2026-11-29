@@ -6,6 +6,22 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.14.6 — Mochilas que não somem e mercado de waifus no Bedrock
+
+*29/11/2026*
+
+**Mochilas**
+- Novo **cadeado** no menu de melhorias (agache + clique direito com a mochila, canto de cima à direita):
+  - 🔒 **Protegida** (padrão): não dá para jogar fora sem querer e ela **volta com você** ao morrer.
+  - 🔓 **Dropável**: pode jogar fora (para dar a um amigo) e **cai no chão** se você morrer em mundo sem keepInventory.
+- Mochila no chão **não some mais**: não queima, não quebra, brilha e a limpeza não apaga.
+- Caiu no **void** ou na **lava**? Ela **volta para o dono**. Inventário cheio ou offline: chega quando abrir espaço ou quando entrar.
+- Detalhes em [Mochilas](mochilas.md).
+
+**Waifus**
+- Corrigido: no **Bedrock** não dava para **vender** personagens no Mercado (a venda sempre era cancelada). Agora funciona igual ao Java.
+- Corrigido: o preço **1.5m** virava 15.000.000. Agora **1.5m** ou **1,5m** = 1.500.000 (Java e Bedrock).
+
 ## v1.14.5 — Chat de voz e bigorna mais barata
 
 *29/11/2026*
