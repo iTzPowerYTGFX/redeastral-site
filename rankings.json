@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-11-29T01:01:56Z",
+  "atualizado": "2026-11-29T01:31:56Z",
   "mes": {"id": "2026-11", "nome": "Novembro de 2026", "inicio": "2026-11-01T03:00:00Z", "fim": "2026-12-01T03:00:00Z", "premios": true},
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 28749},
+      {"nome": "DullLucasdeolro", "valor": 28781},
       {"nome": "TagaYato_", "valor": 22606},
       {"nome": "_MitKan22", "valor": 20608},
       {"nome": "_Flos7304", "valor": 15456},
@@ -16,7 +16,7 @@
       {"nome": "_Maya06908", "valor": 3464}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 15742},
+      {"nome": "DullLucasdeolro", "valor": 15774},
       {"nome": "_Flos7304", "valor": 14071},
       {"nome": "TagaYato_", "valor": 10677},
       {"nome": "_MitKan22", "valor": 9544},
@@ -30,7 +30,7 @@
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 61117167.74},
+      {"nome": "DullLucasdeolro", "valor": 61221875.55},
       {"nome": "TagaYato_", "valor": 22837625.57},
       {"nome": "_Afton2460", "valor": 4586998.82},
       {"nome": "_Jpzin001", "valor": 3584151.74},
@@ -42,14 +42,14 @@
       {"nome": "_Sayko_ax", "valor": 550317.65}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 52783034.11},
+      {"nome": "DullLucasdeolro", "valor": 52887741.92},
       {"nome": "TagaYato_", "valor": 14086645.94},
       {"nome": "_Jpzin001", "valor": 3480129.37},
       {"nome": "_Sayko_ax", "valor": 264268.32},
       {"nome": "_MitKan22", "valor": 166587.03},
       {"nome": "_Foxyismyname553", "valor": 163780.28},
       {"nome": "_M_na_voz", "valor": 143617.83},
-      {"nome": "_TioDoPave9665", "valor": 129872.35},
+      {"nome": "_TioDoPave9665", "valor": 131084.99},
       {"nome": "_Flos7304", "valor": 47117.10},
       {"nome": "_Dxvi779974", "valor": 41950}
      ],
@@ -409,7 +409,7 @@
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
     {"id": "mobs", "titulo": "Abates de mobs", "formato": "numero",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 2117498},
+      {"nome": "DullLucasdeolro", "valor": 2121244},
       {"nome": "TagaYato_", "valor": 313563},
       {"nome": "_Jpzin001", "valor": 289467},
       {"nome": "_MitKan22", "valor": 239160},
@@ -421,7 +421,7 @@
       {"nome": "_Sayko_ax", "valor": 3712}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 1957764},
+      {"nome": "DullLucasdeolro", "valor": 1961510},
       {"nome": "_Jpzin001", "valor": 283867},
       {"nome": "TagaYato_", "valor": 262690},
       {"nome": "_MitKan22", "valor": 217504},
@@ -430,7 +430,7 @@
       {"nome": "_Sayko_ax", "valor": 2417},
       {"nome": "_Maya06908", "valor": 412},
       {"nome": "_Foxyismyname553", "valor": 293},
-      {"nome": "_TioDoPave9665", "valor": 43}
+      {"nome": "_TioDoPave9665", "valor": 44}
      ],
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "pvp", "titulo": "Abates de jogadores", "formato": "numero",
@@ -481,7 +481,7 @@
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "guildas", "titulo": "Guildas", "formato": "nivel", "descricao": "Guildas pelo nível (AstralGuildas). No mês: níveis que a guilda subiu; cada membro recebe o prêmio.", "cabecas": false,
      "jogadores": [
-      {"nome": "_Alcateia_", "valor": 213.15, "texto": "Nv. 213 · 7 membros"},
+      {"nome": "_Alcateia_", "valor": 213.18, "texto": "Nv. 213 · 7 membros"},
       {"nome": "cyber_doom", "valor": 107.00, "texto": "Nv. 107 · 7 membros"},
       {"nome": "astrals", "valor": 7.00, "texto": "Nv. 7 · 1 membro"},
       {"nome": "TropaDoCalvo", "valor": 7.00, "texto": "Nv. 7 · 2 membros"},
