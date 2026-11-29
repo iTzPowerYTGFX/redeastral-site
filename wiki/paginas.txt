@@ -7,6 +7,10 @@
 Novidades
 atualizacoes.md
 
+Mini Games
+minigames.md
+battle-royale.md
+
 eventos
 arena-astral.md
 consequencia-abominacao-suprema.md

@@ -6,6 +6,17 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.15.0 — Novo minigame: Battle Royale
+
+*29/11/2026*
+
+**Battle Royale** (nova categoria [Mini Games](minigames.md))
+- Até **30 jogadores** saltam do **avião** no mapa **Erangel** e lutam até sobrar um. Entre com `/br entrar` ou pelo **NPC** do lobby.
+- **Planador** na descida, **zona roxa** que fecha em 6 fases, baús com armas e **Supply Drops** dentro da zona.
+- **24 trampolins** pela ilha e **6 garagens** com **T-90A**, **Humvee** e **TOS-1A** protegidas por soldados.
+- Você entra com o **inventário vazio** e recebe **tudo de volta** ao sair. Partida justa: skills, atributos, auras, pets e waifus ficam desligados lá dentro.
+- Estatísticas e ranking: `/br stats` e `/br top`. Tudo em [Battle Royale](battle-royale.md).
+
 ## v1.14.6 — Mochilas que não somem e mercado de waifus no Bedrock
 
 *29/11/2026*
