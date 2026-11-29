@@ -11,6 +11,10 @@ Mini Games
 minigames.md
 battle-royale.md
 
+Lobby
+lobby.md
+base-de-treinamento.md
+
 eventos
 arena-astral.md
 consequencia-abominacao-suprema.md

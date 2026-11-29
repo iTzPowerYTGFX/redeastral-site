@@ -6,6 +6,32 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.16.0 — SkyWars, Duelo 1v1 e Base de Treinamento
+
+*30/11/2026*
+
+**SkyWars** (novo minigame)
+- Cada um nasce numa **ilha flutuante** com baús, preso numa **jaula** que abre depois da contagem. Pegue os itens, construa pontes e derrube todo mundo no **void**.
+- Modos: **Solo**, **Duplas**, **Trios**, **Squad** e **Times 10v10**. Entre com `/sw` ou pelo **NPC do SkyWars** no lobby.
+- Ilha do meio com os **melhores baús**, baús que **reabastecem** durante a partida e borda que fecha no final.
+- Jogue com amigos: `/sw convidar <nick>` e `/sw aceitar`. Estatísticas: `/sw stats` e `/sw top`.
+
+**Duelo 1v1** (novo minigame)
+- Fale com o **gladiador** no lobby ou use `/duelo` (ou `/x1`). Quando outro jogador entrar, os dois vão para uma **arena**.
+- Vocês têm **30 segundos** para escolher um dos **5 kits equilibrados**: **Cavaleiro**, **Arqueiro**, **Berserker**, **Alquimista** e **Ninja**.
+- Desafie alguém direto: `/duelo desafiar <nick>`. Ranking: `/duelo stats` e `/duelo top`. A cada 5 vitórias seguidas o servidor inteiro fica sabendo.
+
+**Base de Treinamento** (novo no lobby)
+- **Saco de pancada**, **boneco lutador** que revida e **alvos de tiro**. São imortais, mostram o **dano subindo** e dão **XP de skill**.
+- No alvo, a barra mostra se pegou **na mosca** e de quantos blocos você atirou. Tudo em [Base de Treinamento](base-de-treinamento.md).
+
+**Minigames**
+- Em todos os minigames você entra com o **inventário vazio** e recebe **tudo de volta** no fim.
+- **Partida justa**: no Battle Royale, SkyWars e Duelo, **skills, atributos, auras, pets, waifus e encantamentos novos** ficam desligados (os encantamentos normais do Minecraft continuam).
+
+**Discord**
+- O canal **📊・status** agora fica **laranja** quando o servidor entra em **manutenção**.
+
 ## v1.15.0 — Novo minigame: Battle Royale
 
 *29/11/2026*
