@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-11-29T05:42:20Z",
+  "atualizado": "2026-11-29T06:02:03Z",
   "mes": {"id": "2026-11", "nome": "Novembro de 2026", "inicio": "2026-11-01T03:00:00Z", "fim": "2026-12-01T03:00:00Z", "premios": true},
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 29021},
-      {"nome": "TagaYato_", "valor": 22837},
-      {"nome": "_MitKan22", "valor": 20694},
+      {"nome": "DullLucasdeolro", "valor": 29040},
+      {"nome": "TagaYato_", "valor": 22856},
+      {"nome": "_MitKan22", "valor": 20712},
       {"nome": "_Flos7304", "valor": 15456},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7401},
@@ -16,10 +16,10 @@
       {"nome": "_Maya06908", "valor": 3464}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 16014},
+      {"nome": "DullLucasdeolro", "valor": 16033},
       {"nome": "_Flos7304", "valor": 14071},
-      {"nome": "TagaYato_", "valor": 10908},
-      {"nome": "_MitKan22", "valor": 9630},
+      {"nome": "TagaYato_", "valor": 10927},
+      {"nome": "_MitKan22", "valor": 9648},
       {"nome": "_Jpzin001", "valor": 4580},
       {"nome": "_M_na_voz", "valor": 1854},
       {"nome": "_TagaYato5234", "valor": 1677},
@@ -30,8 +30,8 @@
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 66896925.87},
-      {"nome": "TagaYato_", "valor": 18967265.16},
+      {"nome": "DullLucasdeolro", "valor": 66915878.11},
+      {"nome": "TagaYato_", "valor": 18967319.40},
       {"nome": "_Afton2460", "valor": 4586998.82},
       {"nome": "_Jpzin001", "valor": 3588217.61},
       {"nome": "_OsiBloodMoon", "valor": 3534609.64},
@@ -42,8 +42,8 @@
       {"nome": "_Sayko_ax", "valor": 550317.65}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 58562792.24},
-      {"nome": "TagaYato_", "valor": 10216285.53},
+      {"nome": "DullLucasdeolro", "valor": 58581744.48},
+      {"nome": "TagaYato_", "valor": 10216339.77},
       {"nome": "_Jpzin001", "valor": 3484195.24},
       {"nome": "_Sayko_ax", "valor": 264268.32},
       {"nome": "_TioDoPave9665", "valor": 166779.70},
@@ -257,14 +257,14 @@
       {"nome": "_Jpzin001", "valor": 201},
       {"nome": "TagaYato_", "valor": 81},
       {"nome": "_MitKan22", "valor": 80},
-      {"nome": "DullLucasdeolro", "valor": 54},
+      {"nome": "DullLucasdeolro", "valor": 68},
       {"nome": "_Maya06908", "valor": 13},
       {"nome": "_Sayko_ax", "valor": 3}
      ],
      "mes": [
       {"nome": "_Jpzin001", "valor": 101},
       {"nome": "_MitKan22", "valor": 73},
-      {"nome": "DullLucasdeolro", "valor": 29},
+      {"nome": "DullLucasdeolro", "valor": 43},
       {"nome": "TagaYato_", "valor": 3}
      ],
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
@@ -413,8 +413,8 @@
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
     {"id": "mobs", "titulo": "Abates de mobs", "formato": "numero",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 2138768},
-      {"nome": "TagaYato_", "valor": 313952},
+      {"nome": "DullLucasdeolro", "valor": 2139312},
+      {"nome": "TagaYato_", "valor": 313953},
       {"nome": "_Jpzin001", "valor": 289793},
       {"nome": "_MitKan22", "valor": 244149},
       {"nome": "_Heisenberg22194", "valor": 33174},
@@ -425,9 +425,9 @@
       {"nome": "_Sayko_ax", "valor": 3712}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 1979034},
+      {"nome": "DullLucasdeolro", "valor": 1979578},
       {"nome": "_Jpzin001", "valor": 284193},
-      {"nome": "TagaYato_", "valor": 263079},
+      {"nome": "TagaYato_", "valor": 263080},
       {"nome": "_MitKan22", "valor": 222493},
       {"nome": "_Kroven_1611", "valor": 10754},
       {"nome": "_Flos7304", "valor": 5311},
