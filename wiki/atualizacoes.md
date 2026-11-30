@@ -11,10 +11,11 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 *30/11/2026*
 
 **Capture a Bandeira** (novo minigame, com armas)
-- Invada a **base inimiga**, roube a **bandeira** e leve até a sua. Vence quem fizer **5 capturas** ou quem tiver mais em **15 minutos**.
+- **Nenhuma base começa com bandeira**: elas aparecem no **centro do mapa** (em cima da torre do meio). Pegue e leve até a **sua base**, onde ela fica guardada.
+- Base com bandeira guardada pode ser **roubada**: invada a base inimiga, pegue uma e leve para a sua. Vence quem juntar **5 bandeiras** na base ou quem tiver mais em **15 minutos**.
 - Modos: **Times** (1v1 até 5v5, os times se montam sozinhos), **Alianças** (2 contra 2 equipes), **Todos contra todos** (até 8 equipes) e **Esquadrões de 4**.
-- **Treino**: só você contra uma equipe de **bots armados** que atiram, defendem a base e tentam roubar a sua bandeira.
-- Mapa próprio de **900 x 900** com 8 bases coloridas, fortaleza no centro, **tanques** protegidos por guardas, **baús** e **supply drops** caindo do céu.
+- **Treino**: só você contra uma equipe de **bots armados** que atiram, defendem a base, disputam a bandeira do centro e roubam as da sua base.
+- Mapa próprio de **900 x 900** com 8 bases coloridas, fortaleza no centro, **tanques** protegidos por guardas, **baús** e **supply drops** caindo do céu. Tiro de arma machuca tanque e a vida dele aparece na tela.
 - Todos nascem com **armadura da cor da equipe** (defesa de netherite) e uma **pistola**. Morreu? Volta em **20 segundos**. A **Minigun** aparece, mas é **raríssima** e quebra depois de **2 pentes**.
 - Entre com `/bandeira` (ou `/ctf`) ou pelo **NPC da Bandeira** no lobby.
 

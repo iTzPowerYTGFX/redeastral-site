@@ -17,7 +17,7 @@ Até **30 jogadores** saltam do avião no mapa **Erangel**. Ache armas, fuja da 
 
 ## Capture a Bandeira
 
-Roube a **bandeira** da base inimiga e leve até a sua, **com armas**. Modos Times (1v1 a 5v5), Alianças, Todos contra todos (até 8 equipes), Esquadrões de 4 e **Treino contra bots**. Mapa de 900 x 900 com tanques, baús e supply drops. Vence quem fizer **5 capturas** ou tiver mais em **15 minutos**. Entrar: `/bandeira`
+Com armas! **Nenhuma base começa com bandeira**: pegue a do **centro** (em cima da torre do meio) e guarde na sua base. Bases com bandeira podem ser **roubadas**. Modos Times (1v1 a 5v5), Alianças, Todos contra todos (até 8 equipes), Esquadrões de 4 e **Treino contra bots**. Mapa de 900 x 900 com tanques, baús e supply drops. Vence quem juntar **5 bandeiras** na base ou tiver mais em **15 minutos**. Entrar: `/bandeira`
 
 ## Corrida Parkour
 
