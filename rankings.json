@@ -1,11 +1,11 @@
 {
-  "atualizado": "2026-11-30T07:48:11Z",
+  "atualizado": "2026-11-30T07:55:17Z",
   "mes": {"id": "2026-11", "nome": "Novembro de 2026", "inicio": "2026-11-01T03:00:00Z", "fim": "2026-12-01T03:00:00Z", "premios": true},
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 30107},
-      {"nome": "TagaYato_", "valor": 23617},
+      {"nome": "DullLucasdeolro", "valor": 30113},
+      {"nome": "TagaYato_", "valor": 23621},
       {"nome": "_MitKan22", "valor": 21194},
       {"nome": "_Flos7304", "valor": 15776},
       {"nome": "_Heisenberg22194", "valor": 7799},
@@ -16,9 +16,9 @@
       {"nome": "_Maya06908", "valor": 3464}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 17100},
+      {"nome": "DullLucasdeolro", "valor": 17106},
       {"nome": "_Flos7304", "valor": 14391},
-      {"nome": "TagaYato_", "valor": 11688},
+      {"nome": "TagaYato_", "valor": 11692},
       {"nome": "_MitKan22", "valor": 10130},
       {"nome": "_Jpzin001", "valor": 5102},
       {"nome": "_M_na_voz", "valor": 1854},
@@ -57,7 +57,7 @@
     {"id": "rank", "titulo": "Rank", "formato": "nivel", "descricao": "Rank do /rank (AstralSkills).",
      "jogadores": [
       {"nome": "_MitKan22", "valor": 800, "texto": "Rank 800"},
-      {"nome": "TagaYato_", "valor": 595.01, "texto": "Rank 595"},
+      {"nome": "TagaYato_", "valor": 596.00, "texto": "Rank 596"},
       {"nome": "DullLucasdeolro", "valor": 412.00, "texto": "Rank 412"},
       {"nome": "_Jpzin001", "valor": 257.00, "texto": "Rank 257"},
       {"nome": "_Flos7304", "valor": 165.00, "texto": "Rank 165"},
@@ -71,7 +71,7 @@
       {"nome": "_Jpzin001", "valor": 957},
       {"nome": "DullLucasdeolro", "valor": 809},
       {"nome": "_MitKan22", "valor": 600},
-      {"nome": "TagaYato_", "valor": 415},
+      {"nome": "TagaYato_", "valor": 416},
       {"nome": "_Flos7304", "valor": 151},
       {"nome": "_Kroven_1611", "valor": 90},
       {"nome": "_Sayko_ax", "valor": 43},
@@ -411,7 +411,7 @@
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 2164060},
       {"nome": "_Jpzin001", "valor": 373844},
-      {"nome": "TagaYato_", "valor": 362146},
+      {"nome": "TagaYato_", "valor": 362589},
       {"nome": "_MitKan22", "valor": 269378},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11531},
@@ -423,7 +423,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 2004326},
       {"nome": "_Jpzin001", "valor": 368244},
-      {"nome": "TagaYato_", "valor": 311273},
+      {"nome": "TagaYato_", "valor": 311716},
       {"nome": "_MitKan22", "valor": 247722},
       {"nome": "_Kroven_1611", "valor": 10754},
       {"nome": "_Flos7304", "valor": 5460},
@@ -483,7 +483,7 @@
     {"id": "guildas", "titulo": "Guildas", "formato": "nivel", "descricao": "Guildas pelo nível (AstralGuildas). No mês: níveis que a guilda subiu; cada membro recebe o prêmio.", "cabecas": false,
      "jogadores": [
       {"nome": "_Alcateia_", "valor": 215.19, "texto": "Nv. 215 · 7 membros"},
-      {"nome": "cyber_doom", "valor": 114.01, "texto": "Nv. 114 · 7 membros"},
+      {"nome": "cyber_doom", "valor": 114.02, "texto": "Nv. 114 · 7 membros"},
       {"nome": "astrals", "valor": 7.00, "texto": "Nv. 7 · 1 membro"},
       {"nome": "TropaDoCalvo", "valor": 7.00, "texto": "Nv. 7 · 2 membros"},
       {"nome": "VVs", "valor": 2.00, "texto": "Nv. 2 · 1 membro"}
