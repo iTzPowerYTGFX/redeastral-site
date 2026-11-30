@@ -693,6 +693,7 @@ Para ler o que um encantamento faz: `/encantamentos info <nome>` ou `/guiaencant
 - **Lendário**: só em caixas e missões (não vende na loja)
 - **Divino**: só em caixas e eventos (não vende na loja)
 - **Maldição**: aparece junto em baús e pesca (cuidado!)
+- Aldeões e o mercador viajante **nunca** vendem livros **Lendário** ou **Divino**.
 
 ## Como encantar (arrastando)
 

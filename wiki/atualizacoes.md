@@ -27,6 +27,7 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 **Encantamentos**
 - **Trevo da Sorte absoluto**: livro com trevo usa **exatamente** a chance escrita nele. Os encantamentos que o item já tem **não tiram mais nada**: livro com **88%** = **88%** de chance de encantar. Dá para juntar trevos até **+100%** no mesmo livro.
+- **Aldeões** e o **mercador viajante** não vendem mais livros **Lendário** nem **Divino** (os que já tinham trocam sozinhos por outro livro quando você clica neles).
 
 **Correções**
 - `/duelo kit` dava **erro inesperado** e a **estrela** do kit não funcionava. Corrigido.
