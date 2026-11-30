@@ -26,7 +26,7 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 - Raças e classes ficam **desligadas nos minigames**: vampiro e outras raças **não pegam fogo** no sol lá dentro.
 
 **Encantamentos**
-- **Trevo da Sorte garantido**: o trevo agora soma **depois** da penalidade do item. Livro Divino que ficava em **1%** num item cheio de encantamentos, com trevo +30%, fica em **31%**. Dá para juntar trevos até **+100%** no mesmo livro.
+- **Trevo da Sorte absoluto**: livro com trevo usa **exatamente** a chance escrita nele. Os encantamentos que o item já tem **não tiram mais nada**: livro com **88%** = **88%** de chance de encantar. Dá para juntar trevos até **+100%** no mesmo livro.
 
 **Correções**
 - `/duelo kit` dava **erro inesperado** e a **estrela** do kit não funcionava. Corrigido.

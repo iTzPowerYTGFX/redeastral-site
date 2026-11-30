@@ -761,7 +761,7 @@ Livrinho com um trevo de 4 folhas: **+10%, +20% ... até +100%**.
 
 Arraste o trevo em cima de um livro **Raro** ou mais (no inventário ou na Mesa Astral) e ele soma na chance do livro, até 100%.
 
-**Garantido:** o trevo soma **depois** da penalidade do item. Um livro Divino que ficaria em **1%** num item cheio de encantamentos, com trevo **+30%**, fica em **31%**. Dá para juntar trevos no mesmo livro até **+100%**.
+**Absoluto:** livro com trevo usa **exatamente** a chance escrita nele. Os encantamentos que o item já tem **não tiram nada**: livro com **88%** = **88%** de chance. Dá para juntar trevos no mesmo livro até **+100%**.
 
 De onde vem: **Mercador de Boosts** (NPC: +10%, +30% e +50%), **baús do mundo** (quanto maior a sua patente, maior o trevo), eventos e missões.
 
