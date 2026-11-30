@@ -6,6 +6,46 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.17.0 — Capture a Bandeira, Corrida Parkour, Arena PvP e Drop de Encantamentos
+
+*30/11/2026*
+
+**Capture a Bandeira** (novo minigame, com armas)
+- Invada a **base inimiga**, roube a **bandeira** e leve até a sua. Vence quem fizer **5 capturas** ou quem tiver mais em **15 minutos**.
+- Modos: **Times** (1v1 até 5v5, os times se montam sozinhos), **Alianças** (2 contra 2 equipes), **Todos contra todos** (até 8 equipes) e **Esquadrões de 4**.
+- **Treino**: só você contra uma equipe de **bots armados** que atiram, defendem a base e tentam roubar a sua bandeira.
+- Mapa próprio de **900 x 900** com 8 bases coloridas, fortaleza no centro, **tanques** protegidos por guardas, **baús** e **supply drops** caindo do céu.
+- Todos nascem com **armadura da cor da equipe** (defesa de netherite) e uma **pistola**. Morreu? Volta em **20 segundos**. A **Minigun** aparece, mas é **raríssima** e quebra depois de **2 pentes**.
+- Entre com `/bandeira` (ou `/ctf`) ou pelo **NPC da Bandeira** no lobby.
+
+**Corrida Parkour** (novo minigame)
+- Todos contra todos numa pista de **mais de 1000 blocos**, em **3 mapas**: Ilhas do Céu, Selva Suspensa e Vulcão.
+- **Jump pads**, faixas de **Velocidade**, checkpoints e um **arco** com Impacto para derrubar os outros (a flecha só empurra).
+- 5 dificuldades: **Fácil**, **Normal**, **Difícil**, **Extremamente Difícil** e **Hardcore** (esqueletos, creepers e fantasmas na pista; no Hardcore, caiu = eliminado). Quanto mais difícil, maior o prêmio.
+- Entre com `/corrida` ou pelo **NPC da Corrida**.
+
+**Arena PvP Livre** (nova)
+- PvP de verdade **com os seus itens**: morreu, **perdeu tudo** (os itens caem no chão) e volta para o lobby.
+- Sair da arena ou deslogar durante o combate conta como morte. Entre com `/pvp` ou pelo **Globo**.
+
+**Duelo e SkyWars**
+- Novo **Duelo 2v2**: `/duelo 2v2` (fila) ou monte a dupla com `/duelo dupla <nick>`.
+- **Modo espectador** no **SkyWars** e no **Duelo 2v2**: morreu, você fica assistindo até a partida acabar.
+
+**Drop de Encantamentos** (novo evento)
+- **Livros caem do céu**, um por um, em `/warp drop`. O aviso aparece no **chat e na tela** de todo mundo.
+- **15 a 20 livros** e mais **3 por jogador** dentro da área: quanto mais gente, mais livros!
+- Chances: **Comum 70%** (metade são livros **vanilla**, no nível normal), **Incomum 20%**, **Raro 5%**, **Épico 3%**, **Lendário 1,5%** e **Divino 0,5%**. Às vezes cai um **Trevo da Sorte**.
+- Tem drop automático todo **sábado e domingo** (horário de Brasília) e quem tiver um **Token do Drop** pode começar um. Veja o próximo com `/droplivros`.
+
+**Waifus e pets**
+- Agora **atacam jogadores** e podem **levar dano** deles.
+
+**Correções**
+- Alguns jogadores **não levavam dano** de outros jogadores (nem de flechas e outros projéteis). Corrigido, inclusive nos minigames.
+- **Traje militar**: colete, calça e botas iam para o lugar do **capacete**. Agora cada peça vai no seu lugar, e as peças que vocês já têm se arrumam sozinhas.
+- O mundo **Perrito** saiu dos menus e do Globo.
+
 ## v1.16.1 — Prêmios nos minigames, espectador no BR e níveis mais fáceis
 
 *30/11/2026*

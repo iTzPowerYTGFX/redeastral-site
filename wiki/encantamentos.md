@@ -806,3 +806,12 @@ Com **Indestrutível** a Varinha não gasta durabilidade.
 - Mesa Astral: `/encantar`
 - Encantamentos de A a Z: `/guiaencantamentos`
 - Por categoria: `/encantamentos`
+
+## Drop de Encantamentos
+
+De vez em quando **livros caem do céu**, um por um, em `/warp drop`. O aviso aparece no **chat e na tela** de todo mundo.
+
+- Caem **15 a 20 livros** e mais **3 para cada jogador** dentro da área.
+- Chances: **Comum 70%** (metade são livros **vanilla**, sempre no nível normal), **Incomum 20%**, **Raro 5%**, **Épico 3%**, **Lendário 1,5%** e **Divino 0,5%**. Às vezes cai um **Trevo da Sorte**.
+- Tem drop automático todo **sábado e domingo** (horário de Brasília). Quem tiver um **Token do Drop** começa um com o botão direito.
+- `/droplivros` mostra quando é o próximo drop.
