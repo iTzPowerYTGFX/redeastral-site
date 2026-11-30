@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T11:29:05Z",
+  "atualizado": "2026-11-30T12:58:31Z",
   "mes": {"id": "2026-11", "nome": "Novembro de 2026", "inicio": "2026-11-01T03:00:00Z", "fim": "2026-12-01T03:00:00Z", "premios": true},
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
@@ -7,7 +7,7 @@
       {"nome": "DullLucasdeolro", "valor": 30238},
       {"nome": "TagaYato_", "valor": 23635},
       {"nome": "_MitKan22", "valor": 21194},
-      {"nome": "_Flos7304", "valor": 15776},
+      {"nome": "_Flos7304", "valor": 15796},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7401},
       {"nome": "_Jpzin001", "valor": 6438},
@@ -17,7 +17,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 17231},
-      {"nome": "_Flos7304", "valor": 14391},
+      {"nome": "_Flos7304", "valor": 14411},
       {"nome": "TagaYato_", "valor": 11706},
       {"nome": "_MitKan22", "valor": 10130},
       {"nome": "_Jpzin001", "valor": 5195},
@@ -49,7 +49,7 @@
       {"nome": "_TioDoPave9665", "valor": 171809.28},
       {"nome": "_Foxyismyname553", "valor": 163780.28},
       {"nome": "_M_na_voz", "valor": 143617.83},
-      {"nome": "_Flos7304", "valor": 67707.71},
+      {"nome": "_Flos7304", "valor": 107707.71},
       {"nome": "_Dxvi779974", "valor": 41950},
       {"nome": "Breno52", "valor": 41934}
      ],
@@ -60,7 +60,7 @@
       {"nome": "TagaYato_", "valor": 597.01, "texto": "Rank 597"},
       {"nome": "_Jpzin001", "valor": 500, "texto": "Rank 500"},
       {"nome": "DullLucasdeolro", "valor": 465.00, "texto": "Rank 465"},
-      {"nome": "_Flos7304", "valor": 165.00, "texto": "Rank 165"},
+      {"nome": "_Flos7304", "valor": 167.00, "texto": "Rank 167"},
       {"nome": "_Kroven_1611", "valor": 101.00, "texto": "Rank 101"},
       {"nome": "_Heisenberg22194", "valor": 100, "texto": "Rank 100"},
       {"nome": "_Corvus8910", "valor": 87.00, "texto": "Rank 87"},
@@ -72,7 +72,7 @@
       {"nome": "DullLucasdeolro", "valor": 862},
       {"nome": "_MitKan22", "valor": 600},
       {"nome": "TagaYato_", "valor": 417},
-      {"nome": "_Flos7304", "valor": 151},
+      {"nome": "_Flos7304", "valor": 153},
       {"nome": "_Kroven_1611", "valor": 90},
       {"nome": "_Sayko_ax", "valor": 43},
       {"nome": "_Maya06908", "valor": 15},
