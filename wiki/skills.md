@@ -15,6 +15,8 @@ Cada nível deixa você melhor naquilo: mais chance de drop duplo, mais dano, me
 
 Toda XP que você ganha também sobe o seu **Rank**, que vai do 1 ao **1000**.
 
+> Desde a **v1.16.1**, subir de nível nas habilidades e no Rank precisa de **80% menos XP** (1/5 do que era antes).
+
 - `/skills`: abre o menu com tudo (atalhos: `/stats`, `/mcstats`, `/habilidades`). Tambem funciona pelo `/menu`, os atalhos são apenas meio de acesso mais rapido.
 
 ---
@@ -552,7 +554,7 @@ Chegou no **Rank 800**? Use `/reencarnar` para recomeçar mais forte.
 
 - **Volta do zero**: Rank, habilidades, pontos de atributo, classe e raça (você escolhe de novo).
 - **Fica**: dinheiro, itens, itens de Ascensão guardados e boosts.
-- **Ganha**: **+5% de XP em tudo, para sempre**, a cada reencarnação (até +50%). Vale na XP das habilidades e na XP de Rank direta (caça, minério, exploração).
+- **Ganha**: **+7% de XP em tudo, para sempre**, a cada reencarnação (até +70%). Vale na XP das habilidades e na XP de Rank direta (caça, minério, exploração).
 
 Cada reencarnação ganha um **ícone numerado** (1 a 15) no scoreboard e no Altar.
 

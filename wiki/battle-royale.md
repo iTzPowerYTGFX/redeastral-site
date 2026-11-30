@@ -5,7 +5,9 @@ Até **30 jogadores** chegam de avião no mapa **Erangel**, saltam onde quiserem
 <!-- capa: midia/minigames/botao-battle-royale.webp -->
 <!-- busca: battle royale, br, erangel, pubg, fortnite, minigame, mini game, avião, aviao, planador, paraquedas, zona, tempestade, trampolim, trampolins, garagem, tanque, supply drop, /br -->
 
-> Você entra com o **inventário vazio**. Morreu, desistiu, caiu a conexão ou a partida acabou: volta para o lobby **com todos os seus itens**, nível, vida e efeitos de antes.
+> Você entra com o **inventário vazio**. Desistiu, caiu a conexão ou a partida acabou: volta para o lobby **com todos os seus itens**, nível, vida e efeitos de antes.
+
+> **Morreu?** Você fica **assistindo** a partida: voa invisível, a **bússola** leva até os jogadores vivos e a **barreira** (ou `/br sair`) volta ao lobby com os seus itens.
 
 ## Como entrar
 
@@ -25,7 +27,7 @@ Até **30 jogadores** chegam de avião no mapa **Erangel**, saltam onde quiserem
 
 ## Zona
 
-- A zona é uma **parede roxa gigante** que você vê chegando. Ela fecha em **6 fases**, cada vez menor.
+- A zona é uma **parede roxa gigante** que você vê chegando. Ela fecha em **6 fases**, cada vez menor, e **devagar** (dá tempo de correr). Brilha em roxo para você ver de longe.
 - O chat e a barra no topo da tela mostram **para onde** a próxima área segura vai e **quanto tempo** falta.
 - Fora da zona você toma dano a cada segundo, e o dano aumenta nas últimas fases.
 

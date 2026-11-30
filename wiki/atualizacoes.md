@@ -6,6 +6,31 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.16.1 — Prêmios nos minigames, espectador no BR e níveis mais fáceis
+
+*30/11/2026*
+
+**Prêmios dos minigames** (Battle Royale, SkyWars e Duelo)
+- Quem vence ganha **$2.500 a $8.500** (quanto mais jogadores na partida, mais), **50 a 100 de XP de Rank** e **1 a 5 Glória ✦**.
+- **Glória ✦** é a nova moeda dos minigames: veja a sua com `/pontos` e o top com `/pontos top`.
+- No Duelo, o prêmio contra o **mesmo adversário** só vale de novo depois de 15 minutos.
+- Novos **rankings no site**: Battle Royale, SkyWars e Duelo, com prêmio todo mês.
+
+**Battle Royale**
+- **Modo espectador**: morreu, você fica **assistindo** a partida (voando e invisível). A **bússola** leva até os jogadores vivos e a **barreira** (ou `/br sair`) volta ao lobby com os seus itens.
+- A **zona** agora é uma parede roxa que **brilha** e aparece de **longe**, e fecha **mais devagar**.
+
+**Skills**
+- Subir de nível ficou **80% mais fácil**: as habilidades e o **Rank** precisam de **1/5 da XP** de antes. Quem já tinha XP guardada sobe na próxima vez que ganhar XP.
+- **Reencarnação**: agora dá **+7% de XP** por reencarnação (antes +5%), até **+70%**.
+- Raças e classes ficam **desligadas nos minigames**: vampiro e outras raças **não pegam fogo** no sol lá dentro.
+
+**Encantamentos**
+- **Trevo da Sorte garantido**: o trevo agora soma **depois** da penalidade do item. Livro Divino que ficava em **1%** num item cheio de encantamentos, com trevo +30%, fica em **31%**. Dá para juntar trevos até **+100%** no mesmo livro.
+
+**Correções**
+- `/duelo kit` dava **erro inesperado** e a **estrela** do kit não funcionava. Corrigido.
+
 ## v1.16.0 — SkyWars, Duelo 1v1 e Base de Treinamento
 
 *30/11/2026*
