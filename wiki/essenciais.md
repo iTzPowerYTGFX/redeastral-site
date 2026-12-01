@@ -40,7 +40,7 @@ O pedido vale **60 segundos**. Depois de aceito, você é teleportado em **3 seg
 
 - `/spawn`: leva para o lobby principal do servidor.
 - `/warps`: abre o menu das warps. `/warp <nome>` vai direto (ex.: `/arena`, `/caixas`).
-- `/back`: volta para onde você morreu desde a ultima vez.
+- `/back` (ou `/voltar`): volta para onde você estava antes do último teleporte ou para onde morreu. Jogadores usam **1 vez a cada 1 hora**; **VIP para cima** usa sem limite.
 
 ## Mensagens privadas
 
