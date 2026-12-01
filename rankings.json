@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01T19:55:28Z",
+  "atualizado": "2026-12-01T20:25:28Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -36,9 +36,9 @@
       {"nome": "DullLucasdeolro", "valor": 30854},
       {"nome": "TagaYato_", "valor": 24586},
       {"nome": "_MitKan22", "valor": 21470},
-      {"nome": "_Flos7304", "valor": 16836},
+      {"nome": "_Flos7304", "valor": 16865},
       {"nome": "_Heisenberg22194", "valor": 7799},
-      {"nome": "_M_na_voz", "valor": 7530},
+      {"nome": "_M_na_voz", "valor": 7560},
       {"nome": "_Jpzin001", "valor": 6534},
       {"nome": "_Sayko_ax", "valor": 4810},
       {"nome": "Shen_Kaizhang", "valor": 3974},
@@ -46,10 +46,10 @@
      ],
      "mes": [
       {"nome": "TagaYato_", "valor": 506},
-      {"nome": "_Flos7304", "valor": 410},
+      {"nome": "_Flos7304", "valor": 439},
       {"nome": "DullLucasdeolro", "valor": 254},
       {"nome": "_MitKan22", "valor": 159},
-      {"nome": "_M_na_voz", "valor": 85},
+      {"nome": "_M_na_voz", "valor": 115},
       {"nome": "_TioDoPave9665", "valor": 61},
       {"nome": "_Sayko_ax", "valor": 54},
       {"nome": "_Kroven_1611", "valor": 11},
@@ -99,7 +99,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 115},
       {"nome": "TagaYato_", "valor": 93},
-      {"nome": "_M_na_voz", "valor": 8},
+      {"nome": "_M_na_voz", "valor": 13},
       {"nome": "_TioDoPave9665", "valor": 3},
       {"nome": "_Sayko_ax", "valor": 2},
       {"nome": "_Flos7304", "valor": 1}
@@ -139,7 +139,7 @@
     {"id": "hab-escavacao", "titulo": "Escavação", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
       {"nome": "TagaYato_", "valor": 212},
-      {"nome": "_M_na_voz", "valor": 70},
+      {"nome": "_M_na_voz", "valor": 85},
       {"nome": "_Maya06908", "valor": 22},
       {"nome": "_OsiBloodMoon", "valor": 20},
       {"nome": "_TioDoPave9665", "valor": 19},
@@ -149,7 +149,7 @@
       {"nome": "_Heisenberg22194", "valor": 1}
      ],
      "mes": [
-      {"nome": "_M_na_voz", "valor": 22},
+      {"nome": "_M_na_voz", "valor": 37},
       {"nome": "_TioDoPave9665", "valor": 6}
      ],
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
@@ -370,7 +370,8 @@
       {"nome": "_MitKan22", "valor": 6299},
       {"nome": "_Flos7304", "valor": 189},
       {"nome": "_TioDoPave9665", "valor": 10},
-      {"nome": "_Sayko_ax", "valor": 7}
+      {"nome": "_Sayko_ax", "valor": 7},
+      {"nome": "_M_na_voz", "valor": 1}
      ],
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "pvp", "titulo": "Abates de jogadores", "formato": "numero",
