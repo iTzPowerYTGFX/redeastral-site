@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01T11:40:55Z",
+  "atualizado": "2026-12-01T12:13:18Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -36,7 +36,7 @@
       {"nome": "DullLucasdeolro", "valor": 30854},
       {"nome": "TagaYato_", "valor": 24442},
       {"nome": "_MitKan22", "valor": 21372},
-      {"nome": "_Flos7304", "valor": 16426},
+      {"nome": "_Flos7304", "valor": 16448},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7510},
       {"nome": "_Jpzin001", "valor": 6531},
@@ -50,7 +50,8 @@
       {"nome": "_M_na_voz", "valor": 65},
       {"nome": "_MitKan22", "valor": 61},
       {"nome": "_Sayko_ax", "valor": 54},
-      {"nome": "_TioDoPave9665", "valor": 38}
+      {"nome": "_TioDoPave9665", "valor": 40},
+      {"nome": "_Flos7304", "valor": 22}
      ],
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
@@ -72,6 +73,7 @@
       {"nome": "_MitKan22", "valor": 1703721.55},
       {"nome": "_M_na_voz", "valor": 166007.27},
       {"nome": "_Sayko_ax", "valor": 37678},
+      {"nome": "_Flos7304", "valor": 3130},
       {"nome": "Flos7304", "valor": 2800}
      ],
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
@@ -81,7 +83,7 @@
       {"nome": "TagaYato_", "valor": 747.01, "texto": "Rank 747"},
       {"nome": "_Jpzin001", "valor": 500, "texto": "Rank 500"},
       {"nome": "DullLucasdeolro", "valor": 320.00, "texto": "Rank 320"},
-      {"nome": "_Flos7304", "valor": 199.00, "texto": "Rank 199"},
+      {"nome": "_Flos7304", "valor": 200, "texto": "Rank 200"},
       {"nome": "_Kroven_1611", "valor": 105.00, "texto": "Rank 105"},
       {"nome": "_Heisenberg22194", "valor": 100, "texto": "Rank 100"},
       {"nome": "_Corvus8910", "valor": 87.00, "texto": "Rank 87"},
@@ -93,7 +95,8 @@
       {"nome": "TagaYato_", "valor": 75},
       {"nome": "_M_na_voz", "valor": 2},
       {"nome": "_Sayko_ax", "valor": 2},
-      {"nome": "_TioDoPave9665", "valor": 2}
+      {"nome": "_TioDoPave9665", "valor": 2},
+      {"nome": "_Flos7304", "valor": 1}
      ],
      "premios": ["$ 500.000", "$ 300.000", "$ 150.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000", "$ 50.000"]},
     {"id": "hab-mineracao", "titulo": "Mineração", "formato": "nivel", "grupo": "Habilidades",
@@ -187,7 +190,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 100},
       {"nome": "TagaYato_", "valor": 100},
-      {"nome": "_TioDoPave9665", "valor": 1}
+      {"nome": "_TioDoPave9665", "valor": 2}
      ],
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
     {"id": "hab-machados", "titulo": "Machados", "formato": "nivel", "grupo": "Habilidades",
@@ -243,19 +246,20 @@
      "jogadores": [
       {"nome": "_MitKan22", "valor": 232},
       {"nome": "DullLucasdeolro", "valor": 200},
-      {"nome": "_Flos7304", "valor": 141},
+      {"nome": "_Flos7304", "valor": 144},
       {"nome": "TagaYato_", "valor": 104},
       {"nome": "_Sayko_ax", "valor": 57},
       {"nome": "_Maya06908", "valor": 37},
-      {"nome": "_TioDoPave9665", "valor": 21},
+      {"nome": "_TioDoPave9665", "valor": 22},
       {"nome": "_M_na_voz", "valor": 10},
       {"nome": "_Foxyismyname553", "valor": 9},
       {"nome": "_Heisenberg22194", "valor": 9}
      ],
      "mes": [
+      {"nome": "_Flos7304", "valor": 3},
       {"nome": "TagaYato_", "valor": 3},
       {"nome": "_MitKan22", "valor": 2},
-      {"nome": "_TioDoPave9665", "valor": 1}
+      {"nome": "_TioDoPave9665", "valor": 2}
      ],
      "premios": ["$ 150.000", "$ 80.000", "$ 40.000"]},
     {"id": "hab-acrobacia", "titulo": "Acrobacia", "formato": "nivel", "grupo": "Habilidades",
@@ -341,7 +345,7 @@
       {"nome": "_MitKan22", "valor": 269443},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11531},
-      {"nome": "_Flos7304", "valor": 5902},
+      {"nome": "_Flos7304", "valor": 5928},
       {"nome": "Shen_Kaizhang", "valor": 4402},
       {"nome": "_Afton2460", "valor": 3807},
       {"nome": "_Sayko_ax", "valor": 3739}
@@ -350,6 +354,7 @@
       {"nome": "DullLucasdeolro", "valor": 44605},
       {"nome": "TagaYato_", "valor": 36832},
       {"nome": "_MitKan22", "valor": 30},
+      {"nome": "_Flos7304", "valor": 26},
       {"nome": "_Sayko_ax", "valor": 7},
       {"nome": "_TioDoPave9665", "valor": 3}
      ],
