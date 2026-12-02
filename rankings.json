@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T15:44:33Z",
+  "atualizado": "2026-12-02T16:14:33Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -36,7 +36,7 @@
       {"nome": "DullLucasdeolro", "valor": 31697},
       {"nome": "TagaYato_", "valor": 25016},
       {"nome": "_MitKan22", "valor": 21625},
-      {"nome": "_Flos7304", "valor": 17308},
+      {"nome": "_Flos7304", "valor": 17338},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
       {"nome": "_Jpzin001", "valor": 6815},
@@ -47,7 +47,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 1097},
       {"nome": "TagaYato_", "valor": 936},
-      {"nome": "_Flos7304", "valor": 882},
+      {"nome": "_Flos7304", "valor": 912},
       {"nome": "_MitKan22", "valor": 314},
       {"nome": "_Jpzin001", "valor": 284},
       {"nome": "_M_na_voz", "valor": 133},
@@ -265,7 +265,7 @@
       {"nome": "_MitKan22", "valor": 256},
       {"nome": "DullLucasdeolro", "valor": 210},
       {"nome": "_Jpzin001", "valor": 176},
-      {"nome": "_Flos7304", "valor": 164},
+      {"nome": "_Flos7304", "valor": 166},
       {"nome": "_Sayko_ax", "valor": 57},
       {"nome": "_Maya06908", "valor": 37},
       {"nome": "_TioDoPave9665", "valor": 25},
@@ -276,7 +276,7 @@
      "mes": [
       {"nome": "_Jpzin001", "valor": 176},
       {"nome": "_MitKan22", "valor": 26},
-      {"nome": "_Flos7304", "valor": 24},
+      {"nome": "_Flos7304", "valor": 25},
       {"nome": "DullLucasdeolro", "valor": 10},
       {"nome": "TagaYato_", "valor": 6},
       {"nome": "_TioDoPave9665", "valor": 5}
