@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T17:14:33Z",
+  "atualizado": "2026-12-02T17:44:33Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -35,8 +35,8 @@
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 31697},
       {"nome": "TagaYato_", "valor": 25016},
-      {"nome": "_MitKan22", "valor": 21625},
-      {"nome": "_Flos7304", "valor": 17398},
+      {"nome": "_MitKan22", "valor": 21645},
+      {"nome": "_Flos7304", "valor": 17426},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
       {"nome": "_Jpzin001", "valor": 6815},
@@ -46,9 +46,9 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 1097},
-      {"nome": "_Flos7304", "valor": 972},
+      {"nome": "_Flos7304", "valor": 1000},
       {"nome": "TagaYato_", "valor": 936},
-      {"nome": "_MitKan22", "valor": 314},
+      {"nome": "_MitKan22", "valor": 334},
       {"nome": "_Jpzin001", "valor": 284},
       {"nome": "_M_na_voz", "valor": 133},
       {"nome": "_TioDoPave9665", "valor": 69},
@@ -68,14 +68,14 @@
       {"nome": "xmatheusgmr", "valor": 3233073.68},
       {"nome": "_Flos7304", "valor": 1259551.74},
       {"nome": "_xmatheusgmr", "valor": 856188.17},
-      {"nome": "_Luiz101585", "valor": 804920.68}
+      {"nome": "_MitKan22", "valor": 813049.68}
      ],
      "mes": [
       {"nome": "_Kroven_1611", "valor": 3957215.37},
       {"nome": "TagaYato_", "valor": 3159386.52},
       {"nome": "_Jpzin001", "valor": 2425636.94},
       {"nome": "_Flos7304", "valor": 1239264.35},
-      {"nome": "_MitKan22", "valor": 592718.75},
+      {"nome": "_MitKan22", "valor": 622661.10},
       {"nome": "_TioDoPave9665", "valor": 223020.76},
       {"nome": "_M_na_voz", "valor": 167355.11},
       {"nome": "_Sayko_ax", "valor": 37678},
@@ -231,13 +231,13 @@
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-arqueria", "titulo": "Arqueria", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
-      {"nome": "_MitKan22", "valor": 308},
+      {"nome": "_MitKan22", "valor": 314},
       {"nome": "_Corvus8910", "valor": 100},
       {"nome": "_Sayko_ax", "valor": 7},
       {"nome": "_Maya06908", "valor": 1}
      ],
      "mes": [
-      {"nome": "_MitKan22", "valor": 98}
+      {"nome": "_MitKan22", "valor": 104}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-desarmado", "titulo": "Desarmado", "formato": "nivel", "grupo": "Habilidades",
@@ -265,7 +265,7 @@
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-defesa", "titulo": "Defesa", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
-      {"nome": "_MitKan22", "valor": 256},
+      {"nome": "_MitKan22", "valor": 258},
       {"nome": "DullLucasdeolro", "valor": 210},
       {"nome": "_Jpzin001", "valor": 176},
       {"nome": "_Flos7304", "valor": 166},
@@ -278,7 +278,7 @@
      ],
      "mes": [
       {"nome": "_Jpzin001", "valor": 176},
-      {"nome": "_MitKan22", "valor": 26},
+      {"nome": "_MitKan22", "valor": 28},
       {"nome": "_Flos7304", "valor": 25},
       {"nome": "DullLucasdeolro", "valor": 10},
       {"nome": "TagaYato_", "valor": 6},
@@ -287,7 +287,7 @@
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-acrobacia", "titulo": "Acrobacia", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
-      {"nome": "_MitKan22", "valor": 461},
+      {"nome": "_MitKan22", "valor": 465},
       {"nome": "DullLucasdeolro", "valor": 60},
       {"nome": "_Corvus8910", "valor": 12},
       {"nome": "_Flos7304", "valor": 12},
@@ -299,7 +299,7 @@
       {"nome": "_Princessmine157", "valor": 2}
      ],
      "mes": [
-      {"nome": "_MitKan22", "valor": 100},
+      {"nome": "_MitKan22", "valor": 104},
       {"nome": "DullLucasdeolro", "valor": 60},
       {"nome": "_Jpzin001", "valor": 1},
       {"nome": "_M_na_voz", "valor": 1},
@@ -380,10 +380,10 @@
       {"nome": "DullLucasdeolro", "valor": 2501887},
       {"nome": "TagaYato_", "valor": 503638},
       {"nome": "_Jpzin001", "valor": 413371},
-      {"nome": "_MitKan22", "valor": 283207},
+      {"nome": "_MitKan22", "valor": 283572},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11596},
-      {"nome": "_Flos7304", "valor": 6197},
+      {"nome": "_Flos7304", "valor": 6210},
       {"nome": "Shen_Kaizhang", "valor": 4402},
       {"nome": "_Afton2460", "valor": 3807},
       {"nome": "_Sayko_ax", "valor": 3739}
@@ -392,8 +392,8 @@
       {"nome": "DullLucasdeolro", "valor": 208675},
       {"nome": "TagaYato_", "valor": 95450},
       {"nome": "_Jpzin001", "valor": 18895},
-      {"nome": "_MitKan22", "valor": 13794},
-      {"nome": "_Flos7304", "valor": 295},
+      {"nome": "_MitKan22", "valor": 14159},
+      {"nome": "_Flos7304", "valor": 308},
       {"nome": "_Kroven_1611", "valor": 65},
       {"nome": "_TioDoPave9665", "valor": 11},
       {"nome": "_Sayko_ax", "valor": 7},
