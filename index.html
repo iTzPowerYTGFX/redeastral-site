@@ -1058,7 +1058,8 @@ ajustaMenu();
     antEl.hidden = !ant;
     if (ant) antEl.innerHTML = `Vencedores de <b>${esc(dados.anterior.nome)}</b>: ` + ant.jogadores.slice(0, 3).map((p, i) => `${i + 1}º <b>${esc(p.nome)}</b>${p.premio ? " (" + esc(p.premio) + ")" : ""}`).join(" · ");
     const titulo = r.grupo ? `<h3 class="rk-title">${iconeDe(r)}${esc(r.titulo)}</h3>` : "";
-    board.innerHTML = titulo + (r.descricao ? `<p class="rk-desc">${esc(r.descricao)}</p>` : "") + (rows.length ? rows.map((p, i) => {
+    const descr = doMes && r.id === "dinheiro" ? "No mês conta o dinheiro que você GANHOU (vendas, empregos, quests, prêmios). Gastar não tira pontos. Dinheiro recebido de outros jogadores (/pay e transferências) não conta." : r.descricao;
+    board.innerHTML = titulo + (descr ? `<p class="rk-desc">${esc(descr)}</p>` : "") + (rows.length ? rows.map((p, i) => {
       const pr = "";
       const cls = `rk-row${i < 3 ? " p" + (i + 1) : ""}${pr ? " prize" : ""}${p ? "" : " vago"}`;
       if (!p) return `<div class="${cls}"><span class="rk-pos">${i + 1}º</span><span class="rk-head"></span><span class="rk-name">Ninguém ainda</span><span class="rk-val"></span>${pr}</div>`;
