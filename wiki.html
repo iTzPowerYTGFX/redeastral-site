@@ -52,6 +52,15 @@ h1, h2, h3, h4 { font-family: var(--f-display); font-weight: 700; line-height: 1
 .btn[aria-disabled="true"] { opacity: .55; pointer-events: none; }
 a[data-link][aria-disabled="true"]::after { content: " (em breve)"; }
 @media (max-width: 520px) { .top nav a.hide-sm { display: none; } .brand span small { display: none; } }
+/* botão Menu (igual ao da página inicial): leva para as outras páginas do site */
+.menu { position: relative; }
+.menu summary { list-style: none; cursor: pointer; padding: .375rem .75rem; border: 1px solid var(--line); border-radius: 6px; font-size: .9375rem; color: var(--ink); background: var(--sky-2); }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary:hover { border-color: var(--violet-soft); }
+.menu .nav { display: none; }
+.menu[open] .nav { display: flex; flex-direction: column; gap: .25rem; position: absolute; right: 0; top: calc(100% + .5rem); background: var(--sky-2); border: 1px solid var(--line); border-radius: 8px; padding: .5rem; min-width: 12rem; z-index: 30; }
+.menu[open] .nav a { padding: .5rem .625rem; border-radius: 4px; color: var(--ink-dim); }
+.menu[open] .nav a:hover { background: var(--sky-3); color: var(--ink); }
 
 .layout { display: grid; grid-template-columns: 15.5rem minmax(0, 1fr); gap: 2.5rem; padding-block: 1.75rem 4rem; align-items: start; }
 @media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
@@ -415,6 +424,12 @@ body.wbar-on { padding-bottom: 8rem; }
     <nav aria-label="Site">
       <a class="hide-sm" href="index.html" data-wt="menu-inicio" data-wt-href="" data-parte="menu-inicio">Início</a>
       <a class="hide-sm" href="index.html#como-entrar" data-wt="menu-entrar" data-wt-href="" data-parte="menu-entrar">Como entrar</a>
+      <details class="menu" data-parte="menu-geral">
+        <summary>Menu</summary>
+        <nav class="nav" aria-label="Páginas do site">
+          <a href="index.html#inicio">Início</a><a href="index.html#sistemas">Sistemas</a><a href="index.html#como-entrar">Como entrar</a><a href="index.html#regras">Regras</a><a href="index.html#primeiros-passos">Primeiros passos</a><a href="index.html#rankings">Rankings</a><a href="index.html#loja">Loja</a><a href="index.html#faq">Dúvidas</a><a href="index.html#redes">Redes sociais</a><a href="wiki.html#atualizacoes">Atualizações</a><a class="wiki" href="wiki.html">Wiki (Como funciona)</a>
+        </nav>
+      </details>
       <a class="btn accent" data-link="discord" href="#" data-wt="menu-discord" data-parte="menu-discord">Discord</a>
     </nav>
   </div>
@@ -2390,4 +2405,10 @@ load();
 </script>
 
 
+<script>
+document.querySelectorAll(".top .menu").forEach(m => {
+  m.querySelectorAll(".nav a").forEach(a => a.addEventListener("click", () => m.open = false));
+  document.addEventListener("click", e => { if (m.open && !m.contains(e.target)) m.open = false; });
+});
+</script>
 </body></html>
