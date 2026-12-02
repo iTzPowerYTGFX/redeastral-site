@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T18:44:33Z",
+  "atualizado": "2026-12-02T19:14:33Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -36,7 +36,7 @@
       {"nome": "DullLucasdeolro", "valor": 31697},
       {"nome": "TagaYato_", "valor": 25016},
       {"nome": "_MitKan22", "valor": 21698},
-      {"nome": "_Flos7304", "valor": 17426},
+      {"nome": "_Flos7304", "valor": 17441},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
       {"nome": "_Jpzin001", "valor": 6815},
@@ -46,7 +46,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 1097},
-      {"nome": "_Flos7304", "valor": 1000},
+      {"nome": "_Flos7304", "valor": 1015},
       {"nome": "TagaYato_", "valor": 936},
       {"nome": "_MitKan22", "valor": 387},
       {"nome": "_Jpzin001", "valor": 284},
@@ -112,7 +112,7 @@
       {"nome": "DullLucasdeolro", "valor": 206},
       {"nome": "_MitKan22", "valor": 155},
       {"nome": "_Kroven_1611", "valor": 85},
-      {"nome": "_Flos7304", "valor": 38},
+      {"nome": "_Flos7304", "valor": 40},
       {"nome": "_Jpzin001", "valor": 23},
       {"nome": "_Heisenberg22194", "valor": 13},
       {"nome": "_M_na_voz", "valor": 8},
@@ -123,7 +123,8 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 206},
       {"nome": "TagaYato_", "valor": 24},
-      {"nome": "_M_na_voz", "valor": 3}
+      {"nome": "_M_na_voz", "valor": 3},
+      {"nome": "_Flos7304", "valor": 2}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-lenhador", "titulo": "Lenhador", "formato": "nivel", "grupo": "Habilidades",
