@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T16:14:33Z",
+  "atualizado": "2026-12-02T16:44:33Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -36,7 +36,7 @@
       {"nome": "DullLucasdeolro", "valor": 31697},
       {"nome": "TagaYato_", "valor": 25016},
       {"nome": "_MitKan22", "valor": 21625},
-      {"nome": "_Flos7304", "valor": 17338},
+      {"nome": "_Flos7304", "valor": 17368},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
       {"nome": "_Jpzin001", "valor": 6815},
@@ -46,23 +46,23 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 1097},
+      {"nome": "_Flos7304", "valor": 942},
       {"nome": "TagaYato_", "valor": 936},
-      {"nome": "_Flos7304", "valor": 912},
       {"nome": "_MitKan22", "valor": 314},
       {"nome": "_Jpzin001", "valor": 284},
       {"nome": "_M_na_voz", "valor": 133},
       {"nome": "_TioDoPave9665", "valor": 69},
       {"nome": "_Sayko_ax", "valor": 54},
-      {"nome": "_Kroven_1611", "valor": 26},
-      {"nome": "_TaylorZinNoa", "valor": 12}
+      {"nome": "_Kroven_1611", "valor": 34},
+      {"nome": "_TaylorZinNoa", "valor": 23}
      ],
      "premios": ["VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH", "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH", "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 46732000.15},
       {"nome": "TagaYato_", "valor": 9725203.75},
-      {"nome": "_Kroven_1611", "valor": 5068676.08},
       {"nome": "_Afton2460", "valor": 4586998.82},
+      {"nome": "_Kroven_1611", "valor": 3970319.45},
       {"nome": "_Jpzin001", "valor": 3778872.37},
       {"nome": "_OsiBloodMoon", "valor": 3534609.64},
       {"nome": "xmatheusgmr", "valor": 3233073.68},
@@ -71,7 +71,7 @@
       {"nome": "_Luiz101585", "valor": 804920.68}
      ],
      "mes": [
-      {"nome": "_Kroven_1611", "valor": 5055572},
+      {"nome": "_Kroven_1611", "valor": 3957215.37},
       {"nome": "TagaYato_", "valor": 3159386.52},
       {"nome": "_Jpzin001", "valor": 2425636.94},
       {"nome": "_Flos7304", "valor": 1239264.35},
@@ -79,7 +79,7 @@
       {"nome": "_TioDoPave9665", "valor": 223020.76},
       {"nome": "_M_na_voz", "valor": 167355.11},
       {"nome": "_Sayko_ax", "valor": 37678},
-      {"nome": "_TaylorZinNoa", "valor": 13900},
+      {"nome": "_TaylorZinNoa", "valor": 20300},
       {"nome": "LeviRick", "valor": 8153.20}
      ],
      "premios": ["Chave Rara x2 | Boost de XP x2 (3h) | 25 Moedas WH", "Chave Rara x1 | Boost de XP +50% (3h) | 15 Moedas WH", "Chave Incomum x2 | 10 Moedas WH", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -90,7 +90,7 @@
       {"nome": "_Jpzin001", "valor": 500, "texto": "Rank 500"},
       {"nome": "TagaYato_", "valor": 308.00, "texto": "Rank 308"},
       {"nome": "_Flos7304", "valor": 200, "texto": "Rank 200"},
-      {"nome": "_Kroven_1611", "valor": 106.00, "texto": "Rank 106"},
+      {"nome": "_Kroven_1611", "valor": 107.00, "texto": "Rank 107"},
       {"nome": "_Heisenberg22194", "valor": 100, "texto": "Rank 100"},
       {"nome": "_Corvus8910", "valor": 87.00, "texto": "Rank 87"},
       {"nome": "_Sayko_ax", "valor": 65.00, "texto": "Rank 65"},
@@ -101,9 +101,10 @@
       {"nome": "TagaYato_", "valor": 226},
       {"nome": "_M_na_voz", "valor": 13},
       {"nome": "_TioDoPave9665", "valor": 4},
+      {"nome": "_Kroven_1611", "valor": 2},
       {"nome": "_Sayko_ax", "valor": 2},
-      {"nome": "_Flos7304", "valor": 1},
-      {"nome": "_Kroven_1611", "valor": 1}
+      {"nome": "_TaylorZinNoa", "valor": 2},
+      {"nome": "_Flos7304", "valor": 1}
      ],
      "premios": ["$ 400.000 | Chave Rara x2 | Boost de XP x3 (4h) | 25 Moedas WH", "$ 250.000 | Chave Rara x1 | Boost de XP x2 (3h) | 15 Moedas WH", "$ 120.000 | Chave Incomum x2 | Boost de XP +50% (3h)", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-mineracao", "titulo": "Mineração", "formato": "nivel", "grupo": "Habilidades",
@@ -163,7 +164,7 @@
      "jogadores": [
       {"nome": "_MitKan22", "valor": 274},
       {"nome": "DullLucasdeolro", "valor": 208},
-      {"nome": "_Kroven_1611", "valor": 20},
+      {"nome": "_Kroven_1611", "valor": 24},
       {"nome": "_Foxyismyname553", "valor": 9},
       {"nome": "_Flos7304", "valor": 8},
       {"nome": "_Sayko_ax", "valor": 6},
@@ -175,6 +176,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 213},
       {"nome": "_MitKan22", "valor": 22},
+      {"nome": "_Kroven_1611", "valor": 4},
       {"nome": "_TioDoPave9665", "valor": 2},
       {"nome": "LeviRick", "valor": 1},
       {"nome": "TagaYato_", "valor": 1}
@@ -195,7 +197,7 @@
       {"nome": "_Jpzin001", "valor": 500},
       {"nome": "TagaYato_", "valor": 330},
       {"nome": "_Flos7304", "valor": 200},
-      {"nome": "_Kroven_1611", "valor": 110},
+      {"nome": "_Kroven_1611", "valor": 115},
       {"nome": "_Heisenberg22194", "valor": 100},
       {"nome": "_Sayko_ax", "valor": 100},
       {"nome": "_Corvus8910", "valor": 84},
@@ -204,6 +206,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 300},
       {"nome": "TagaYato_", "valor": 230},
+      {"nome": "_Kroven_1611", "valor": 5},
       {"nome": "_TioDoPave9665", "valor": 5},
       {"nome": "_M_na_voz", "valor": 2}
      ],
@@ -379,7 +382,7 @@
       {"nome": "_Jpzin001", "valor": 413371},
       {"nome": "_MitKan22", "valor": 283207},
       {"nome": "_Heisenberg22194", "valor": 33174},
-      {"nome": "_Kroven_1611", "valor": 11531},
+      {"nome": "_Kroven_1611", "valor": 11596},
       {"nome": "_Flos7304", "valor": 6180},
       {"nome": "Shen_Kaizhang", "valor": 4402},
       {"nome": "_Afton2460", "valor": 3807},
@@ -391,6 +394,7 @@
       {"nome": "_Jpzin001", "valor": 18895},
       {"nome": "_MitKan22", "valor": 13794},
       {"nome": "_Flos7304", "valor": 278},
+      {"nome": "_Kroven_1611", "valor": 65},
       {"nome": "_TioDoPave9665", "valor": 11},
       {"nome": "_Sayko_ax", "valor": 7},
       {"nome": "_M_na_voz", "valor": 2}
@@ -429,11 +433,11 @@
      ],
      "mes": [
       {"nome": "TagaYato_", "valor": 6},
+      {"nome": "_TaylorZinNoa", "valor": 4},
       {"nome": "LeviRick", "valor": 2},
       {"nome": "_Flos7304", "valor": 1},
       {"nome": "_M_na_voz", "valor": 1},
       {"nome": "_MitKan22", "valor": 1},
-      {"nome": "_TaylorZinNoa", "valor": 1},
       {"nome": "_TioDoPave9665", "valor": 1},
       {"nome": "DullLucasdeolro", "valor": 1}
      ],
