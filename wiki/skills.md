@@ -84,22 +84,22 @@ especial: **Visão das Profundezas**: Pressa I e Visão Noturna abaixo da altura
 :::
 
 ::: classe Fazendeiro
-habilidades: Agricultura, Domesticação, Pesca, Alquimia
+habilidades: Agricultura, Domesticação, Pesca, Culinária
 especial: **Estômago Forte**: 30% de chance de não perder fome.
 :::
 
 ::: classe Marinheiro
-habilidades: Pesca, Armas Pesadas, Acrobacia, Alquimia
+habilidades: Pesca, Armas Pesadas, Acrobacia
 especial: **Filho do Mar**: Respiração Aquática e Graça do Golfinho dentro da água.
 :::
 
 ::: classe Mago
-habilidades: Encantamento, Alquimia, Forja, Pesca
+habilidades: Encantamento, Alquimia
 especial: **Fonte Arcana**: +100 de mana máxima e +25% de regeneração de mana.
 :::
 
 ::: classe Ferreiro
-habilidades: Forja, Mineração, Encantamento, Machados
+habilidades: Forja, Mineração, Machados, Armas Pesadas
 especial: **Pele de Forja**: -50% de dano de fogo e lava.
 :::
 
@@ -109,7 +109,7 @@ especial: **Instinto Predador**: +15% de dano contra criaturas (não jogadores) 
 :::
 
 ::: classe Explorador
-habilidades: Lenhador, Escavação, Acrobacia, Agricultura
+habilidades: Lenhador, Escavação, Acrobacia, Mineração
 especial: **Pés Ligeiros**: Velocidade I sempre e -50% de dano de queda.
 :::
 
@@ -134,7 +134,7 @@ especial: **Comunhão**: Regeneração I em florestas, selvas e campos de flores
 :::
 
 ::: classe Cozinheiro
-habilidades: Culinária, Agricultura, Pesca, Alquimia
+habilidades: Culinária, Agricultura, Pesca, Domesticação
 especial: **Banquete**: 50% de chance de não perder fome e +5% de XP em tudo.
 :::
 
@@ -154,7 +154,7 @@ especial: **Pacto Sombrio**: 8% do dano causado volta como vida e Visão Noturna
 :::
 
 ::: classe Batedor
-habilidades: Arqueria, Lenhador, Acrobacia, Escavação
+habilidades: Arqueria, Lenhador, Acrobacia, Domesticação
 especial: **Passos Leves**: Salto I sempre e -75% de dano de queda.
 :::
 
@@ -562,7 +562,7 @@ Suas **Waifus/Husbandos** com patente acima do seu novo Rank ficam **congeladas*
 
 **Exclusivas** (aparecem com cadeado até liberar):
 
-- **Rei/Rainha**: Espadas, Defesa, Encantamento, Forja. **Coroa**: Aura (12 blocos): Força I e Resistência I para você e os jogadores perto. +10% de XP em tudo.
+- **Rei/Rainha**: Espadas, Defesa, Encantamento, Armas Pesadas. **Coroa**: Aura (12 blocos): Força I e Resistência I para você e os jogadores perto. +10% de XP em tudo.
 - **Dominador**: Espadas, Machados, Arqueria, Desarmado, Armas Pesadas, Defesa, Acrobacia. **Domínio**: +15% de dano, -10% de dano recebido e 5% do dano volta como vida.
 - **Slime**: Alquimia, Encantamento. **+40 Regeneração, +150 Sabedoria, +6 Resistência, +6 Vida, +5 Sorte** Tamanho 60%. **Predador**: Ao matar um mob, 35% de chance de DEVORAR e ganhar o poder dele por 2 min. Agachado encolhe (passa por buracos). Sem dano de queda, imune a veneno.
 
