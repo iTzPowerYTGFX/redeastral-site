@@ -1,44 +1,55 @@
 # Abismo Sombrio
 
-Uma nova dimensão escura e perigosa: ilhas flutuantes sobre um mar de trevas, portal de Netherite, mobs de terror, o Cavaleiro Sombrio, masmorras com os melhores baús do servidor, 7 minérios novos e o traje mágico SpectreBound.
+Uma dimensão escura e perigosa: um mundo que mistura o Overworld com o Nether, **6 templos com chefes**, o Cavaleiro Sombrio, masmorras com os melhores baús do servidor, 7 minérios novos e o traje mágico SpectreBound.
 
 <!-- capa: midia/abismo/capa.png -->
-<!-- busca: abismo, dimensao, ritual, rituais, altar, invasao, estagios, ilhas flutuantes, floresta palida, vale dos ossos, jardim de cristal, trevas profundas, mar de trevas, portal, coracao, cavaleiro, sombrio, chefe, boss, terror, masmorra, cripta, santuario, torre, minerios, cristal do eco, alma errante, hematita, sol negro, onix sombrio, rosa abissal, abissita, spectrebound, traje, essencia, sanidade, mare sombria, lanterna, tonico, selo, forjaabismo -->
+<!-- busca: abismo, abismo 2.0, templo, templos, reliquia, relíquia, marca, trofeu, troféu, bussola dos templos, orbe lendario, chefes, predador ancestral, grande cacador, o velado, carrasco sangrento, palhaco profano, cidadela, dimensao, ritual, rituais, altar, invasao, estagios, ilhas flutuantes, floresta palida, vale dos ossos, jardim de cristal, trevas profundas, mar de trevas, portal, coracao, cavaleiro, sombrio, chefe, boss, terror, masmorra, cripta, santuario, torre, minerios, cristal do eco, alma errante, hematita, sol negro, onix sombrio, rosa abissal, abissita, spectrebound, traje, essencia, sanidade, mare sombria, lanterna, tonico, selo, forjaabismo -->
 
-![Os mobs de terror e o Cavaleiro Sombrio](midia/abismo/capa.png)
+![Os chefes do Abismo e o Cavaleiro Sombrio](midia/abismo/capa.png)
 
 ## O que é o Abismo
 
-O Abismo **não é caverna**. É um **vão gigante** e escuro, sem céu:
+**Abismo 2.0:** o mundo foi refeito do zero. Agora ele mistura o **Overworld com o Nether**, mais ou menos como uma dimensão de mod: florestas escuras e gigantes ao lado de florestas carmesim, vales de almas e deltas de basalto, sempre de noite.
 
-- **ilhas flutuantes** em várias alturas, ligadas por nada (leve blocos para atravessar);
-- **pilares colossais** do chão até o teto;
-- pontas de pedra e **correntes com lanternas de alma** penduradas no teto;
-- lá embaixo, o **Mar de Trevas**: água negra com colunas de obsidiana. Lá dentro você não enxerga e a sanidade despenca.
+- **Morros, montanhas, vales e lagos**, com **cavernas** por baixo (lava lá no fundo).
+- Árvores e fungos gigantes, pinheiros, cogumelos enormes, costelas de ossos e pilares de basalto.
+- **6 templos enormes**, um diferente do outro, cada um com o seu chefe (veja **Templos e chefes**).
+- Masmorras, criptas, santuários, torres e círculos de ritual continuam espalhados pelo mundo.
 
-![O Mar de Trevas e os pilares](midia/abismo/mar-de-trevas.jpg)
+### As 7 regiões
 
-### As 4 regiões
-
-Cada região tem bioma próprio: cor da névoa, partículas no ar e sons. Nada lembra o Nether.
+Cada região tem o bioma dela (cor do céu e da névoa, partículas e sons).
 
 ::: lado
-![Floresta Pálida](midia/abismo/regiao-floresta.jpg)
-**Floresta Pálida**: musgo pálido, carvalhos pálidos gigantes, musgo pendurado e olhos-flor brilhando no escuro. Silêncio total.
+![Floresta Sombria](midia/abismo/regiao2-sombria.png)
+**Floresta Sombria**: carvalhos escuros gigantes, pinheiros e samambaias.
 +++
-![Vale dos Ossos](midia/abismo/regiao-vale.jpg)
-**Vale dos Ossos**: calcita, fósseis gigantes, crânios, fogo azul e sussurros de almas.
+![Jardim Pálido](midia/abismo/regiao2-palido.png)
+**Jardim Pálido**: musgo pálido, carvalhos pálidos e olhos-flor.
 :::
 
 ::: lado
-![Jardim de Cristal](midia/abismo/regiao-cristal.jpg)
-**Jardim de Cristal**: espinhos enormes de ametista (roxos) e de cristal azul com luz por dentro (ciano).
+![Floresta Carmesim](midia/abismo/regiao2-carmesim.png)
+**Floresta Carmesim**: nílio carmesim e fungos gigantes com cipós.
 +++
-![Trevas Profundas](midia/abismo/regiao-deltas.jpg)
-**Trevas Profundas**: quase preto. Sculk, obsidiana, poças de trevas e velas pretas acesas.
+![Floresta Distorcida](midia/abismo/regiao2-distorcida.png)
+**Floresta Distorcida**: nílio distorcido, fungos azuis gigantes e luz-cogumelo.
 :::
 
-> Dica: as imagens são uma prévia do gerador do mundo, sem as texturas do jogo.
+::: lado
+![Vale das Almas](midia/abismo/regiao2-almas.png)
+**Vale das Almas**: areia e terra das almas, costelas de ossos e fogo azul.
++++
+![Campos de Cogumelos](midia/abismo/regiao2-cogumelos.png)
+**Campos de Cogumelos**: micélio e cogumelos gigantes.
+:::
+
+::: lado
+![Deltas de Basalto](midia/abismo/regiao2-basalto.png)
+**Deltas de Basalto**: rocha negra, magma, poças de lava e pilares de basalto.
++++
+> Dica: as imagens são uma prévia do gerador do mundo (vista de cima e um corte de lado), sem as texturas do jogo.
+:::
 
 É o lugar **mais perigoso** do servidor:
 
@@ -75,60 +86,136 @@ O véu é igual no **Java e no Bedrock** (a mesma textura negra animada) e dá p
 Lá dentro aparece um portal de **Obsidiana Chorona**: é a volta, de graça.
 :::
 
-## Mobs de terror
+## Mobs do Abismo
 
-No Abismo aparecem 5 criaturas de terror, além de **esqueletos wither**, **mobs radioativos** e **zumbis e esqueletos instáveis**, que explodem como creeper (sem quebrar blocos).
+Soltos pelo Abismo só nascem **mobs sem modelo** (os de modelo viraram os **chefes dos templos**). Vale também com a sanidade em 0.
 
-| Mob | Vida |
+| Mob | Vida (já com +45%) |
 |---|---|
-| Predador | 78 |
-| Encapuzado | 90 |
-| Caçador | 96 |
-| Carrasco | 114 |
-| Palhaço | 195 |
-| Zumbi Instável | 42 |
-| Esqueleto Instável | 35 |
-| Esqueleto Wither do Abismo | 63 |
-| Servo do Cavaleiro | 49 |
+| Zumbi Instável (explode, sem quebrar blocos) | 61 |
+| Esqueleto Instável (explode, sem quebrar blocos) | 51 |
+| Esqueleto Wither do Abismo | 91 |
+| Servo do Cavaleiro | 71 |
+| Aranha do Abismo (veneno e lentidão) | 49 |
+| Bruxa do Abismo (escuridão) | 58 |
+| Bruto do Abismo (machado de ouro, arremessa) | 87 |
+| Afogado do Abismo (tridente) | 55 |
 
-Perto de cada jogador nasce **1 mob a cada 25 segundos**, até **6 por perto** (com a sanidade no zero, até 9).
+- **Todo mob do Abismo** (sem dono, que não seja chefe) tem **+45% de vida** e bate **+45% mais forte**.
+- Com a **sanidade em 0** o dano chega a **+65%**, e cada golpe pode te dar um **efeito ruim**: Fraqueza, Lentidão, Cansaço, Cegueira, Escuridão, Veneno, Wither ou Fome (nunca Náusea).
+- Perto de cada jogador nasce **1 mob a cada 35 segundos**, até **4 por perto** (com a sanidade no zero, até 5). Menos mobs = menos lag.
+- **Perto dos templos não nasce mob nenhum** (só o chefe e o que ele chamar na luta).
+
+## Templos e chefes
+
+O Abismo tem **6 templos** espalhados pelo mundo, cada um com um chefe. Os 5 primeiros são **chefes secundários**; o último é a **Cidadela do Cavaleiro Sombrio**, o chefe principal.
+
+| Templo | Chefe | Onde (X, Z) | Vida |
+|---|---|---|---|
+| Covil do Predador | **Predador Ancestral** | 1250, -950 | 2.400 |
+| Pavilhão do Caçador | **Grande Caçador** | -1450, -1150 | 2.800 |
+| Santuário Velado | **O Velado** | -1100, 1500 | 3.200 |
+| Cadafalso de Sangue | **Carrasco Sangrento** | 1650, 1350 | 3.800 |
+| Circo Profano | **Palhaço Profano** | 150, 2100 | 4.500 |
+| Cidadela do Cavaleiro Sombrio | **Cavaleiro Sombrio** | -2700, 350 | 9.000 |
 
 ::: lado
-![Caçador do Abismo](midia/abismo/mob-cacador.png)
+![Covil do Predador](midia/abismo/templo-predador.png)
 +++
-![Carrasco do Abismo](midia/abismo/mob-carrasco.png)
+![Pavilhão do Caçador](midia/abismo/templo-cacador.png)
 +++
-![Encapuzado do Abismo](midia/abismo/mob-encapuzado.png)
+![Santuário Velado](midia/abismo/templo-encapuzado.png)
 :::
 
 ::: lado
-![Predador do Abismo](midia/abismo/mob-predador.png)
+![Cadafalso de Sangue](midia/abismo/templo-carrasco.png)
 +++
-![Palhaço do Abismo](midia/abismo/mob-palhaco.png)
+![Circo Profano](midia/abismo/templo-palhaco.png)
++++
+![Cidadela do Cavaleiro Sombrio](midia/abismo/templo-cavaleiro.png)
 :::
 
-Os 5 mobs de terror são **Míticos** na captura: só o **Orbe Divino** (ou o Orbe Mestre, de 15% a 25%) consegue pegar.
+Os templos são **protegidos**: não dá para quebrar, construir, explodir nem pôr fogo neles.
+
+### Como chamar um chefe
+
+![Relíquias](midia/abismo/reliquias.png)
+
+1. Faça a **Relíquia** do chefe na bancada (ou no `/forjaabismo`): **4 lingotes** do metal do templo nos cantos, **4 essências** dos mortos nos lados e o **Coração do Abismo** no meio.
+2. Vá até o templo (a **Bússola dos Templos** mostra o caminho).
+3. Com a relíquia na mão, **clique direito perto do altar** do templo (o bloco escuro com 4 velas).
+
+| Relíquia | Lingotes | Essências |
+|---|---|---|
+| Predador Ancestral | Cristal do Eco | Zumbi Instável |
+| Grande Caçador | Alma Errante | Esqueleto Instável |
+| O Velado | Ônix Sombrio | Esqueleto Wither |
+| Carrasco Sangrento | Hematita | Servo do Cavaleiro |
+| Palhaço Profano | Rosa Abissal | Zumbi Instável |
+
+**Durante a luta:**
+- Toca a **trilha de chefe** para quem está no templo (o Cavaleiro tem a trilha dele).
+- O chefe **não sai da arena**. Ele tem barra de vida no topo da tela.
+- Se **todo mundo sair do templo por 3 minutos**, o chefe volta a dormir e a relíquia **volta para quem chamou**.
+- Depois de vencer, o altar daquele templo descansa **3 minutos**.
+
+**Quando o chefe cai:** toca o **som de vitória**, e cai:
+- **1 Troféu** do chefe (sempre, só um);
+- **3 a 5 Essências** daquele chefe (as do Caçador, Carrasco, Encapuzado, Palhaço e Predador agora só vêm deles);
+- **1 Marca** do chefe para **cada um que lutou** e estava no templo;
+- XP, fragmentos de netherite, fragmentos de eco, diamantes e às vezes maçã encantada ou totem.
+
+![Marcas dos chefes](midia/abismo/marcas.png)
+
+### Bússola dos Templos
+
+Na bancada: **bússola** no meio, **4 lingotes de Cristal do Eco** nos cantos e **4 de Alma Errante** nos lados.
+
+- No Abismo ela **aponta para um templo**. **Clique direito** troca para o próximo.
+- Segurando, a tela mostra o nome do templo e a **distância**.
 
 ## ☠ Cavaleiro Sombrio
 
 ::: lado
 ![Cavaleiro Sombrio](midia/abismo/mob-cavaleiro.png) {80%}
 +++
-O chefe do Abismo, com **9.000 de vida**.
+O chefe principal do Abismo, com **9.000 de vida**. Ele **não aparece mais sozinho**: mora na **Cidadela do Cavaleiro Sombrio** (X -2700, Z 350).
 
-De tempos em tempos ele **desperta perto de alguém** que está no Abismo, e o chat mostra as coordenadas. Também dá para chamar com o **Selo do Cavaleiro**.
+Para chamar: **Selo do Cavaleiro** na mão, **clique direito perto do altar** da Cidadela.
+
+O Selo é feito com as **5 Marcas** dos chefes secundários (uma de cada), **1 Bloco de Netherite** no meio e **1 Coração do Abismo** embaixo. Ou seja: primeiro vença os 5 templos.
 
 Golpes em área, corte que faz o chão tremer, estocada, giro e servos esqueletos. Com metade da vida ele fica **furioso** e escurece a visão de quem está perto.
 
+Vencer toca o **som de conquista** do Minecraft e solta o **Troféu Divino**.
+
 É uma criatura **Deus**: só o **Orbe Divino** captura.
 :::
+
+## Troféus
+
+![Troféus](midia/abismo/trofeus.png)
+
+Cada chefe solta **1 troféu** quando morre. Coloque como um bloco: vira um **globo de vidro** com o chefe **bem pequeno girando devagar** lá dentro.
+
+- O do **Cavaleiro Sombrio** é o **Troféu Divino**: moldura e base de ouro, coroa, brilho e partículas.
+- Quebrar o globo **devolve o troféu** (não quebra com explosão nem pistão).
+- Não dá para colocar dentro dos templos.
+
+## Captura dos chefes
+
+![Orbe Lendário](midia/abismo/orbe-lendaria.png) {15%}
+
+- Os **5 chefes secundários** só são capturados com o **Orbe Lendário** (5% a 25%: quanto menos vida, mais chance). Nenhum outro orbe funciona neles.
+- O **Cavaleiro Sombrio** só cai no **Orbe Divino**.
+- **Orbe Lendário** na bancada: **Orbe Ultra** no meio, **4 blocos de ouro** nos cantos e **4 fragmentos de netherite** nos lados. Ele só funciona nos chefes dos templos.
 
 ## Masmorras e tesouros
 
 Espalhadas pelo Abismo: **masmorras** (5 a 9 salas e uma sala do tesouro, escondidas dentro da rocha das ilhas, dos pilares e do teto), **criptas**, **santuários**, **torres** e **ruínas**, com geradores de monstros.
 
-- Os geradores de monstros soltam **mobs fortes do Abismo** (Carrasco, Caçador, Predador, Esqueleto Wither do Abismo...), com mais força e resistência. No máximo 6 por gerador.
-- Às vezes um gerador **acorda um Warden** (no máximo 1 por perto). A Visão Abissal protege da Escuridão dele.
+- Os geradores de monstros soltam o **mob vanilla** deles (com os +45% do Abismo).
+- Os geradores do Abismo **não saem inteiros**: nem com Toque Suave nem com Spawner de Seda. Quebrou, sumiu.
 - Os baús têm **o melhor loot do servidor**, com itens Astral.
 - O loot é **só seu**: cada jogador abre o próprio.
 - A sua **patente (Rank)** aumenta o que vem.
@@ -141,7 +228,7 @@ Espalhadas pelo Abismo: **masmorras** (5 a 9 salas e uma sala do tesouro, escond
 +++
 Pelo Abismo existem **círculos de ritual**: estrela de obsidiana chorona, 5 obeliscos com fogo azul e um **altar de pedra-ímã** no meio.
 
-Clique no altar com **qualquer Essência do Abismo** (gasta 1) e começa uma **invasão de 10 estágios**, cada um mais forte.
+Clique no altar com **qualquer Essência do Abismo** (gasta 1) e começa uma **invasão de 10 estágios**, cada um mais forte (só mobs sem modelo: instáveis, aranhas, bruxas, brutos, afogados, esqueletos wither e servos).
 :::
 
 - Os mobs do ritual **não soltam nada**. A recompensa vem no fim, e **quanto mais estágios vencer, melhor**.
@@ -169,10 +256,10 @@ Sete minérios que **só existem no Abismo**, espalhados na escada de força do 
 | Cristal do Eco | entre Esmeralda e Diamante | Diamante | armadura e espada |
 | Alma Errante | entre Diamante e Rubi | Diamante | armadura |
 | Hematita | entre Rubi e Safira | Diamante | armadura e espada |
-| Sol Negro | entre Safira e Netherite (perto do teto) | Diamante | armadura e espada |
+| Sol Negro | entre Safira e Netherite (mais no alto, em morros e montanhas) | Diamante | armadura e espada |
 | Ônix Sombrio | entre Titânio e Urânio | Netherite | armadura |
 | Rosa Abissal | entre Urânio e Netherite Vermelho | Netherite | armadura e espada |
-| **Abissita** | **acima do Netherite Vermelho** (perto do mar de trevas) | Netherite | armadura e espada |
+| **Abissita** | **acima do Netherite Vermelho** (bem fundo, abaixo de Y -28) | Netherite | armadura e espada |
 
 Minério → **Bruto** → fornalha → **Lingote**. 9 lingotes = 1 bloco. Fortuna aumenta, Toque de Seda pega o minério. Com picareta fraca ele quebra devagar e não solta nada.
 
@@ -209,7 +296,7 @@ Ou no `/forjaabismo`, direto com os lingotes, as essências e o Coração (mesmo
 
 ![Essências](midia/abismo/essencias.png)
 
-**Essências:** cada mob do Abismo solta a sua quando morto por jogador: Caçador, Carrasco, Encapuzado, Palhaço, Predador, Zumbi e Esqueleto Instável, Esqueleto Wither, Servo do Cavaleiro e Cavaleiro Sombrio (esse sempre solta).
+**Essências:** Zumbi e Esqueleto Instável, Esqueleto Wither e Servo do Cavaleiro soltam a sua quando mortos por jogador. As do **Caçador, Carrasco, Encapuzado, Palhaço e Predador** vêm dos **chefes dos templos** (3 a 5 cada). A do **Cavaleiro Sombrio** sempre cai dele.
 
 ## Lasers Abissais
 
@@ -273,7 +360,7 @@ No Abismo você fica com **Escuridão o tempo todo**: a mesma do Warden, com a v
 
 No Abismo aparece a barra **Sanidade** no topo da tela.
 
-- Ela **cai no escuro** e perto dos **mobs de terror**.
+- Ela **cai no escuro**.
 - Ela **volta na luz**: tochas, lanternas...
 
 Quanto mais baixa, pior:
@@ -283,7 +370,7 @@ Quanto mais baixa, pior:
 - **Abaixo de 15%:** Fraqueza e Náusea.
 - **Em 0%:** você toma dano até achar luz.
 
-E o Abismo te caça: com a sanidade baixa aparecem **mais mobs** (até o dobro, com 0%), nascendo de mais longe, e eles **batem mais forte** (até +50%).
+E o Abismo te caça: com a sanidade baixa aparecem **mais mobs** (até +30%, com 0%), nascendo de mais longe, e eles **batem mais forte**: com 0% os mobs batem **+65%** e podem te dar efeitos ruins (nunca Náusea). Mesmo no 0 só nascem mobs sem modelo.
 
 Saiu do Abismo ou morreu: volta a 100%. Sair do jogo lá dentro **não zera**.
 
@@ -315,11 +402,13 @@ Todos na **bancada** (ou no `/forjaabismo`):
 | Núcleo Espectral | traje na bancada | Fragmento do Terror em cima do Fragmento dos Mortos |
 | Lanterna Abissal | na mão secundária, a sanidade cai bem mais devagar | 4 lingotes de Cristal do Eco, 2 de Alma Errante, 2 Essências do Encapuzado e 1 Lanterna das Almas no meio |
 | Tônico da Lucidez (faz 2) | clique direito: +50 de sanidade e visão no escuro | Bagas Brilhantes, 2 Fragmentos de Ametista, Essência do Palhaço e Frasco de Vidro |
-| Selo do Cavaleiro | clique direito no Abismo: chama o Cavaleiro Sombrio | 4 Essências Wither, 2 lingotes de Hematita, 2 Corações do Abismo e 1 Bloco de Netherite no meio |
+| Relíquias (5) | perto do altar do templo: chama o chefe secundário | 4 lingotes do metal do templo, 4 essências e o Coração do Abismo no meio (veja **Templos e chefes**) |
+| Selo do Cavaleiro | perto do altar da Cidadela: chama o Cavaleiro Sombrio | As 5 Marcas em cima e dos lados, 1 Bloco de Netherite no meio e 1 Coração do Abismo embaixo |
+| Bússola dos Templos | aponta para os 6 templos (clique direito troca) | Bússola no meio, 4 lingotes de Cristal do Eco nos cantos e 4 de Alma Errante nos lados |
 | Varinha Abissal | 3 lasers que seguem o alvo e acertam sempre | Liga Abissal no cabo, Núcleo Espectral na ponta e 2 Essências do Cavaleiro Sombrio |
 | Varinha Radioativa | 5 miras nos alvos mais perto; na mão, imune à radiação | Liga Abissal no cabo, Núcleo Espectral no meio de cima e 2 Essências do Carrasco dos lados |
 
-> Atenção: o Selo não funciona se o Cavaleiro já estiver vivo, e há uma espera de 20 minutos entre um selo e outro.
+> Atenção: o Selo só funciona perto do altar da Cidadela, não funciona se o Cavaleiro já estiver vivo, e há uma espera de 20 minutos entre um selo e outro.
 
 ## Comandos
 

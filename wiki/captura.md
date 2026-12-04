@@ -2,7 +2,7 @@
 
 Capture criaturas com orbes, suba os pets de nível e use as habilidades deles.
 
-<!-- busca: astralcapture, pets, pet, orbes, captura, miticos, dragoes, dragao, capturar -->
+<!-- busca: astralcapture, pets, pet, orbes, captura, miticos, dragoes, dragao, capturar, orbe lendario, chefes do abismo -->
 <!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
 
 ## Como capturar
@@ -39,12 +39,15 @@ Especiais nunca fogem.
 - **Orbe Mestre**: 100% em Comum até Épico, 50% em Lendário e **15% a 25%** em Mítico (mais chance com menos vida). Não pega Deus nem Especial.
 - **Orbe Divino**: o único que pega Mítico e Deus pela chance normal
 - **Orbe Especial**: só Especiais, 3% fixo (não depende da vida)
+- **Orbe Lendário**: **só os 5 chefes dos templos do Abismo** (Predador Ancestral, Grande Caçador, O Velado, Carrasco Sangrento e Palhaço Profano), **5% a 25%** (mais chance com menos vida). Nenhum outro orbe pega esses chefes. O Cavaleiro Sombrio continua só no Orbe Divino.
 
 Receitas (bancada): **Orbe Astral** (x2) = 4 ferro + 4 lingotes de Zinco + 1 pérola do ender.
 
 Orbe Superior = 1 Orbe Astral no meio + 4 lingotes de Prata + 2 diamantes + 2 olhos do ender.
 
 Orbe Ultra = 1 Orbe Superior no meio + 4 Rubis + 2 Safiras + 1 vara de blaze + 1 lágrima de ghast.
+
+Orbe Lendário = 1 Orbe Ultra no meio + 4 blocos de ouro (cantos) + 4 fragmentos de netherite (lados).
 
 Mestre, Divino e Especial não têm receita: vêm de prêmios, caixas e eventos.
 
