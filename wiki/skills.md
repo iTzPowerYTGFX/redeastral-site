@@ -443,7 +443,7 @@ Veja o progresso com `/skills missao`, no `/rank` ou no Altar.
 
 Ao ascender, o Rank e as habilidades liberam mais 100 níveis.
 
-Cada ascensão custa bem mais que a anterior (veja o tópico Custos).
+Cada ascensão custa um pouco mais que a anterior, e fica bem mais cara a cada reencarnação (veja o tópico Custos).
 
 ## Custos de cada ascensão
 
@@ -451,13 +451,15 @@ Cada ascensão = Missão de Ascensão + dinheiro. A missão cresce a cada patama
 
 - **100 → 200**: 300 monstros, 400 minérios, 75 mil de XP, entregar 16 Fragmentos e 4 Ascensão Nv.100 + $1.000.000
 - **200 → 300**: o dobro da missão + $2.500.000
-- **300 → 400**: o triplo (e pescar) + $5.000.000
-- **400 → 500**: 4x + $10.000.000
-- **500 → 600**: 5x + 1 Núcleo Astral + $20.000.000
-- **600 → 700**: 6x + 2 Núcleos + $35.000.000
-- **700 → 800**: 7x + 3 Núcleos + $50.000.000
-- **800 → 900**: 8x + 4 Núcleos + $75.000.000
-- **900 → 1000**: 9x + 5 Núcleos + $100.000.000
+- **300 → 400**: o triplo (e pescar) + $4.000.000
+- **400 → 500**: 4x + $4.700.000
+- **500 → 600**: 5x + 1 Núcleo Astral + $5.000.000
+- **600 → 700**: 6x + 2 Núcleos + $5.300.000
+- **700 → 800**: 7x + 3 Núcleos + $5.650.000
+- **800 → 900**: 8x + 4 Núcleos + $6.050.000
+- **900 → 1000**: 9x + 5 Núcleos + $6.500.000
+
+Esses preços valem até a **1ª reencarnação**. A partir da **2ª**, cada reencarnação deixa o dinheiro da ascensão **50% mais caro** (acumulado): 2ª x1,5, 3ª x2,25, 4ª x3,4...
 
 O Altar mostra o que você já tem e o que falta.
 
