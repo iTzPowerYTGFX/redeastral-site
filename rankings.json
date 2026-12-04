@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T17:55:50Z",
+  "atualizado": "2026-12-04T18:36:42Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -35,8 +35,8 @@
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 32727},
       {"nome": "TagaYato_", "valor": 25671},
-      {"nome": "_MitKan22", "valor": 22265},
-      {"nome": "_Flos7304", "valor": 18376},
+      {"nome": "_MitKan22", "valor": 22272},
+      {"nome": "_Flos7304", "valor": 18402},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
       {"nome": "_Jpzin001", "valor": 6846},
@@ -46,9 +46,9 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 2127},
-      {"nome": "_Flos7304", "valor": 1950},
+      {"nome": "_Flos7304", "valor": 1976},
       {"nome": "TagaYato_", "valor": 1591},
-      {"nome": "_MitKan22", "valor": 954},
+      {"nome": "_MitKan22", "valor": 961},
       {"nome": "_Jpzin001", "valor": 315},
       {"nome": "_M_na_voz", "valor": 133},
       {"nome": "_TioDoPave9665", "valor": 69},
@@ -73,7 +73,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 68741362.86},
       {"nome": "TagaYato_", "valor": 9627402.78},
-      {"nome": "_MitKan22", "valor": 7122060.67},
+      {"nome": "_MitKan22", "valor": 7201918.27},
       {"nome": "_Kroven_1611", "valor": 5278500},
       {"nome": "_Jpzin001", "valor": 3394131.35},
       {"nome": "_Flos7304", "valor": 1447301.03},
@@ -400,7 +400,7 @@
       {"nome": "DullLucasdeolro", "valor": 2902260},
       {"nome": "TagaYato_", "valor": 531651},
       {"nome": "_Jpzin001", "valor": 413389},
-      {"nome": "_MitKan22", "valor": 317536},
+      {"nome": "_MitKan22", "valor": 317544},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11719},
       {"nome": "_Flos7304", "valor": 6918},
@@ -411,7 +411,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 609048},
       {"nome": "TagaYato_", "valor": 123463},
-      {"nome": "_MitKan22", "valor": 48123},
+      {"nome": "_MitKan22", "valor": 48131},
       {"nome": "_Jpzin001", "valor": 18913},
       {"nome": "_Flos7304", "valor": 1016},
       {"nome": "_Kroven_1611", "valor": 188},
