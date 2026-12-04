@@ -6,6 +6,29 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.17.1 — Ascensão mais barata, classes revisadas e minérios do Abismo
+
+*05/12/2026*
+
+**Ascensão mais barata** (dinheiro para ascender no Altar)
+- 100 → 200: **$1.000.000** · 200 → 300: **$2.500.000** · 300 → 400: **$4.000.000** (era $5M) · 400 → 500: **$4.700.000** (era $10M)
+- 500 → 600: **$5.000.000** (era $20M) · 600 → 700: **$5.300.000** (era $35M) · 700 → 800: **$5.650.000** (era $50M) · 800 → 900: **$6.050.000** (era $75M) · 900 → 1000: **$6.500.000** (era $100M)
+- Esses preços valem até a **1ª reencarnação**. A partir da **2ª**, cada reencarnação deixa a ascensão **50% mais cara** (acumulado). O Altar mostra o preço certo de cada um.
+
+**Classes revisadas** (habilidades obrigatórias para ascender e com bônus de XP)
+- **Mago**: Encantamento e Alquimia (saíram Forja e Pesca).
+- **Ferreiro**: Forja, Mineração, Machados e **Armas Pesadas** (no lugar de Encantamento).
+- **Fazendeiro**: Agricultura, Domesticação, Pesca e **Culinária** (no lugar de Alquimia).
+- **Marinheiro**: Pesca, Armas Pesadas e Acrobacia (saiu Alquimia).
+- **Cozinheiro**: Culinária, Agricultura, Pesca e **Domesticação** (no lugar de Alquimia).
+- **Explorador**: Lenhador, Escavação, Acrobacia e **Mineração** (no lugar de Agricultura).
+- **Batedor**: Arqueria, Lenhador, Acrobacia e **Domesticação** (no lugar de Escavação).
+- **Rei/Rainha**: Espadas, Defesa, Encantamento e **Armas Pesadas** (no lugar de Forja).
+- As raças não mudaram.
+
+**Correções**
+- Minérios do **Abismo** que viravam **bloco de nota** ao quebrar agora dropam certo (minério bruto, Toque Suave, Fortuna e XP), inclusive os que já estavam no mapa.
+
 ## v1.17.0 — Capture a Bandeira, Corrida Parkour, Arena PvP e Drop de Encantamentos
 
 *30/11/2026*
