@@ -196,10 +196,10 @@ Vencer toca o **som de conquista** do Minecraft e solta o **Troféu Divino**.
 
 ![Troféus](midia/abismo/trofeus.png)
 
-Cada chefe solta **1 troféu** quando morre. Coloque como um bloco: vira um **globo de vidro** com o chefe **bem pequeno girando devagar** lá dentro.
+Cada chefe solta **1 troféu** quando morre. Coloque como um bloco: aparece um **suporte com um globo de vidro pequeno** em cima e o chefe **em miniatura girando devagar** lá dentro.
 
-- O do **Cavaleiro Sombrio** é o **Troféu Divino**: moldura e base de ouro, coroa, brilho e partículas.
-- Quebrar o globo **devolve o troféu** (não quebra com explosão nem pistão).
+- O do **Cavaleiro Sombrio** é o **Troféu Divino**: suporte e moldura de ouro, asas, coroa com ametista e partículas.
+- **Bata no troféu** para guardar de volta. Só quem colocou (ou um admin) consegue pegar. Explosão e pistão não mexem nele.
 - Não dá para colocar dentro dos templos.
 
 ## Captura dos chefes
