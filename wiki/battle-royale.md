@@ -11,7 +11,7 @@ Até **30 jogadores** chegam de avião no mapa **Erangel**, saltam onde quiserem
 
 ## Como entrar
 
-- **`/br entrar`** ou clique no **NPC do Battle Royale** no lobby. Você entra na **fila** e vai para o **lobby de espera**, onde escolhe o **personagem** (hoje o **Comandante**: +1 de dano nas armas, +5% de munição, +2 de vida e +2 de defesa; as falas de combate são a voz dele).
+- **`/br entrar`** ou clique no **NPC do Battle Royale** no lobby. Você entra na **fila** e vai para o **lobby de espera**, onde escolhe o **personagem** (hoje o **Comandante**: +1 de dano nas armas, +5% de munição, +2 de vida e +2 de defesa; as falas de combate são a voz dele). No lobby de espera seus itens do survival ficam guardados e você fica no modo aventura; ao sair da fila eles voltam.
 - Com **2 jogadores** começa a contagem de **60 segundos**. Com a fila cheia (**30**), começa em 10 segundos.
 - **`/br sair`** sai da fila (ou desiste da partida).
 - **`/br status`** mostra a fila. **`/br stats`** mostra suas vitórias e abates; **`/br top`** é o ranking.

@@ -21,6 +21,8 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 **Guerra**
 - Trajes militares no Java: as quinas e laterais não ficam mais separadas nem com buracos.
 - Treino contra bots: o lobby mostra a contagem do treino (antes mostrava o mínimo de jogadores, como se faltasse alguém).
+- Lobby de espera: os itens do survival ficam guardados (voltam ao sair da fila ou no fim da partida) e todo mundo fica no modo aventura.
+- Se a partida der erro ao começar, os jogadores recebem os itens de volta em vez de ficarem presos no lobby.
 
 ## v1.19.0 — Guerra: trajes militares, caixas, granada, personagens e Bunker
 
