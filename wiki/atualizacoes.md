@@ -13,11 +13,14 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 **Abismo**
 - Todos os chefes têm **+50% de armadura** e **+10% de vida**.
 - Os chefes ficam **mais fortes com mais jogadores** na arena: +35% de vida e +12% de dano para cada jogador a mais.
-- O **Cavaleiro Sombrio** ganhou modelo novo (o mesmo do troféu), que agora aparece certinho no Bedrock.
+- O **Cavaleiro Sombrio** voltou a ter os ataques animados (modelo e animações originais) e recebeu um ajuste para o Bedrock.
+- **Templos e círculos de ritual**: os blocos não quebram mais; dá para colocar blocos, mas eles somem depois do tempo de descanso do altar.
+- **Sem voo no Abismo**: o `/fly` não funciona lá.
 - O **Predador Ancestral** ficou **3 vezes maior**.
 
 **Guerra**
 - Trajes militares no Java: as quinas e laterais não ficam mais separadas nem com buracos.
+- Treino contra bots: o lobby mostra a contagem do treino (antes mostrava o mínimo de jogadores, como se faltasse alguém).
 
 ## v1.19.0 — Guerra: trajes militares, caixas, granada, personagens e Bunker
 

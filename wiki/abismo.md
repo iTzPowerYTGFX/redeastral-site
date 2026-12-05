@@ -56,6 +56,7 @@ Cada região tem o bioma dela (cor do céu e da névoa, partículas e sons).
 - **PvP ligado**.
 - **Morreu, perdeu os itens.** Você renasce na sua cama ou no spawn da sua proteção; sem nenhum deles, no lobby.
 - **Não dá para marcar casa** (`/sethome`) nem usar cama. Para sair, use o portal de volta ou `/home`.
+- **Não dá para voar**: o `/fly` não funciona no Abismo (nem para VIP).
 - Só se entra **pelo portal**: `/tpa`, `/warp` e `/back` não levam para dentro.
 
 > Atenção: entre preparado. Leve comida, tochas, armadura boa e só o que você aceita perder.
@@ -137,7 +138,7 @@ O Abismo tem **6 templos** espalhados pelo mundo, cada um com um chefe. Os 5 pri
 ![Cidadela do Cavaleiro Sombrio](midia/abismo/templo-cavaleiro.png)
 :::
 
-Os templos são **protegidos**: não dá para quebrar, construir, explodir nem pôr fogo neles.
+Os templos são **protegidos**: os blocos não quebram, não explodem e não pegam fogo. Dá para **colocar blocos** lá dentro (para se proteger na luta), mas eles **somem** depois do tempo de descanso do altar: 3 minutos (20 no Cavaleiro).
 
 ### Como chamar um chefe
 
@@ -244,6 +245,7 @@ Clique no altar com **qualquer Essência do Abismo** (gasta 1) e começa uma **i
 - No fim, uma **espiral de almas** sobe do altar e faz aparecer no chão **blocos de ouro, esmeralda, diamante e netherite**, e **baús** com o loot do Abismo (o seu loot, com a sua patente).
 - Os baús somem em **10 minutos**. O loot é **individual**: cada jogador que abre o baú recebe o seu.
 - O altar descansa **20 minutos** depois de usado. Aí o círculo volta a ser como era: os prêmios que ninguém pegou somem.
+- Os blocos do círculo **não quebram** (os prêmios e os baús sim). Blocos que você colocar lá somem depois de 20 minutos.
 
 | Estágios vencidos | Recompensa |
 | --- | --- |
