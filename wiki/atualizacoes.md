@@ -6,6 +6,19 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.19.1 — Chefes do Abismo mais fortes e trajes corrigidos
+
+*05/12/2026*
+
+**Abismo**
+- Todos os chefes têm **+90% de vida** e **+10 de armadura**.
+- Os chefes ficam **mais fortes com mais jogadores** na arena: +35% de vida e +12% de dano para cada jogador a mais.
+- O **Cavaleiro Sombrio** ganhou modelo novo (o mesmo do troféu), que agora aparece certinho no Bedrock.
+- O **Predador Ancestral** ficou **3 vezes maior**.
+
+**Guerra**
+- Trajes militares no Java: as quinas e laterais não ficam mais separadas nem com buracos.
+
 ## v1.19.0 — Guerra: trajes militares, caixas, granada, personagens e Bunker
 
 *05/12/2026*
