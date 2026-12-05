@@ -6,6 +6,31 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.19.0 — Guerra: trajes militares, caixas, granada, personagens e Bunker
+
+*05/12/2026*
+
+**Trajes militares**
+- O traje militar antigo saiu e entraram **7 trajes** com modelo 3D: Mercenário (igual ao diamante), Batedor, Tropa de Choque, Militar, SAS, Insurgente e Operações Especiais.
+- Traje completo (4 peças iguais) dá **+2 de armadura e +1 de resistência**. O traje antigo virou o Militar novo sozinho, com a mesma força.
+
+**Minigames de guerra (Battle Royale e Capture a Bandeira)**
+- **Caixas militares** no lugar dos baús: Munição, Médica, Armas e Suprimentos.
+- **Lobby de espera**: ao entrar na fila você vai para uma sala pequena e escolhe o **personagem**. O primeiro é o **Comandante** (+1 de dano nas armas, +5% de munição, +2 de vida e +2 de defesa).
+- **Battle Royale**: trajes espalhados pelas caixas, **Bunker Reforçado** com guardas e o melhor loot, e o Supply Drop não cai mais fora do mapa nem na tempestade.
+
+**Novos itens e blocos**
+- **Granada**: arremessa e explode com a força de um TNT, sem quebrar blocos.
+- **Galão e Barril de Combustível**: explodem com tiro e deixam fogo em volta.
+- Blocos de guerra: caixas, galão, barril e placas.
+
+**Abismo**
+- Chefes dos templos e Cavaleiro Sombrio: **+70% de defesa** e golpes de 30 de dano ou mais tiram **25% menos** neles.
+
+**Correções**
+- As armas **Uzi, AWP e Cano Duplo** apareciam roxas e pretas no Java.
+- **/heal** voltou para VIP+, Streamer, TikToker e VTuber.
+
 ## v1.18.0 — Abismo 2.0: mundo novo, templos e chefes
 
 *05/12/2026*

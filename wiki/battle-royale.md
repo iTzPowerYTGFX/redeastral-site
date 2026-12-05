@@ -11,7 +11,7 @@ Até **30 jogadores** chegam de avião no mapa **Erangel**, saltam onde quiserem
 
 ## Como entrar
 
-- **`/br entrar`** ou clique no **NPC do Battle Royale** no lobby. Você entra na **fila**.
+- **`/br entrar`** ou clique no **NPC do Battle Royale** no lobby. Você entra na **fila** e vai para o **lobby de espera**, onde escolhe o **personagem** (hoje o **Comandante**: +1 de dano nas armas, +5% de munição, +2 de vida e +2 de defesa; as falas de combate são a voz dele).
 - Com **2 jogadores** começa a contagem de **60 segundos**. Com a fila cheia (**30**), começa em 10 segundos.
 - **`/br sair`** sai da fila (ou desiste da partida).
 - **`/br status`** mostra a fila. **`/br stats`** mostra suas vitórias e abates; **`/br top`** é o ranking.
@@ -33,10 +33,19 @@ Até **30 jogadores** chegam de avião no mapa **Erangel**, saltam onde quiserem
 
 ## Loot
 
-- As casas têm **baús** com armas do servidor (já com munição), armaduras, comida e poções. Cada partida sorteia onde eles aparecem.
-- De tempo em tempo cai um **Supply Drop** dentro da zona (o chat avisa as coordenadas): às vezes só **suprimentos**, às vezes **armas** mais fortes.
+- No lugar dos baús o mapa tem **caixas militares**. Cada partida sorteia onde aparecem:
+  - **Munição**: munição variada (às vezes granada).
+  - **Médica**: poções de cura e regeneração, às vezes maçã dourada e, bem raro, Cura Instantânea II.
+  - **Armas**: sempre vem arma com munição.
+  - **Suprimentos**: armaduras, comida, poções e as peças dos **trajes militares**. Junte as 4 peças do mesmo traje para ganhar bônus de defesa.
+- **Galões e barris** explodem se levarem tiro.
+- De tempo em tempo cai um **Supply Drop** (o chat avisa as coordenadas): às vezes só **suprimentos**, às vezes **armas** mais fortes. Ele cai sempre **dentro do mapa e na área segura**.
 - Raridades: **elytra** é bem rara e vem quase quebrada; **fogos de artifício** são raros; a **Minigun** é extremamente rara (só no Supply Drop de armas).
 - A vida **não regenera sozinha**: cure com poções e maçãs douradas.
+
+## Bunker Reforçado
+
+Todo mapa tem um **Bunker Reforçado** (o chat avisa onde no começo da partida), com o **melhor loot do mapa** e trajes mais fortes. Soldados protegem: **Sentinelas** fracas nas entradas, **Guardas** no salão e a **Elite** armada nas 4 salas de loot. Do lado de fora tem barris e galões explosivos.
 
 ## Trampolins
 

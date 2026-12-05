@@ -3,7 +3,7 @@
 28 armas com **modelo 3D** (no Java e no Bedrock): pistolas, submetralhadoras, fuzis, metralhadoras, escopetas e snipers. Cada uma usa um tipo de munição e pode ganhar encantamentos próprios.
 
 <!-- capa: midia/armas/capa.png -->
-<!-- busca: armas, arma, supply drop, drop, paraquedas, bancada de armeiro, armeiro, planta azul, peças, pecas, traje militar, kevlar, guns, tiro, atirar, munição, municao, bala, pistola, fuzil, sniper, escopeta, metralhadora, minigun, railgun, ak, awp, municao maxima, tiro preciso, recarregar, mira -->
+<!-- busca: armas, arma, supply drop, drop, paraquedas, bancada de armeiro, armeiro, planta azul, peças, pecas, traje militar, trajes, mercenario, batedor, choque, sas, insurgente, operacoes especiais, granada, galao, barril, caixa militar, kevlar, guns, tiro, atirar, munição, municao, bala, pistola, fuzil, sniper, escopeta, metralhadora, minigun, railgun, ak, awp, municao maxima, tiro preciso, recarregar, mira -->
 
 > Para ter uma arma: monte na **Bancada de Armeiro** com a **Planta Azul** e as peças, ou tenha muita sorte num **Supply Drop**.
 
@@ -11,7 +11,7 @@
 
 De tempo em tempo (30 a 60 min) uma caixa militar **cai do céu de paraquedas** perto de um jogador, e o chat avisa as coordenadas. A caixa solta fumaça para ser achada e **quem abrir primeiro leva**.
 
-Dentro vem munição, comida, materiais, **peças de arma**, às vezes **Plantas Azuis** e partes do **Traje Militar**. Muito raramente vem uma **arma pronta**. A caixa some depois de 10 minutos ou quando esvazia.
+Dentro vem munição, comida, materiais, **peças de arma**, às vezes **Plantas Azuis** e peças dos **Trajes Militares**. Muito raramente vem uma **arma pronta**. A caixa some depois de 10 minutos ou quando esvazia.
 
 ## Bancada de Armeiro
 
@@ -38,16 +38,32 @@ Algumas armas fortes (Desert Eagle, SCAR, Minigun, M107, Railgun, AA-12) pedem p
 
 Peças e plantas vêm do **Supply Drop** e dos **baús de estrutura**.
 
-## Traje Militar
+## Trajes Militares
 
-Capacete, colete, calça e botas com camuflagem, no nível do **Netherite Vermelho**. Monte na Bancada de Armeiro com **Placas de Kevlar** e **Tecido Militar**, ou ache pronto no Supply Drop (raro).
+São **7 trajes** com modelo 3D (capacete ou óculos, colete, farda e botas). Do mais fraco ao mais forte:
 
-| Parte | Kevlar | Tecido |
+| Nível | Traje | Armadura (capacete / colete / farda / botas) |
 |---|---|---|
-| Capacete | 5 | 3 |
-| Colete | 8 | 5 |
-| Calça | 7 | 4 |
-| Botas | 4 | 2 |
+| 1 | Mercenário | 3 / 8 / 6 / 3 (igual ao diamante) |
+| 2 | Batedor | 3 / 8 / 6 / 3, mais resistência |
+| 3 | Tropa de Choque | 3 / 8 / 7 / 3 |
+| 4 | Militar | 4 / 9 / 7 / 4 |
+| 5 | SAS | 4 / 9 / 8 / 4 |
+| 6 | Insurgente | 5 / 9 / 8 / 4 |
+| 7 | Operações Especiais | 5 / 10 / 8 / 5 |
+
+- Vestindo as **4 peças do mesmo traje** você ganha **+2 de armadura e +1 de resistência**.
+- Monte na **Bancada de Armeiro** com **Placas de Kevlar** e **Tecido Militar**: clique num traje da bancada e escolha entre os 7 (os mais fortes custam mais). Também vem no Supply Drop (raro).
+- O traje militar antigo virou o **Militar** novo sozinho, com a mesma força.
+
+## Granada, galões e barris
+
+- **Granada**: clique direito para arremessar. Explode ao bater com a força de um **TNT**, sem quebrar blocos. Receita: gancho de armadilha em cima, ferro dos lados e embaixo, TNT no meio (dá 2).
+- **Galão** e **Barril de Combustível**: **explodem se levarem tiro** (galão 1,5x e barril 3x o TNT), sem quebrar blocos, e deixam fogo em volta por alguns segundos.
+
+## Blocos de guerra
+
+Caixas militares (Munição, Médica, Armas e Suprimentos), galão, barril e placas (minas, radiação, campo de tiro e bandeira de perigo). Têm modelo 3D no Java e no Bedrock. Nos minigames de guerra as caixas guardam o loot.
 
 ## Como atirar
 
