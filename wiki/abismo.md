@@ -3,7 +3,7 @@
 Uma dimensão escura e perigosa: um mundo que mistura o Overworld com o Nether, **6 templos com chefes**, o Cavaleiro Sombrio, masmorras com os melhores baús do servidor, 7 minérios novos e o traje mágico SpectreBound.
 
 <!-- capa: midia/abismo/capa.png -->
-<!-- busca: abismo, abismo 2.0, templo, templos, reliquia, relíquia, marca, trofeu, troféu, bussola dos templos, orbe lendario, chefes, predador ancestral, grande cacador, o velado, carrasco sangrento, palhaco profano, cidadela, dimensao, ritual, rituais, altar, invasao, estagios, ilhas flutuantes, floresta palida, vale dos ossos, jardim de cristal, trevas profundas, mar de trevas, portal, coracao, cavaleiro, sombrio, chefe, boss, terror, masmorra, cripta, santuario, torre, minerios, cristal do eco, alma errante, hematita, sol negro, onix sombrio, rosa abissal, abissita, spectrebound, traje, essencia, sanidade, mare sombria, lanterna, tonico, selo, forjaabismo -->
+<!-- busca: abismo, abismo 2.0, templo, templos, selo, selos, talisma, reliquia, marca, trofeu, troféu, bussola dos templos, orbe lendario, chefes, predador ancestral, grande cacador, o velado, carrasco sangrento, palhaco profano, cidadela, dimensao, ritual, rituais, altar, invasao, estagios, ilhas flutuantes, floresta palida, vale dos ossos, jardim de cristal, trevas profundas, mar de trevas, portal, coracao, cavaleiro, sombrio, chefe, boss, terror, masmorra, cripta, santuario, torre, minerios, cristal do eco, alma errante, hematita, sol negro, onix sombrio, rosa abissal, abissita, spectrebound, traje, essencia, sanidade, mare sombria, lanterna, tonico, selo, forjaabismo -->
 
 ![Os chefes do Abismo e o Cavaleiro Sombrio](midia/abismo/capa.png)
 
@@ -139,26 +139,28 @@ Os templos são **protegidos**: não dá para quebrar, construir, explodir nem p
 
 ### Como chamar um chefe
 
-![Relíquias](midia/abismo/reliquias.png)
+![Selos dos chefes](midia/abismo/selos.png)
 
-1. Faça a **Relíquia** do chefe na bancada (ou no `/forjaabismo`): **4 lingotes** do metal do templo nos cantos, **4 essências** dos mortos nos lados e o **Coração do Abismo** no meio.
+Os chefes são chamados com **Selos** (talismãs antigos), **não com essência**. As essências continuam caindo dos chefes normalmente.
+
+1. Faça o **Selo** do chefe na bancada (ou no `/forjaabismo`): **4 lingotes** do metal do templo nos cantos, **4 essências** dos mortos nos lados e o **Coração do Abismo** no meio.
 2. Vá até o templo (a **Bússola dos Templos** mostra o caminho).
-3. Com a relíquia na mão, **clique direito dentro do templo** (perto do altar, o bloco escuro com 4 velas).
+3. Com o selo na mão, **clique direito dentro do templo** (perto do altar, o bloco escuro com 4 velas).
 
-Clicou no altar sem o item? O **chat mostra o que precisa** para chamar aquele chefe.
+Clicou no altar sem o selo? O **chat mostra o que precisa** para chamar aquele chefe.
 
-| Relíquia | Lingotes | Essências |
+| Selo | Lingotes | Essências |
 |---|---|---|
-| Predador Ancestral | Cristal do Eco | Zumbi Instável |
-| Grande Caçador | Alma Errante | Esqueleto Instável |
-| O Velado | Ônix Sombrio | Esqueleto Wither |
-| Carrasco Sangrento | Hematita | Servo do Cavaleiro |
-| Palhaço Profano | Rosa Abissal | Zumbi Instável |
+| Selo do Predador | Cristal do Eco | Zumbi Instável |
+| Selo do Caçador | Alma Errante | Esqueleto Instável |
+| Selo do Velado | Ônix Sombrio | Esqueleto Wither |
+| Selo do Carrasco | Hematita | Servo do Cavaleiro |
+| Selo do Palhaço | Rosa Abissal | Zumbi Instável |
 
 **Durante a luta:**
 - Toca a **trilha de chefe** para quem está no templo (o Cavaleiro tem a trilha dele).
 - O chefe **não sai da arena**. Ele tem barra de vida no topo da tela.
-- Se **todo mundo sair do templo por 3 minutos**, o chefe volta a dormir e a relíquia **volta para quem chamou**.
+- Se **todo mundo sair do templo por 3 minutos**, o chefe volta a dormir e o selo **volta para quem chamou**.
 - Depois de vencer, o altar daquele templo descansa **3 minutos**.
 
 **Quando o chefe cai:** toca o **som de vitória**, e cai:
@@ -404,7 +406,7 @@ Todos na **bancada** (ou no `/forjaabismo`):
 | Núcleo Espectral | traje na bancada | Fragmento do Terror em cima do Fragmento dos Mortos |
 | Lanterna Abissal | na mão secundária, a sanidade cai bem mais devagar | 4 lingotes de Cristal do Eco, 2 de Alma Errante, 2 Essências do Encapuzado e 1 Lanterna das Almas no meio |
 | Tônico da Lucidez (faz 2) | clique direito: +50 de sanidade e visão no escuro | Bagas Brilhantes, 2 Fragmentos de Ametista, Essência do Palhaço e Frasco de Vidro |
-| Relíquias (5) | perto do altar do templo: chama o chefe secundário | 4 lingotes do metal do templo, 4 essências e o Coração do Abismo no meio (veja **Templos e chefes**) |
+| Selos dos chefes (5) | dentro do templo: chama o chefe secundário | 4 lingotes do metal do templo, 4 essências e o Coração do Abismo no meio (veja **Templos e chefes**) |
 | Selo do Cavaleiro | perto do altar da Cidadela: chama o Cavaleiro Sombrio | As 5 Marcas em cima e dos lados, 1 Bloco de Netherite no meio e 1 Coração do Abismo embaixo |
 | Bússola dos Templos | aponta para os 6 templos (clique direito troca) | Bússola no meio, 4 lingotes de Cristal do Eco nos cantos e 4 de Alma Errante nos lados |
 | Varinha Abissal | 3 lasers que seguem o alvo e acertam sempre | Liga Abissal no cabo, Núcleo Espectral na ponta e 2 Essências do Cavaleiro Sombrio |

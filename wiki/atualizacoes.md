@@ -16,7 +16,7 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 **6 templos e chefes**
 - Os 5 mobs de terror (os de modelo) viraram **chefes secundários**, cada um no seu templo: **Predador Ancestral**, **Grande Caçador**, **O Velado**, **Carrasco Sangrento** e **Palhaço Profano**. Mais vida, mais armadura e habilidades novas.
-- Chame com a **Relíquia** do chefe, perto do altar do templo. A **Bússola dos Templos** mostra o caminho.
+- Chame com o **Selo** do chefe (um talismã), dentro do templo. A **Bússola dos Templos** mostra o caminho.
 - Cada vitória dá **1 Troféu** (sempre), essências do chefe e **1 Marca** para cada um que lutou. Com as **5 Marcas** se faz o **Selo do Cavaleiro**.
 - O **Cavaleiro Sombrio** não aparece mais sozinho: ele mora na **Cidadela** e só vem pelo Selo, no altar dela.
 - Trilha sonora própria nas lutas, som de vitória nos chefes secundários e som de conquista no Cavaleiro.
