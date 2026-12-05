@@ -17,7 +17,11 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 **Minigames de guerra (Battle Royale e Capture a Bandeira)**
 - **Caixas militares** no lugar dos baús: Munição, Médica, Armas e Suprimentos.
 - **Lobby de espera**: ao entrar na fila você vai para uma sala pequena e escolhe o **personagem**. O primeiro é o **Comandante** (+1 de dano nas armas, +5% de munição, +2 de vida e +2 de defesa).
-- **Battle Royale**: trajes espalhados pelas caixas, **Bunker Reforçado** com guardas e o melhor loot, e o Supply Drop não cai mais fora do mapa nem na tempestade.
+- **Battle Royale**: trajes espalhados pelas caixas, **Bunker Reforçado** com guardas e o melhor loot (aparece no minimapa), e o Supply Drop não cai mais fora do mapa nem na tempestade.
+- Caixas novas **aparecem sozinhas** durante as partidas (1 a 3 juntas, com fumaça).
+- O Comandante é grátis para todos. Dá para jogar **Sem herói** (sem bônus e sem as falas). O treino contra bots também passa pelo lobby.
+- **Treino Difícil e Máximo**: os bots pilotam os veículos de guerra, jogam granadas e tentam invadir o Bunker.
+- **Survival**: caixas militares aparecem sozinhas de vez em quando (Suprimentos, Munição ou Médica, nunca de armas).
 
 **Novos itens e blocos**
 - **Granada**: arremessa e explode com a força de um TNT, sem quebrar blocos.
