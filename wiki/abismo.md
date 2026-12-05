@@ -112,12 +112,12 @@ O Abismo tem **6 templos** espalhados pelo mundo, cada um com um chefe. Os 5 pri
 
 | Templo | Chefe | Onde (X, Z) | Vida |
 |---|---|---|---|
-| Covil do Predador | **Predador Ancestral** | 1250, -950 | 6.384 |
-| Pavilhão do Caçador | **Grande Caçador** | -1450, -1150 | 7.448 |
-| Santuário Velado | **O Velado** | -1100, 1500 | 8.512 |
-| Cadafalso de Sangue | **Carrasco Sangrento** | 1650, 1350 | 10.108 |
-| Circo Profano | **Palhaço Profano** | 150, 2100 | 11.970 |
-| Cidadela do Cavaleiro Sombrio | **Cavaleiro Sombrio** | -2700, 350 | 23.940 |
+| Covil do Predador | **Predador Ancestral** | 1250, -950 | 3.696 |
+| Pavilhão do Caçador | **Grande Caçador** | -1450, -1150 | 4.312 |
+| Santuário Velado | **O Velado** | -1100, 1500 | 4.928 |
+| Cadafalso de Sangue | **Carrasco Sangrento** | 1650, 1350 | 5.852 |
+| Circo Profano | **Palhaço Profano** | 150, 2100 | 6.930 |
+| Cidadela do Cavaleiro Sombrio | **Cavaleiro Sombrio** | -2700, 350 | 13.860 |
 
 > A vida da tabela é para **1 jogador**. Cada jogador a mais na arena deixa o chefe com **+35% de vida** e **+12% de dano**. Todos têm armadura altíssima.
 
@@ -186,7 +186,7 @@ Na bancada: **bússola** no meio, **4 lingotes de Cristal do Eco** nos cantos e 
 ::: lado
 ![Cavaleiro Sombrio](midia/abismo/mob-cavaleiro.png) {80%}
 +++
-O chefe principal do Abismo, com **23.940 de vida**. Ele **não aparece mais sozinho**: mora na **Cidadela do Cavaleiro Sombrio** (X -2700, Z 350).
+O chefe principal do Abismo, com **13.860 de vida**. Ele **não aparece mais sozinho**: mora na **Cidadela do Cavaleiro Sombrio** (X -2700, Z 350).
 
 Para chamar: **Selo do Cavaleiro** na mão, **clique direito perto do altar** da Cidadela.
 

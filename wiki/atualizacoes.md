@@ -11,7 +11,7 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 *05/12/2026*
 
 **Abismo**
-- Todos os chefes têm **+90% de vida** e **+10 de armadura**.
+- Todos os chefes têm **+90% de armadura** e **+10% de vida**.
 - Os chefes ficam **mais fortes com mais jogadores** na arena: +35% de vida e +12% de dano para cada jogador a mais.
 - O **Cavaleiro Sombrio** ganhou modelo novo (o mesmo do troféu), que agora aparece certinho no Bedrock.
 - O **Predador Ancestral** ficou **3 vezes maior**.
