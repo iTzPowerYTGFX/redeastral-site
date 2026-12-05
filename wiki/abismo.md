@@ -143,7 +143,9 @@ Os templos são **protegidos**: não dá para quebrar, construir, explodir nem p
 
 1. Faça a **Relíquia** do chefe na bancada (ou no `/forjaabismo`): **4 lingotes** do metal do templo nos cantos, **4 essências** dos mortos nos lados e o **Coração do Abismo** no meio.
 2. Vá até o templo (a **Bússola dos Templos** mostra o caminho).
-3. Com a relíquia na mão, **clique direito perto do altar** do templo (o bloco escuro com 4 velas).
+3. Com a relíquia na mão, **clique direito dentro do templo** (perto do altar, o bloco escuro com 4 velas).
+
+Clicou no altar sem o item? O **chat mostra o que precisa** para chamar aquele chefe.
 
 | Relíquia | Lingotes | Essências |
 |---|---|---|

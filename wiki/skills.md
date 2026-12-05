@@ -204,7 +204,7 @@ tamanho: 105%
 :::
 
 ::: raca Tritão
-habilidades: Pesca, Acrobacia
+habilidades: Pesca, Alquimia
 atributos: +20 Regeneração, +3 Agilidade, +30 Sabedoria
 tamanho: 100%
 :::
@@ -249,7 +249,7 @@ especial: **Olhos do Escuro**: Visão Noturna abaixo da altura Y 50.
 :::
 
 ::: raca Demônio
-habilidades: Armas Pesadas, Alquimia
+habilidades: Armas Pesadas, Forja
 atributos: +5 Força, +3 Resistência, -20 Sabedoria
 tamanho: 110%
 especial: **Pele Infernal**: -60% de dano de fogo e lava. Resistência ao Fogo no Nether.
@@ -290,7 +290,7 @@ especial: **Estômago de Hobbit**: 40% de chance de não perder fome.
 :::
 
 ::: raca Silvestre
-habilidades: Lenhador, Agricultura
+habilidades: Domesticação, Agricultura
 atributos: +6 Vida, +15 Regeneração, -4 Agilidade
 tamanho: 115%
 especial: **Fotossíntese**: Regeneração I de dia.
@@ -304,7 +304,7 @@ especial: **Sem Fôlego**: Imune a veneno e -50% de dano por afogamento.
 :::
 
 ::: raca Nômade
-habilidades: Escavação, Mineração
+habilidades: Escavação, Domesticação
 atributos: +3 Agilidade, +3 Resistência
 tamanho: 100%
 especial: **Areia nos Pés**: Velocidade I em desertos e badlands e 25% de chance de não perder fome.
