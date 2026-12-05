@@ -45,7 +45,14 @@ Até **30 jogadores** chegam de avião no mapa **Erangel**, saltam onde quiserem
 
 ## Bunker Reforçado
 
-Todo mapa tem um **Bunker Reforçado** (o chat avisa onde no começo da partida), com o **melhor loot do mapa** e trajes mais fortes. Soldados protegem: **Sentinelas** fracas nas entradas, **Guardas** no salão e a **Elite** armada nas 4 salas de loot. Do lado de fora tem barris e galões explosivos.
+Todo mapa tem um **Bunker Reforçado** (o chat avisa onde no começo da partida), com o **melhor loot do mapa** e trajes mais fortes. Soldados protegem: **Sentinelas** fracas nas entradas, **Guardas** no salão e a **Elite** armada nas 4 salas de loot. Do lado de fora tem barris e galões explosivos. Os guardas **se mexem**: quando um leva tiro, os colegas por perto correm até ele para dar cobertura e miram em quem atirou.
+
+## Treino contra bots
+
+- **`/br treino`**: escolha a dificuldade (Fácil, Normal, Difícil, Máximo) e o **formato**: **Solo**, **Duplas**, **Trios**, **Esquadrões** ou **20 contra 20**.
+- Nos times você ganha **bots aliados** (nome verde). Eles **te seguem e dão cobertura**, indo para cima de quem te atacar. `/br aliados livre` faz cada um ir pelo seu caminho; `/br aliados seguir` volta.
+- **Amigos e outros jogadores podem entrar**: enquanto o treino não começa, use `/br entrar`. Quem cria escolhe no menu se eles ficam **no seu time** ou **contra você**.
+- Vence o último time vivo. Treino não dá prêmios.
 
 ## Trampolins
 
@@ -72,6 +79,7 @@ Pela ilha tem **24 trampolins** (slime com borda azul). Pise e você é lançado
 - Entrar na fila: `/br entrar`
 - Sair: `/br sair`
 - Fila e partida: `/br status`
+- Treino contra bots: `/br treino` (aliados: `/br aliados seguir|livre`)
 - Suas estatísticas: `/br stats`
 - Ranking: `/br top`
 - Guia no jogo: `/guia br`

@@ -6,6 +6,23 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.20.0 — Treinos em times, economia e torretas na Bandeira
+
+*05/12/2026*
+
+**Battle Royale**
+- Treino contra bots em **Duplas, Trios, Esquadrões e 20 contra 20**, com **bots aliados** que te seguem e dão cobertura (ou vão cada um pelo seu caminho: `/br aliados livre`).
+- **Amigos e outros jogadores** podem entrar no treino (`/br entrar` enquanto ele não começa), no seu time ou contra você.
+- Os guardas do **Bunker Reforçado** se mexem e correm para dar cobertura quando um colega é atingido.
+- O placar mostra o **herói escolhido**.
+
+**Capture a Bandeira**
+- **Economia da partida**: começa com $2.500 e ganha capturando, abatendo e com assistências.
+- **Aldeão-loja** em cada base: pistolas, munição e a **Torreta de Campo**.
+- **Torretas** na sua base ou no caminho até ela, do nível 1 ao 10, com limite por time. No treino os bots também montam torretas.
+- **Guardiões da Bandeira** em cada base (sempre voltam), **mais caixas** no mapa e bots pilotando **veículos militares**.
+- Treinos novos: **Hardcore 20v20** e **Customizado**.
+
 ## v1.19.1 — Chefes do Abismo mais fortes e trajes corrigidos
 
 *05/12/2026*

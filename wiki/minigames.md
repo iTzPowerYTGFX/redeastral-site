@@ -19,6 +19,13 @@ Até **30 jogadores** saltam do avião no mapa **Erangel**. Ache armas, fuja da 
 
 Com armas! **Nenhuma base começa com bandeira**: pegue a do **centro** (em cima da torre do meio) e guarde na sua base. Bases com bandeira podem ser **roubadas**. Modos Times (1v1 a 5v5), Alianças, Todos contra todos (até 8 equipes), Esquadrões de 4 e **Treino contra bots**. Mapa de 900 x 900 com tanques, baús e supply drops. Vence quem juntar **5 bandeiras** na base ou tiver mais em **15 minutos**. Entrar: `/bandeira`
 
+- **Economia da partida**: todos começam com **$2.500**. Guardar bandeira **+$1.500**, seu time guardou **+$750**, abate **+$450**, assistência **+$200**, guardião **+$150**, torreta inimiga **+$300**. O dinheiro some no fim da partida.
+- **Aldeão-loja** em cada base: pistolas a partir de **$1.200**, pacotes de munição por **$650** e a **Torreta de Campo**.
+- **Torretas**: só na sua base ou no caminho até ela, com limite por time. Sobem do **nível 1 ao 10** (clique nela). Inimigos destroem com tiros, golpes e explosões.
+- **Guardiões da Bandeira** protegem cada base e sempre voltam. O mapa tem **mais caixas**, e os bots pilotam **veículos militares**.
+- **Treinos novos**: **Hardcore 20v20** (você + 19 aliados contra 20 bots) e **Customizado** (no lobby você escolhe quantos times, quantos contra quantos, quais cores são aliadas e a dificuldade; reabrir: `/bandeira customizado`).
+- O placar lateral mostra o seu dinheiro e o herói escolhido.
+
 ## Corrida Parkour
 
 Todos contra todos numa pista de **mais de 1000 blocos** (3 mapas), com jump pads, faixas de Velocidade, checkpoints e arco que **só empurra**. 5 dificuldades, do **Fácil** ao **Hardcore**. Entrar: `/corrida`
