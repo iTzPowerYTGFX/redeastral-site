@@ -112,12 +112,12 @@ O Abismo tem **6 templos** espalhados pelo mundo, cada um com um chefe. Os 5 pri
 
 | Templo | Chefe | Onde (X, Z) | Vida |
 |---|---|---|---|
-| Covil do Predador | **Predador Ancestral** | 1250, -950 | 2.400 |
-| Pavilhão do Caçador | **Grande Caçador** | -1450, -1150 | 2.800 |
-| Santuário Velado | **O Velado** | -1100, 1500 | 3.200 |
-| Cadafalso de Sangue | **Carrasco Sangrento** | 1650, 1350 | 3.800 |
-| Circo Profano | **Palhaço Profano** | 150, 2100 | 4.500 |
-| Cidadela do Cavaleiro Sombrio | **Cavaleiro Sombrio** | -2700, 350 | 9.000 |
+| Covil do Predador | **Predador Ancestral** | 1250, -950 | 3.360 |
+| Pavilhão do Caçador | **Grande Caçador** | -1450, -1150 | 3.920 |
+| Santuário Velado | **O Velado** | -1100, 1500 | 4.480 |
+| Cadafalso de Sangue | **Carrasco Sangrento** | 1650, 1350 | 5.320 |
+| Circo Profano | **Palhaço Profano** | 150, 2100 | 6.300 |
+| Cidadela do Cavaleiro Sombrio | **Cavaleiro Sombrio** | -2700, 350 | 12.600 |
 
 ::: lado
 ![Covil do Predador](midia/abismo/templo-predador.png)
@@ -163,11 +163,12 @@ Clicou no altar sem o selo? O **chat mostra o que precisa** para chamar aquele c
 - Se **todo mundo sair do templo por 3 minutos**, o chefe volta a dormir e o selo **volta para quem chamou**.
 - Depois de vencer, o altar daquele templo descansa **3 minutos**.
 
-**Quando o chefe cai:** toca o **som de vitória**, e cai:
-- **1 Troféu** do chefe (sempre, só um);
+**Quando o chefe cai:** toca o **som de vitória**, e vem:
+- **Blocos e baús em espiral**, igual aos rituais (um pouco menos que um ritual completo). Somem em 15 minutos;
+- **10% de chance** de cair o **Troféu** do chefe (só um);
 - **3 a 5 Essências** daquele chefe (as do Caçador, Carrasco, Encapuzado, Palhaço e Predador agora só vêm deles);
 - **1 Marca** do chefe para **cada um que lutou** e estava no templo;
-- XP, fragmentos de netherite, fragmentos de eco, diamantes e às vezes maçã encantada ou totem.
+- XP e fragmentos de eco.
 
 ![Marcas dos chefes](midia/abismo/marcas.png)
 
@@ -183,7 +184,7 @@ Na bancada: **bússola** no meio, **4 lingotes de Cristal do Eco** nos cantos e 
 ::: lado
 ![Cavaleiro Sombrio](midia/abismo/mob-cavaleiro.png) {80%}
 +++
-O chefe principal do Abismo, com **9.000 de vida**. Ele **não aparece mais sozinho**: mora na **Cidadela do Cavaleiro Sombrio** (X -2700, Z 350).
+O chefe principal do Abismo, com **12.600 de vida**. Ele **não aparece mais sozinho**: mora na **Cidadela do Cavaleiro Sombrio** (X -2700, Z 350).
 
 Para chamar: **Selo do Cavaleiro** na mão, **clique direito perto do altar** da Cidadela.
 
@@ -191,7 +192,7 @@ O Selo é feito com as **5 Marcas** dos chefes secundários (uma de cada), **1 B
 
 Golpes em área, corte que faz o chão tremer, estocada, giro e servos esqueletos. Com metade da vida ele fica **furioso** e escurece a visão de quem está perto.
 
-Vencer toca o **som de conquista** do Minecraft e solta o **Troféu Divino**.
+Vencer toca o **som de conquista** do Minecraft, dá o prêmio de blocos e baús e tem **10% de chance** de soltar o **Troféu Divino**.
 
 É uma criatura **Deus**: só o **Orbe Divino** captura.
 :::
@@ -200,7 +201,7 @@ Vencer toca o **som de conquista** do Minecraft e solta o **Troféu Divino**.
 
 ![Troféus](midia/abismo/trofeus.png)
 
-Cada chefe solta **1 troféu** quando morre. Coloque como um bloco: aparece um **suporte com um globo de vidro pequeno** em cima e o chefe **em miniatura girando devagar** lá dentro.
+Cada chefe tem **10% de chance** de soltar o troféu dele quando morre. Coloque como um bloco: aparece um **suporte com um globo de vidro pequeno** em cima e o chefe **em miniatura girando devagar** lá dentro.
 
 - O do **Cavaleiro Sombrio** é o **Troféu Divino**: suporte e moldura de ouro, asas, coroa com ametista e partículas.
 - **Bata no troféu** para guardar de volta. Só quem colocou (ou um admin) consegue pegar. Explosão e pistão não mexem nele.
