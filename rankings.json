@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T01:21:36Z",
+  "atualizado": "2026-12-07T01:51:41Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -33,9 +33,9 @@
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 34533},
-      {"nome": "TagaYato_", "valor": 26739},
-      {"nome": "_MitKan22", "valor": 22826},
+      {"nome": "DullLucasdeolro", "valor": 34563},
+      {"nome": "TagaYato_", "valor": 26769},
+      {"nome": "_MitKan22", "valor": 22856},
       {"nome": "_Flos7304", "valor": 19128},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
@@ -45,13 +45,13 @@
       {"nome": "_Maya06908", "valor": 3723}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 3933},
+      {"nome": "DullLucasdeolro", "valor": 3963},
       {"nome": "_Flos7304", "valor": 2702},
-      {"nome": "TagaYato_", "valor": 2659},
-      {"nome": "_MitKan22", "valor": 1515},
+      {"nome": "TagaYato_", "valor": 2689},
+      {"nome": "_MitKan22", "valor": 1545},
       {"nome": "_Jpzin001", "valor": 539},
+      {"nome": "_TagaYato5234", "valor": 261},
       {"nome": "_Maya06908", "valor": 259},
-      {"nome": "_TagaYato5234", "valor": 231},
       {"nome": "_M_na_voz", "valor": 133},
       {"nome": "Takashi_Karim", "valor": 115},
       {"nome": "_Kroven_1611", "valor": 108}
@@ -59,7 +59,7 @@
      "premios": ["VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH", "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH", "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 77073474.40},
+      {"nome": "DullLucasdeolro", "valor": 77079025.04},
       {"nome": "TagaYato_", "valor": 5481781.02},
       {"nome": "_Afton2460", "valor": 4586998.82},
       {"nome": "_OsiBloodMoon", "valor": 3534609.64},
@@ -67,11 +67,11 @@
       {"nome": "_Kroven_1611", "valor": 3127752.46},
       {"nome": "_Flos7304", "valor": 1280462.64},
       {"nome": "_Jpzin001", "valor": 1071177.03},
-      {"nome": "_MitKan22", "valor": 1002093.55},
-      {"nome": "_xmatheusgmr", "valor": 856188.17}
+      {"nome": "_xmatheusgmr", "valor": 856188.17},
+      {"nome": "_Luiz101585", "valor": 804920.68}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 143674237.49},
+      {"nome": "DullLucasdeolro", "valor": 143679788.13},
       {"nome": "TagaYato_", "valor": 10503694.61},
       {"nome": "_MitKan22", "valor": 9026321.09},
       {"nome": "_Kroven_1611", "valor": 5285500},
@@ -86,21 +86,21 @@
     {"id": "rank", "titulo": "Rank", "formato": "nivel", "descricao": "Rank do /rank (AstralSkills).",
      "jogadores": [
       {"nome": "_Jpzin001", "valor": 770.01, "texto": "Rank 770"},
-      {"nome": "DullLucasdeolro", "valor": 502.00, "texto": "Rank 502"},
+      {"nome": "DullLucasdeolro", "valor": 503.00, "texto": "Rank 503"},
       {"nome": "TagaYato_", "valor": 500, "texto": "Rank 500"},
       {"nome": "_Flos7304", "valor": 200, "texto": "Rank 200"},
+      {"nome": "_MitKan22", "valor": 158.00, "texto": "Rank 158"},
       {"nome": "_Kroven_1611", "valor": 110.00, "texto": "Rank 110"},
       {"nome": "_Heisenberg22194", "valor": 100, "texto": "Rank 100"},
-      {"nome": "_MitKan22", "valor": 100, "texto": "Rank 100"},
       {"nome": "_Corvus8910", "valor": 87.00, "texto": "Rank 87"},
       {"nome": "_Sayko_ax", "valor": 66.00, "texto": "Rank 66"},
       {"nome": "_OsiBloodMoon", "valor": 57.00, "texto": "Rank 57"}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 1097},
+      {"nome": "DullLucasdeolro", "valor": 1098},
       {"nome": "TagaYato_", "valor": 418},
       {"nome": "_Jpzin001", "valor": 270},
-      {"nome": "_MitKan22", "valor": 100},
+      {"nome": "_MitKan22", "valor": 158},
       {"nome": "_M_na_voz", "valor": 13},
       {"nome": "Takashi_Karim", "valor": 13},
       {"nome": "_Maya06908", "valor": 11},
@@ -209,21 +209,21 @@
     {"id": "hab-espadas", "titulo": "Espadas", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
       {"nome": "_Jpzin001", "valor": 800},
-      {"nome": "DullLucasdeolro", "valor": 501},
+      {"nome": "DullLucasdeolro", "valor": 503},
       {"nome": "TagaYato_", "valor": 500},
       {"nome": "_Flos7304", "valor": 200},
+      {"nome": "_MitKan22", "valor": 200},
       {"nome": "_Kroven_1611", "valor": 124},
       {"nome": "_Heisenberg22194", "valor": 100},
-      {"nome": "_MitKan22", "valor": 100},
       {"nome": "_Sayko_ax", "valor": 100},
       {"nome": "_Corvus8910", "valor": 84},
       {"nome": "_OsiBloodMoon", "valor": 62}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 1001},
+      {"nome": "DullLucasdeolro", "valor": 1003},
       {"nome": "TagaYato_", "valor": 400},
       {"nome": "_Jpzin001", "valor": 300},
-      {"nome": "_MitKan22", "valor": 100},
+      {"nome": "_MitKan22", "valor": 200},
       {"nome": "_Kroven_1611", "valor": 14},
       {"nome": "Takashi_Karim", "valor": 12},
       {"nome": "_Maya06908", "valor": 10},
@@ -313,12 +313,12 @@
       {"nome": "Takashi_Karim", "valor": 7},
       {"nome": "_Kroven_1611", "valor": 5},
       {"nome": "_TioDoPave9665", "valor": 5},
-      {"nome": "DEF4LT021", "valor": 1}
+      {"nome": "_TagaYato5234", "valor": 4}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-acrobacia", "titulo": "Acrobacia", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 112},
+      {"nome": "DullLucasdeolro", "valor": 117},
       {"nome": "_Flos7304", "valor": 14},
       {"nome": "_Maya06908", "valor": 14},
       {"nome": "_Corvus8910", "valor": 12},
@@ -330,7 +330,7 @@
       {"nome": "_Kroven_1611", "valor": 2}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 568},
+      {"nome": "DullLucasdeolro", "valor": 572},
       {"nome": "_Jpzin001", "valor": 10},
       {"nome": "_Maya06908", "valor": 10},
       {"nome": "DEF4LT021", "valor": 3},
@@ -342,10 +342,10 @@
     {"id": "hab-alquimia", "titulo": "Alquimia", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
       {"nome": "_Flos7304", "valor": 200},
-      {"nome": "_MitKan22", "valor": 100}
+      {"nome": "_MitKan22", "valor": 139}
      ],
      "mes": [
-      {"nome": "_MitKan22", "valor": 100},
+      {"nome": "_MitKan22", "valor": 139},
       {"nome": "DullLucasdeolro", "valor": 29}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -388,7 +388,7 @@
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-forja", "titulo": "Forja", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
-      {"nome": "TagaYato_", "valor": 320},
+      {"nome": "TagaYato_", "valor": 343},
       {"nome": "_Heisenberg22194", "valor": 100},
       {"nome": "_Flos7304", "valor": 23},
       {"nome": "_Foxyismyname553", "valor": 16},
@@ -400,7 +400,7 @@
       {"nome": "_Sayko_ax", "valor": 1}
      ],
      "mes": [
-      {"nome": "TagaYato_", "valor": 327},
+      {"nome": "TagaYato_", "valor": 343},
       {"nome": "DullLucasdeolro", "valor": 8},
       {"nome": "_Flos7304", "valor": 7},
       {"nome": "_M_na_voz", "valor": 6},
@@ -419,10 +419,10 @@
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "mobs", "titulo": "Abates de mobs", "formato": "numero",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 3614131},
+      {"nome": "DullLucasdeolro", "valor": 3614238},
       {"nome": "TagaYato_", "valor": 574594},
       {"nome": "_Jpzin001", "valor": 422258},
-      {"nome": "_MitKan22", "valor": 320695},
+      {"nome": "_MitKan22", "valor": 321263},
       {"nome": "_Heisenberg22194", "valor": 33174},
       {"nome": "_Kroven_1611", "valor": 11719},
       {"nome": "_Flos7304", "valor": 7346},
@@ -431,9 +431,9 @@
       {"nome": "_Sayko_ax", "valor": 3739}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 1320919},
+      {"nome": "DullLucasdeolro", "valor": 1321026},
       {"nome": "TagaYato_", "valor": 166406},
-      {"nome": "_MitKan22", "valor": 51282},
+      {"nome": "_MitKan22", "valor": 51850},
       {"nome": "_Jpzin001", "valor": 27782},
       {"nome": "_Flos7304", "valor": 1444},
       {"nome": "_Kroven_1611", "valor": 188},
@@ -491,7 +491,7 @@
     {"id": "guildas", "titulo": "Guildas", "formato": "nivel", "descricao": "Guildas pelo nível (AstralGuildas). No mês: níveis que a guilda subiu; cada membro recebe o prêmio.", "cabecas": false,
      "jogadores": [
       {"nome": "_Alcateia_", "valor": 275.09, "texto": "Nv. 275 · 7 membros"},
-      {"nome": "cyber_doom", "valor": 135.09, "texto": "Nv. 135 · 7 membros"},
+      {"nome": "cyber_doom", "valor": 135.10, "texto": "Nv. 135 · 7 membros"},
       {"nome": "astrals", "valor": 7.00, "texto": "Nv. 7 · 1 membro"},
       {"nome": "TropaDoCalvo", "valor": 7.00, "texto": "Nv. 7 · 2 membros"},
       {"nome": "VVs", "valor": 2.00, "texto": "Nv. 2 · 1 membro"}
