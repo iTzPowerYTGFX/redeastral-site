@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T17:25:02Z",
+  "atualizado": "2026-12-07T17:55:03Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -34,9 +34,9 @@
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 35069},
-      {"nome": "TagaYato_", "valor": 27286},
+      {"nome": "TagaYato_", "valor": 27316},
       {"nome": "_MitKan22", "valor": 23020},
-      {"nome": "_Flos7304", "valor": 19226},
+      {"nome": "_Flos7304", "valor": 19256},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
       {"nome": "_Jpzin001", "valor": 7070},
@@ -46,8 +46,8 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 4469},
-      {"nome": "TagaYato_", "valor": 3206},
-      {"nome": "_Flos7304", "valor": 2800},
+      {"nome": "TagaYato_", "valor": 3236},
+      {"nome": "_Flos7304", "valor": 2830},
       {"nome": "_MitKan22", "valor": 1709},
       {"nome": "_TagaYato5234", "valor": 602},
       {"nome": "_Jpzin001", "valor": 539},
@@ -65,14 +65,14 @@
       {"nome": "_OsiBloodMoon", "valor": 3534609.64},
       {"nome": "xmatheusgmr", "valor": 3233073.68},
       {"nome": "_Kroven_1611", "valor": 3127752.46},
-      {"nome": "TagaYato_", "valor": 1659621.14},
+      {"nome": "TagaYato_", "valor": 1793428.84},
       {"nome": "_Flos7304", "valor": 1292962.64},
       {"nome": "_Jpzin001", "valor": 1071177.03},
       {"nome": "_xmatheusgmr", "valor": 856188.17}
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 217185205.76},
-      {"nome": "TagaYato_", "valor": 11652146.75},
+      {"nome": "TagaYato_", "valor": 11785954.45},
       {"nome": "_MitKan22", "valor": 9336729.05},
       {"nome": "_Kroven_1611", "valor": 5285500},
       {"nome": "_Jpzin001", "valor": 3467116.63},
@@ -422,7 +422,7 @@
     {"id": "mobs", "titulo": "Abates de mobs", "formato": "numero",
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 4256311},
-      {"nome": "TagaYato_", "valor": 636379},
+      {"nome": "TagaYato_", "valor": 647296},
       {"nome": "_Jpzin001", "valor": 422258},
       {"nome": "_MitKan22", "valor": 330994},
       {"nome": "_Heisenberg22194", "valor": 33174},
@@ -434,7 +434,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 1963099},
-      {"nome": "TagaYato_", "valor": 228191},
+      {"nome": "TagaYato_", "valor": 239108},
       {"nome": "_MitKan22", "valor": 61581},
       {"nome": "_Jpzin001", "valor": 27782},
       {"nome": "_Flos7304", "valor": 1444},
@@ -493,7 +493,7 @@
     {"id": "guildas", "titulo": "Guildas", "formato": "nivel", "descricao": "Guildas pelo nível (AstralGuildas). No mês: níveis que a guilda subiu; cada membro recebe o prêmio.", "cabecas": false,
      "jogadores": [
       {"nome": "_Alcateia_", "valor": 297.24, "texto": "Nv. 297 · 7 membros"},
-      {"nome": "cyber_doom", "valor": 141.01, "texto": "Nv. 141 · 7 membros"},
+      {"nome": "cyber_doom", "valor": 141.11, "texto": "Nv. 141 · 7 membros"},
       {"nome": "astrals", "valor": 7.00, "texto": "Nv. 7 · 1 membro"},
       {"nome": "TropaDoCalvo", "valor": 7.00, "texto": "Nv. 7 · 2 membros"},
       {"nome": "VVs", "valor": 2.00, "texto": "Nv. 2 · 1 membro"}
