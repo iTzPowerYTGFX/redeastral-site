@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T09:23:09Z",
+  "atualizado": "2026-12-10T15:02:27Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -42,7 +42,7 @@
       {"nome": "_Jpzin001", "valor": 7070},
       {"nome": "_Sayko_ax", "valor": 4851},
       {"nome": "Shen_Kaizhang", "valor": 3974},
-      {"nome": "_Maya06908", "valor": 3965}
+      {"nome": "_Maya06908", "valor": 3971}
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 6290},
@@ -51,7 +51,7 @@
       {"nome": "_MitKan22", "valor": 2015},
       {"nome": "_TagaYato5234", "valor": 602},
       {"nome": "_Jpzin001", "valor": 539},
-      {"nome": "_Maya06908", "valor": 501},
+      {"nome": "_Maya06908", "valor": 507},
       {"nome": "_M_na_voz", "valor": 133},
       {"nome": "Takashi_Karim", "valor": 115},
       {"nome": "_Kroven_1611", "valor": 108}
@@ -235,7 +235,7 @@
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 800},
       {"nome": "_Jpzin001", "valor": 457},
-      {"nome": "_Maya06908", "valor": 51},
+      {"nome": "_Maya06908", "valor": 52},
       {"nome": "_Heisenberg22194", "valor": 10},
       {"nome": "_Corvus8910", "valor": 1},
       {"nome": "_Flos7304", "valor": 1},
@@ -246,7 +246,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 1361},
       {"nome": "_Jpzin001", "valor": 457},
-      {"nome": "_Maya06908", "valor": 25},
+      {"nome": "_Maya06908", "valor": 26},
       {"nome": "TagaYato_", "valor": 3}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -436,7 +436,7 @@
       {"nome": "_Jpzin001", "valor": 27782},
       {"nome": "_Flos7304", "valor": 1609},
       {"nome": "_Kroven_1611", "valor": 188},
-      {"nome": "_Maya06908", "valor": 163},
+      {"nome": "_Maya06908", "valor": 166},
       {"nome": "Takashi_Karim", "valor": 44},
       {"nome": "_Sayko_ax", "valor": 26},
       {"nome": "DEF4LT021", "valor": 15}
