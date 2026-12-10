@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T20:32:44Z",
+  "atualizado": "2026-12-10T21:02:45Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -34,7 +34,7 @@
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 36890},
-      {"nome": "TagaYato_", "valor": 28466},
+      {"nome": "TagaYato_", "valor": 28496},
       {"nome": "_MitKan22", "valor": 23326},
       {"nome": "_Flos7304", "valor": 19697},
       {"nome": "_Heisenberg22194", "valor": 7799},
@@ -46,7 +46,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 6290},
-      {"nome": "TagaYato_", "valor": 4386},
+      {"nome": "TagaYato_", "valor": 4416},
       {"nome": "_Flos7304", "valor": 3271},
       {"nome": "_MitKan22", "valor": 2015},
       {"nome": "_TagaYato5234", "valor": 602},
@@ -72,7 +72,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 529643728.56},
-      {"nome": "TagaYato_", "valor": 14182429.51},
+      {"nome": "TagaYato_", "valor": 14333257.37},
       {"nome": "_MitKan22", "valor": 10654891.43},
       {"nome": "_Kroven_1611", "valor": 5290500},
       {"nome": "_Jpzin001", "valor": 3467116.63},
@@ -387,7 +387,7 @@
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-forja", "titulo": "Forja", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
-      {"nome": "TagaYato_", "valor": 193},
+      {"nome": "TagaYato_", "valor": 200},
       {"nome": "_Heisenberg22194", "valor": 100},
       {"nome": "_Flos7304", "valor": 23},
       {"nome": "_MitKan22", "valor": 21},
@@ -419,7 +419,7 @@
     {"id": "mobs", "titulo": "Abates de mobs", "formato": "numero",
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 6524918},
-      {"nome": "TagaYato_", "valor": 803013},
+      {"nome": "TagaYato_", "valor": 811269},
       {"nome": "_Jpzin001", "valor": 422258},
       {"nome": "_MitKan22", "valor": 331034},
       {"nome": "_Heisenberg22194", "valor": 33174},
@@ -431,7 +431,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 4231706},
-      {"nome": "TagaYato_", "valor": 394825},
+      {"nome": "TagaYato_", "valor": 403081},
       {"nome": "_MitKan22", "valor": 61621},
       {"nome": "_Jpzin001", "valor": 27782},
       {"nome": "_Flos7304", "valor": 1609},
@@ -490,14 +490,14 @@
     {"id": "guildas", "titulo": "Guildas", "formato": "nivel", "descricao": "Guildas pelo nível (AstralGuildas). No mês: níveis que a guilda subiu; cada membro recebe o prêmio.", "cabecas": false,
      "jogadores": [
       {"nome": "_Alcateia_", "valor": 366.08, "texto": "Nv. 366 · 7 membros"},
-      {"nome": "cyber_doom", "valor": 152.10, "texto": "Nv. 152 · 7 membros"},
+      {"nome": "cyber_doom", "valor": 153.03, "texto": "Nv. 153 · 7 membros"},
       {"nome": "astrals", "valor": 7.00, "texto": "Nv. 7 · 1 membro"},
       {"nome": "TropaDoCalvo", "valor": 7.00, "texto": "Nv. 7 · 2 membros"},
       {"nome": "VVs", "valor": 2.00, "texto": "Nv. 2 · 1 membro"}
      ],
      "mes": [
       {"nome": "_Alcateia_", "valor": 145},
-      {"nome": "cyber_doom", "valor": 34}
+      {"nome": "cyber_doom", "valor": 35}
      ],
      "premios": ["$ 200.000 | Chave Incomum x1", "$ 100.000", "$ 50.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "mg-br", "titulo": "Battle Royale", "formato": "numero", "descricao": "Vitórias no Battle Royale (desempate por abates).", "grupo": "Minigames",
