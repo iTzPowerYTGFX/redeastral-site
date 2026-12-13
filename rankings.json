@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T03:01:15Z",
+  "atualizado": "2026-12-13T03:31:16Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -53,8 +53,8 @@
       {"nome": "_Maya06908", "valor": 546},
       {"nome": "_Jpzin001", "valor": 539},
       {"nome": "_M_na_voz", "valor": 133},
-      {"nome": "Takashi_Karim", "valor": 115},
-      {"nome": "_Kroven_1611", "valor": 108}
+      {"nome": "_Kroven_1611", "valor": 123},
+      {"nome": "Takashi_Karim", "valor": 115}
      ],
      "premios": ["VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH", "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH", "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
@@ -64,7 +64,7 @@
       {"nome": "_Afton2460", "valor": 4586998.82},
       {"nome": "_OsiBloodMoon", "valor": 3534609.64},
       {"nome": "xmatheusgmr", "valor": 3233073.68},
-      {"nome": "_Kroven_1611", "valor": 3095252.46},
+      {"nome": "_Kroven_1611", "valor": 3098252.46},
       {"nome": "_MitKan22", "valor": 1928260.43},
       {"nome": "_Flos7304", "valor": 1299842.64},
       {"nome": "_Jpzin001", "valor": 1071177.03},
@@ -74,7 +74,7 @@
       {"nome": "DullLucasdeolro", "valor": 541742034.67},
       {"nome": "TagaYato_", "valor": 14569406.14},
       {"nome": "_MitKan22", "valor": 10849764.47},
-      {"nome": "_Kroven_1611", "valor": 5290500},
+      {"nome": "_Kroven_1611", "valor": 5293500},
       {"nome": "_Jpzin001", "valor": 3467116.63},
       {"nome": "_Flos7304", "valor": 1514390.61},
       {"nome": "_Maya06908", "valor": 382404.00},
@@ -331,7 +331,7 @@
       {"nome": "_Jpzin001", "valor": 11},
       {"nome": "_Sayko_ax", "valor": 9},
       {"nome": "_Heisenberg22194", "valor": 6},
-      {"nome": "_OPaiTaOn3081", "valor": 3}
+      {"nome": "_Kroven_1611", "valor": 4}
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 715},
@@ -341,6 +341,7 @@
       {"nome": "_OPaiTaOn3081", "valor": 3},
       {"nome": "DEF4LT021", "valor": 3},
       {"nome": "_Flos7304", "valor": 2},
+      {"nome": "_Kroven_1611", "valor": 2},
       {"nome": "_M_na_voz", "valor": 1}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
