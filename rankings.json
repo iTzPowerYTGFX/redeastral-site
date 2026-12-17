@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T02:50:00Z",
+  "atualizado": "2026-12-17T03:20:01Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -33,9 +33,9 @@
   "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 38149},
+      {"nome": "DullLucasdeolro", "valor": 38168},
       {"nome": "TagaYato_", "valor": 29237},
-      {"nome": "_MitKan22", "valor": 23872},
+      {"nome": "_MitKan22", "valor": 23895},
       {"nome": "_Flos7304", "valor": 19697},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
@@ -45,10 +45,10 @@
       {"nome": "Shen_Kaizhang", "valor": 3974}
      ],
      "mes": [
-      {"nome": "DullLucasdeolro", "valor": 7549},
+      {"nome": "DullLucasdeolro", "valor": 7568},
       {"nome": "TagaYato_", "valor": 5157},
       {"nome": "_Flos7304", "valor": 3271},
-      {"nome": "_MitKan22", "valor": 2561},
+      {"nome": "_MitKan22", "valor": 2584},
       {"nome": "_TagaYato5234", "valor": 606},
       {"nome": "_Maya06908", "valor": 563},
       {"nome": "_Jpzin001", "valor": 555},
@@ -59,13 +59,13 @@
      "premios": ["VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH", "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH", "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "dinheiro", "titulo": "Mais ricos", "formato": "dinheiro",
      "jogadores": [
-      {"nome": "DullLucasdeolro", "valor": 489932549.97},
+      {"nome": "DullLucasdeolro", "valor": 489833929.97},
       {"nome": "_Sayko_ax", "valor": 7670220.85},
       {"nome": "_Afton2460", "valor": 4587398.82},
       {"nome": "_OsiBloodMoon", "valor": 3534609.64},
       {"nome": "xmatheusgmr", "valor": 3233073.68},
       {"nome": "_Kroven_1611", "valor": 3182924.46},
-      {"nome": "_MitKan22", "valor": 2305916.54},
+      {"nome": "_MitKan22", "valor": 2310796.54},
       {"nome": "_Flos7304", "valor": 1299842.64},
       {"nome": "TagaYato_", "valor": 1032544.26},
       {"nome": "_xmatheusgmr", "valor": 856188.17}
@@ -73,7 +73,7 @@
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 604252172.87},
       {"nome": "TagaYato_", "valor": 14780184.63},
-      {"nome": "_MitKan22", "valor": 11227932.31},
+      {"nome": "_MitKan22", "valor": 11232812.31},
       {"nome": "_Kroven_1611", "valor": 5297300},
       {"nome": "_Jpzin001", "valor": 3467116.63},
       {"nome": "_Flos7304", "valor": 1514390.61},
