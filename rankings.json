@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T02:34:56Z",
+  "atualizado": "2026-12-19T03:05:02Z",
   "mes": {"id": "2026-12", "nome": "Dezembro de 2026", "inicio": "2026-12-01T03:00:00Z", "fim": "2027-01-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-11", "nome": "Novembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 17593, "premio": "$ 500.000"}, {"nome": "_Flos7304", "valor": 15041, "premio": "$ 300.000"}, {"nome": "TagaYato_", "valor": 12151, "premio": "$ 150.000"}, {"nome": "_MitKan22", "valor": 10247, "premio": "$ 50.000"}, {"nome": "_Jpzin001", "valor": 5288, "premio": "$ 50.000"}, {"nome": "_M_na_voz", "valor": 1898, "premio": "$ 50.000"}, {"nome": "_TagaYato5234", "valor": 1677, "premio": "$ 50.000"}, {"nome": "_Sayko_ax", "valor": 1556, "premio": "$ 50.000"}, {"nome": "_TioDoPave9665", "valor": 1108, "premio": "$ 50.000"}, {"nome": "_Maya06908", "valor": 1081, "premio": "$ 50.000"}]},
@@ -35,7 +35,7 @@
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 38168},
       {"nome": "TagaYato_", "valor": 29237},
-      {"nome": "_MitKan22", "valor": 23993},
+      {"nome": "_MitKan22", "valor": 24018},
       {"nome": "_Flos7304", "valor": 19697},
       {"nome": "_Heisenberg22194", "valor": 7799},
       {"nome": "_M_na_voz", "valor": 7578},
@@ -48,11 +48,11 @@
       {"nome": "DullLucasdeolro", "valor": 7568},
       {"nome": "TagaYato_", "valor": 5157},
       {"nome": "_Flos7304", "valor": 3271},
-      {"nome": "_MitKan22", "valor": 2682},
+      {"nome": "_MitKan22", "valor": 2707},
       {"nome": "_Maya06908", "valor": 618},
       {"nome": "_TagaYato5234", "valor": 606},
       {"nome": "_Jpzin001", "valor": 555},
-      {"nome": "iTsuki_Reality", "valor": 453},
+      {"nome": "iTsuki_Reality", "valor": 481},
       {"nome": "_HICO2006", "valor": 316},
       {"nome": "_Kroven_1611", "valor": 158}
      ],
