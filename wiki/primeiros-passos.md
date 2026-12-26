@@ -1,36 +1,53 @@
-# Primeiros passos para entrar no servidor
+# Primeiros passos
 
-O que fazer nos seus primeiros minutos na Rede Astral, do Java ou do Bedrock.
+O que fazer nos seus primeiros minutos na Rede Astral, no Java ou no Bedrock.
 
-<!-- COMO COLOCAR MÍDIA NESTA PÁGINA
-Imagem: suba o arquivo na pasta wiki/midia e escreva numa linha:  ![Legenda que aparece embaixo](midia/nome-da-imagem.png)
-Vídeo do YouTube: cole o link sozinho numa linha.
-Vídeo .mp4: suba na pasta wiki/midia e escreva o caminho sozinho numa linha:  midia/nome-do-video.mp4
--->
+<!-- busca: primeiros passos, começar, comecar, iniciante, novo jogador, pacote de texturas, textura roxa, guia, como jogar -->
 
 ## 1. Aceite o pacote de texturas
 
-Quando entrar, o jogo pergunta se você quer baixar o pacote de recursos do servidor. **Aceite.** Sem ele, todo conteudo que lhe oferecer ficará sem textura, e menus podem aparecer como itens errados ou com texturas quebradas.
+Quando você entra, o jogo pergunta se quer baixar o pacote de recursos do servidor. **Aceite.** Sem ele, as armas, os pets e os menus aparecem sem textura ou como outros itens.
 
-Para Bedrock pode aparecer `Confiar neste Servidor?` antes, então você clica em `confiar`, a textura baixa sozinho.
+- **Java**: clique em **Sim** na pergunta. O download só acontece quando o pacote muda.
+- **Bedrock**: pode aparecer `Confiar neste Servidor?`. Toque em **Confiar** e a textura baixa sozinha.
 
 > Atenção: no Java, se você recusou sem querer, saia do servidor, clique em **Editar** na lista de servidores e coloque **Pacotes de recursos** em **Ativado**.
 
-## 2. O /guia
+## 2. Abra o /menu
 
-animacao: midia/guia.mp4
+Quase tudo do servidor está no `/menu`: campanha, quests, loja, pets, amigos, viagem. O **! vermelho** mostra onde tem prêmio para pegar.
 
+![O /menu: toque num cartão e pronto (valores de exemplo)](midia/menus/menu-foto.webp)
 
+Veja cada parte em [Menu do servidor](menu.md).
 
-Digite `/guia` no chat. O menu explica cada sistema do servidor, os comandos e onde achar cada coisa nos menus, serve mais para uma pesquisa rapida então e possivel que você não encontre oque quer como esperado.
+## 3. Vá para o Survival
 
-Funciona tanto pra Java como Bedrock.
+Fale com o **Globo** do lobby (ou use `/mundos`) e escolha **Survival**. Ache um bom lugar para a sua casa.
 
-animacao: midia/screen-1793712797719.mp4  
-animacao: midia/screen-1793712708446.mp4
+## 4. Proteja a sua casa
 
+Todo jogador ganha um **Bloco de Proteção** na primeira vez que entra. Coloque no chão e a área em volta fica só sua: ninguém quebra, coloca nem abre nada ali.
 
+Como funciona: [Proteção de Terreno](protecao.md).
 
+## 5. Marque o lugar
 
+Use `/sethome casa` e volte quando quiser com `/home casa`. Mais em [Casas](sethome-home-criar-homes.md).
 
- Aqui neste site você encontra coisas com mais detalhes do que no `/guia`.
+> Dica: não sabe o que é cada barra da tela? Veja [O que aparece na tela](tela.md).
+
+## 6. Pegue os prêmios de graça
+
+- `/diario`: um prêmio por dia no [Login Bônus](diario.md)
+- `/kits`: o [Kit](kits.md) Diário, o Semanal e o Mensal são de todos
+- `/quests`: [missões](quests.md) com dinheiro, itens e XP de Rank
+- `/historia`: a [Campanha](historia.md), que apresenta o servidor
+
+## 7. Ficou com dúvida? Use o /guia
+
+Digite `/guia` no chat. Ele explica cada sistema dentro do jogo, com os comandos de cada um. Dá para pesquisar pelo nome.
+
+![O /guia dentro do jogo](midia/menus/guia.webp)
+
+Funciona no Java e no Bedrock. Aqui no site cada assunto tem mais detalhes e imagens.

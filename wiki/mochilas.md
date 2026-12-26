@@ -3,7 +3,6 @@
 Mochilas da Bolsa à Netherite, com páginas e melhorias.
 
 <!-- busca: astralmochilas, mochila, bolsa, melhorias, upgrades, cadeado, protegida, dropável, dropavel, perdi mochila, mochila sumiu -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
 
 ## Como funciona
 
@@ -16,7 +15,7 @@ Também dá para abrir a que está na mão com `/mochila`.
 
 Não dá para guardar uma mochila dentro de outra.
 
-- **Ao morrer, suas mochilas protegidas não caem no chão**: elas voltam para você quando renasce, com tudo dentro.
+Ao morrer, suas mochilas **protegidas** não caem no chão: elas voltam para você quando renasce, com tudo dentro.
 
 ## Protegida ou dropável (cadeado)
 
@@ -71,7 +70,7 @@ Cada mochila é feita com a do nível anterior no meio. **Os itens e as melhoria
 
 As melhorias dão poderes à mochila. Elas começam como **Upgrade**:
 
-1. Consiga um **Upgrade**. Eles não têm receita: vêm dos **baús de estruturas** (veja `/guia saque`), do **Mercador de Boosts** (NPC, que também vende o Molde), de eventos e de prêmios.
+1. Consiga um **Upgrade**. Eles não têm receita: vêm dos **baús de estruturas** (veja [Baús do Mundo](saque.md)), do **Mercador de Boosts** (NPC, que também vende o Molde), de eventos e de prêmios.
 2. Faça um **Molde de Melhoria** na bancada: couro nos 4 cantos, lingotes de ferro nos 4 lados e 1 diamante no meio.
 3. Na bancada, junte **Molde + Upgrade** (em qualquer posição) = **Melhoria**.
 4. Abra o menu de melhorias (**agache + clique direito** com a mochila) e clique numa vaga com a Melhoria. No Java, Shift + clique na Melhoria do inventário também coloca.
@@ -126,8 +125,3 @@ Vale para Upgrade com Upgrade ou Melhoria com Melhoria (não misture os dois).
 - `/mochila abrir melhorias`: abre o menu de melhorias da mochila na mão
 
 Atalhos: `/mochilas`, `/astralmochilas`
-
-## Atalhos no jogo
-
-- Abrir mochila: `/mochila`
-- Melhorias da mochila: `/mochila abrir melhorias`

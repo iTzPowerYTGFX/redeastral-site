@@ -3,626 +3,306 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rede Astral</title>
-<meta name="description" content="Rede Astral: survival RPG com pets capturáveis, minérios novos e eventos com chefe. Java 1.21.11 e Bedrock.">
+<meta name="description" content="Survival para Java e Bedrock: capture monstros, forje minérios que só existem aqui, monte torretas e desça até o Abismo.">
+<meta name="theme-color" content="#070a22">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rede Astral">
+<meta property="og:title" content="Rede Astral">
+<meta property="og:description" content="Survival para Java e Bedrock: capture monstros, forje minérios que só existem aqui, monte torretas e desça até o Abismo.">
+<meta property="og:url" content="https://itzpowerytgfx.github.io/redeastral-site/">
+<meta property="og:image" content="https://itzpowerytgfx.github.io/redeastral-site/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
-<style>
-/* Layout: céu noturno violeta; hero em duas colunas (texto + IPs | logo), seções empilhadas, cartões só onde há itens paralelos. */
-:root {
-  --sky: #0b0a1a;        /* fundo */
-  --sky-2: #151229;      /* painéis */
-  --sky-3: #1f1a3b;      /* hover */
-  --line: #2e2853;       /* bordas */
-  --ink: #f1eeff;        /* texto */
-  --ink-dim: #b2abd3;    /* texto secundário */
-  --violet: #7c3aed;     /* acento da logo: botões */
-  --violet-ink: #ffffff; /* texto sobre o violeta */
-  --violet-soft: #b99bff;/* acento em texto e rótulos */
-  --teal: #5fd8cb;       /* status online */
-  --red: #ff7a7a;        /* status offline */
-  --amber: #ffb547;      /* status manutenção */
-  --r-comum: #b9bdcc; --r-incomum: #6fdc7a; --r-raro: #5aa9ff; --r-epico: #b77bff;
-  --r-lendario: #ffb547; --r-mitico: #ff6fa8; --r-deus: #fff2b8; --r-especial: #5fd8cb;
-  --f-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
-  --f-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
-  --t-vip: #6fe7a3; --t-vipplus: #5ec8ff; --t-supremo: #ffa94d;
-  --wrap: 72rem;
-  color-scheme: dark;
-}
-/* Tema claro (botão de Configurações). O topo (Início) continua noturno nos dois temas. */
-:root[data-theme="light"] {
-  --sky: #f6f4fc; --sky-2: #ffffff; --sky-3: #ece8fa; --line: #d9d3ef;
-  --ink: #1a1530; --ink-dim: #565072;
-  --violet: #6d28d9; --violet-ink: #ffffff; --violet-soft: #6d28d9;
-  --teal: #0f7f74; --red: #c62828; --amber: #a35f00;
-  --r-comum: #636878; --r-incomum: #1d7d33; --r-raro: #1c63bd; --r-epico: #6f35c4;
-  --r-lendario: #9a5a00; --r-mitico: #b0174f; --r-deus: #7a6000; --r-especial: #0f7f74;
-  --t-vip: #1d7d4a; --t-vipplus: #0b6aa8; --t-supremo: #a85a00;
-  color-scheme: light;
-}
-:root[data-texto="grande"] { font-size: 112.5%; }
-:root[data-animacao="desligada"] { scroll-behavior: auto; }
-* { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { background: var(--sky); color: var(--ink); font-family: var(--f-body); font-size: 1.0625rem; line-height: 1.6; }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--sky); }
-a { color: var(--violet-soft); text-underline-offset: 3px; }
-:focus-visible { outline: 2px solid var(--violet-soft); outline-offset: 3px; border-radius: 4px; }
-h1, h2, h3 { font-family: var(--f-display); font-weight: 700; line-height: 1.12; text-wrap: balance; margin: 0; }
-h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
-h3 { font-size: 1.25rem; }
-p { margin: 0; }
-.wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.eyebrow { font-family: var(--f-display); font-weight: 600; font-size: .875rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet-soft); }
-.lead { color: var(--ink-dim); max-width: 60ch; }
-.mono { font-family: var(--f-mono); }
-
-/* Cabeçalho */
-.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--sky) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.top .wrap { display: flex; align-items: center; gap: 1rem; padding-block: .5rem; }
-.brand { display: flex; align-items: center; gap: .625rem; font: 700 1.125rem var(--f-display); color: var(--ink); text-decoration: none; margin-right: auto; }
-.brand img { height: 30px; width: auto; }
-.nav { display: flex; gap: 1.25rem; }
-.nav a { color: var(--ink-dim); text-decoration: none; font-size: .9375rem; }
-.nav a:hover { color: var(--ink); }
-.nav a.wiki { color: var(--violet-soft); font-weight: 700; }
-.menu { display: none; position: relative; }
-.menu summary { list-style: none; cursor: pointer; padding: .375rem .75rem; border: 1px solid var(--line); border-radius: 6px; font-size: .9375rem; }
-.menu summary::-webkit-details-marker { display: none; }
-.menu[open] .nav { display: flex; flex-direction: column; gap: .25rem; position: absolute; right: 0; top: calc(100% + .5rem); background: var(--sky-2); border: 1px solid var(--line); border-radius: 8px; padding: .5rem; min-width: 12rem; }
-.menu[open] .nav a { padding: .5rem .625rem; border-radius: 4px; }
-.menu[open] .nav a:hover { background: var(--sky-3); }
-@media (max-width: 1320px) { .top .wrap > .nav { display: none; } .menu { display: block; } }
-/* quando as abas não cabem no topo (muitas abas), vira o botão Menu */
-.nav-cheia .top .wrap > .nav { display: none; } .nav-cheia .menu { display: block; }
-.top .wrap { max-width: 88rem; }
-.nav a, .top .btn, .brand { white-space: nowrap; }
-.nav { gap: 1.1rem; }
-.nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--violet); text-decoration-thickness: 2px; text-underline-offset: 8px; }
-.menu[open] .nav a[aria-current="page"] { background: var(--sky-3); text-decoration: none; }
-main { min-height: 70vh; }
-section.block.tab-page { border-bottom: 0; }
-@media (max-width: 420px) { .top .btn.accent { display: none; } }
-
-/* Botões */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .625rem 1rem; border-radius: 6px; font: 700 .9375rem var(--f-body); text-decoration: none; border: 1px solid var(--line); background: var(--sky-2); color: var(--ink); cursor: pointer; }
-.btn:hover { background: var(--sky-3); }
-.btn.accent { background: var(--violet); color: var(--violet-ink); border-color: var(--violet); }
-.btn.accent:hover { filter: brightness(1.12); }
-/* Redes sociais */
-.redes { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; max-width: 64rem; }
-.rede { --rede-cor: var(--violet); display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); align-items: center; gap: .5rem 1rem; padding: 1.25rem; background: var(--sky-2); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s; }
-.rede:hover { border-color: var(--rede-cor); transform: translateY(-2px); }
-.rede-yt { --rede-cor: #ff3b3b; } .rede-ig { --rede-cor: #d6337a; } .rede-dc { --rede-cor: #5865f2; }
-.rede-ic { width: 3.5rem; height: 3.5rem; display: grid; place-items: center; }
-.rede-ic img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.rede-txt { display: grid; gap: .2rem; min-width: 0; }
-.rede-txt strong { font: 700 1.125rem var(--f-display); }
-.rede-txt small { font-size: .875rem; color: var(--ink-dim); line-height: 1.45; }
-.rede-cta { grid-column: 1 / -1; justify-self: start; margin-top: .5rem; font-weight: 700; color: var(--rede-cor); }
-.rede[aria-disabled="true"] { cursor: default; }
-.rede[aria-disabled="true"]:hover { transform: none; border-color: var(--line); }
-.rede[aria-disabled="true"] .rede-cta { display: none; }
-a.rede[data-link][aria-disabled="true"]::after { content: "Em breve"; grid-column: 1 / -1; justify-self: start; margin-top: .5rem; font-size: .8125rem; font-weight: 700; color: var(--ink-dim); border: 1px dashed var(--line); border-radius: 999px; padding: .15rem .6rem; }
-@media (prefers-reduced-motion: reduce) { .rede, .rede:hover { transition: none; transform: none; } }
-/* Imagens, vídeos e textos colocados pelo editor */
-.site-media { margin: 1.25rem 0; max-width: 100%; }
-.site-media img, .site-media video { display: block; max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: var(--sky-2); }
-.site-media figcaption { margin-top: .5rem; font-size: .875rem; color: var(--ink-dim); }
-.site-media figcaption:empty { display: none; }
-/* imagem/vídeo como fundo do balão onde está */
-:has(> .site-media.fundo) { position: relative; overflow: hidden; isolation: isolate; }
-:has(> .site-media.fundo) > :not(.site-media.fundo):not(.ed-ui) { position: relative; z-index: 1; }
-.site-media.fundo { position: absolute; inset: 0; margin: 0; z-index: 0; pointer-events: none; }
-.site-media.fundo img, .site-media.fundo video { width: 100%; height: 100%; max-width: none; object-fit: cover; border: 0; border-radius: 0; }
-.site-media.fundo figcaption { display: none; }
-.site-media.fundo[style*="blur"] img, .site-media.fundo[style*="blur"] video { transform: scale(1.12); } /* desfoque sem borda clara */
-.site-media.fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--sky-2) 45%, transparent), color-mix(in srgb, var(--sky-2) 85%, transparent)); }
-.site-yt { margin: 1.25rem 0; aspect-ratio: 16 / 9; width: 100%; max-width: 46rem; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #000; }
-.site-yt.vertical { aspect-ratio: 9 / 16; max-width: 22rem; }
-.site-yt iframe { display: block; width: 100%; height: 100%; border: 0; }
-.site-texto { max-width: 65ch; margin: 0 0 1rem; }
-.site-caixa { display: grid; gap: .75rem; margin: 1.25rem 0; padding: 1.5rem; max-width: 46rem; background: var(--sky-2); border: 1px solid var(--line); border-radius: 14px; }
-.site-caixa > .site-titulo, .site-caixa > .site-texto { margin: 0; }
-.site-titulo { margin: 1.5rem 0 .5rem; font-size: 1.375rem; }
-/* Rankings */
-.rk-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
-.rk-chips button { font: 600 .9375rem var(--f-body); color: var(--ink); background: var(--sky-2); border: 1px solid var(--line); border-radius: 999px; padding: .5rem .95rem; cursor: pointer; }
-.rk-chips button:hover { border-color: var(--violet); }
-.rk-chips button[aria-selected="true"] { background: var(--violet); border-color: var(--violet); color: var(--violet-ink); }
-.rk-sub { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.75rem, 1fr)); gap: .5rem; margin: -.25rem 0 1.5rem; max-width: 60rem; }
-.rk-sub button { display: grid; justify-items: center; gap: .35rem; padding: .7rem .4rem .6rem; font: 600 .8125rem var(--f-body); color: var(--ink-dim); background: var(--sky-2); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; text-align: center; line-height: 1.2; }
-.rk-sub button:hover { color: var(--ink); border-color: var(--violet-soft); background: var(--sky-3); }
-.rk-sub button[aria-selected="true"] { color: var(--ink); border-color: var(--violet); background: color-mix(in srgb, var(--violet) 22%, var(--sky-2)); box-shadow: 0 0 0 1px var(--violet) inset; }
-.rk-ic { width: 2rem; height: 2rem; image-rendering: pixelated; display: block; }
-.rk-sub .rk-ic-vazio { width: 2rem; height: 2rem; border-radius: 6px; background: var(--sky-3); }
-.rk-title { display: flex; align-items: center; gap: .6rem; margin: 0 0 .25rem; font: 700 1.25rem var(--f-display); }
-.rk-title .rk-ic { width: 2.25rem; height: 2.25rem; }
-@media (max-width: 560px) { .rk-sub { grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: .4rem; } .rk-sub button { font-size: .75rem; padding: .55rem .25rem .5rem; } .rk-ic { width: 1.75rem; height: 1.75rem; } }
-.rk-modo { display: inline-flex; gap: .25rem; padding: .25rem; margin-bottom: .75rem; background: var(--sky-2); border: 1px solid var(--line); border-radius: 999px; }
-.rk-modo button { font: 700 .9375rem var(--f-body); color: var(--ink-dim); background: transparent; border: 0; border-radius: 999px; padding: .45rem 1.1rem; cursor: pointer; }
-.rk-modo button[aria-selected="true"] { background: var(--violet); color: var(--violet-ink); }
-.rk-tempo { margin: 0 0 1rem; color: var(--ink-dim); font-size: .9375rem; }
-.rk-tempo b { color: var(--ink); }
-.rk-cd { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .625rem 0 0; }
-.rk-cd > span:first-child { margin-right: .25rem; }
-@media (max-width: 560px) { .rk-cd > span:first-child { flex-basis: 100%; } .rk-cd { gap: .375rem; } .rk-cd-box { min-width: 0; flex: 1; } }
-.rk-cd-box { display: grid; justify-items: center; min-width: 3.4rem; padding: .4rem .5rem .35rem; background: var(--sky-2); border: 1px solid var(--line); border-radius: 8px; }
-.rk-cd-box b { font: 700 1.375rem/1.1 var(--f-mono, ui-monospace, monospace); color: var(--ink); font-variant-numeric: tabular-nums; }
-.rk-cd-box small { font-size: .6875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-dim); }
-.rk-prize { font: 700 .875rem var(--f-body); color: #f2c14e; background: color-mix(in srgb, #f2c14e 12%, transparent); border: 1px solid color-mix(in srgb, #f2c14e 45%, transparent); border-radius: 999px; padding: .2rem .65rem; white-space: nowrap; justify-self: end; }
-.rk-row.prize { grid-template-columns: 2.5rem 2.25rem minmax(0, 1fr) auto auto; }
-.rk-row.vago .rk-name { color: var(--ink-dim); font-weight: 400; font-style: italic; }
-.rk-row.vago .rk-head { opacity: .4; }
-.rk-ant { margin: 1rem 0 0; padding: .75rem 1rem; max-width: 46rem; border-radius: 10px; background: var(--sky-2); border: 1px solid var(--line); color: var(--ink-dim); font-size: .9375rem; }
-.rk-ant b { color: var(--ink); }
-@media (max-width: 560px) {
-  .rk-row.prize { grid-template-columns: 2rem 2.25rem minmax(0, 1fr) auto; }
-  .rk-row.prize .rk-prize { grid-column: 3 / -1; justify-self: start; }
-}
-.rk-board { display: grid; gap: .5rem; max-width: 46rem; }
-/* ranking à esquerda, recompensas à direita */
-.rk-layout { display: grid; grid-template-columns: minmax(0, 46rem) minmax(18rem, 1fr); gap: 1.75rem; align-items: start; }
-.rk-main { min-width: 0; }
-@media (max-width: 1000px) { .rk-layout { grid-template-columns: minmax(0, 1fr); } }
-.rk-premios { position: sticky; top: 5rem; display: grid; gap: .75rem; padding: 1.25rem; border-radius: 14px; border: 1px solid color-mix(in srgb, #f2c14e 40%, var(--line));
-  background: linear-gradient(160deg, color-mix(in srgb, #f2c14e 9%, var(--sky-2)), var(--sky-2) 55%); box-shadow: 0 10px 30px rgb(0 0 0 / .25); }
-@media (max-width: 1000px) { .rk-premios { position: static; } }
-.rk-pr-head { display: flex; align-items: center; gap: .6rem; margin: 0; font: 700 1.25rem var(--f-display); color: #f2c14e; }
-.rk-pr-head small { display: block; font: 600 .8125rem var(--f-body); color: var(--ink-dim); }
-.rk-pr-nota { margin: 0; font-size: .8125rem; color: var(--ink-dim); }
-.rk-pr-card { border: 1px solid var(--line); border-radius: 10px; background: var(--sky); padding: .7rem .8rem .75rem; }
-.rk-pr-card.p1 { border-color: #f2c14e; box-shadow: 0 0 0 1px color-mix(in srgb, #f2c14e 40%, transparent) inset; }
-.rk-pr-card.p2 { border-color: #c9ced6; }
-.rk-pr-card.p3 { border-color: #d08b52; }
-.rk-pr-card.part { border-style: dashed; border-color: var(--violet-soft); }
-.rk-pr-pos { display: flex; align-items: center; gap: .5rem; margin: 0 0 .5rem; font: 700 1rem var(--f-display); }
-.rk-pr-card.p1 .rk-pr-pos { color: #f2c14e; } .rk-pr-card.p2 .rk-pr-pos { color: #c9ced6; } .rk-pr-card.p3 .rk-pr-pos { color: #d08b52; }
-.rk-pr-card.part .rk-pr-pos { color: var(--violet-soft); }
-.rk-pr-itens { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
-.rk-pr-itens li { display: flex; align-items: center; gap: .6rem; font: 600 .9375rem var(--f-body); color: var(--ink); }
-.rk-pr-ic { flex: none; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 6px; background: var(--sky-3); }
-.rk-pr-ic img { max-width: 1.75rem; max-height: 1.75rem; image-rendering: pixelated; }
-.rk-pr-ic.tag img { max-width: 2rem; }
-.rk-pr-ic.vazio::before { content: "🎁"; font-size: 1rem; }
-.rk-pr-vazio { margin: 0; padding: 1rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--ink-dim); font-size: .9375rem; }
-.rk-desc { margin: 0 0 .5rem; color: var(--ink-dim); }
-.rk-row { display: grid; grid-template-columns: 2.5rem 2.25rem minmax(0, 1fr) auto; align-items: center; gap: .75rem; padding: .625rem .875rem; background: var(--sky-2); border: 1px solid var(--line); border-radius: 10px; }
-.rk-pos { font: 700 1.125rem var(--f-display); color: var(--ink-dim); text-align: center; font-variant-numeric: tabular-nums; }
-.rk-row.p1 { border-color: #f2c14e; background: color-mix(in srgb, #f2c14e 10%, var(--sky-2)); } .rk-row.p1 .rk-pos { color: #f2c14e; }
-.rk-row.p2 { border-color: #c9ced6; } .rk-row.p2 .rk-pos { color: #c9ced6; }
-.rk-row.p3 { border-color: #d08b52; } .rk-row.p3 .rk-pos { color: #d08b52; }
-.rk-head { width: 2.25rem; height: 2.25rem; border-radius: 6px; image-rendering: pixelated; background: var(--sky-3); display: grid; place-items: center; font: 700 1rem var(--f-display); color: var(--violet-soft); overflow: hidden; }
-.rk-head img { width: 100%; height: 100%; display: block; }
-.rk-name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.rk-val { font: 700 1rem var(--f-mono, ui-monospace, monospace); color: var(--teal, #5fd8cb); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.rk-empty { margin: 0; padding: 1.25rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--ink-dim); }
-.rk-upd { margin-top: 1rem; }
-.btn[aria-disabled="true"] { opacity: .55; cursor: default; pointer-events: none; }
-a[data-link][aria-disabled="true"]::after { content: " (em breve)"; }
-
-/* Hero */
-.hero { --sky: #0b0a1a; --sky-2: #151229; --sky-3: #1f1a3b; --line: #2e2853; --ink: #f1eeff; --ink-dim: #b2abd3;
-  --violet: #7c3aed; --violet-soft: #b99bff; --teal: #5fd8cb; --red: #ff7a7a; --amber: #ffb547;
-  position: relative; overflow: hidden; border-bottom: 1px solid var(--line); color: var(--ink); background: var(--sky); color-scheme: dark; }
-#stars { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.hero .wrap { position: relative; padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2.5rem, 6vw, 4rem); display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; align-items: center; }
-.hero-text { max-width: 46rem; }
-.hero-text { display: grid; gap: 1.25rem; min-width: 0; }
-.hero h1 { font-size: clamp(2.125rem, 5.5vw, 3.75rem); max-width: 15ch; }
-.hero h1 span { color: var(--violet-soft); }
-.hero .lead { font-size: 1.1875rem; }
-.st-title { font-size: 1.125rem; letter-spacing: .02em; margin: .25rem 0 -.5rem; color: var(--ink); }
-.ips { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; max-width: 34rem; }
-.ip { background: color-mix(in srgb, var(--sky-2) 92%, transparent); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; display: grid; gap: .625rem; min-width: 0; }
-.ip > * { min-width: 0; }
-.ip-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
-.ip-head strong { font: 700 1.125rem var(--f-display); }
-.ip-head small { color: var(--ink-dim); font-size: .8125rem; }
-.ip-row { display: flex; gap: .5rem; align-items: stretch; }
-.ip-row .btn { flex: none; }
-.ip-row code { flex: 1; min-width: 0; font: 500 .875rem var(--f-mono); background: var(--sky); border: 1px solid var(--line); border-radius: 6px; padding: .5rem .625rem; overflow-x: auto; white-space: nowrap; user-select: all; }
-@media (max-width: 480px) { .ip-row { flex-wrap: wrap; } .ip-row code { flex-basis: 100%; white-space: normal; overflow-wrap: anywhere; } .ip-row .btn { flex: 1; } }
-.ip-port { font-size: .875rem; color: var(--ink-dim); margin-bottom: -.25rem; }
-.ip-row.port code { flex: 0 1 9rem; }
-.ip-port b { font-family: var(--f-mono); color: var(--ink); font-weight: 500; }
-.status { display: inline-flex; align-items: center; gap: .5rem; font-size: .875rem; color: var(--ink-dim); }
-.dot { width: 10px; height: 10px; background: var(--ink-dim); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ink-dim) 25%, transparent); }
-.status[data-state="on"] .dot { background: var(--teal); box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 25%, transparent); }
-.status[data-state="off"] .dot { background: var(--red); box-shadow: 0 0 0 3px color-mix(in srgb, var(--red) 25%, transparent); }
-.status[data-state="maint"] .dot { background: var(--amber); box-shadow: 0 0 0 3px color-mix(in srgb, var(--amber) 25%, transparent); }
-.status[data-state="maint"] { color: var(--ink); }
-.hero-cta { display: flex; gap: .75rem; flex-wrap: wrap; }
-/* Anúncios (carrossel no Início): os slides vêm do arquivo anuncios.json */
-.anuncios { position: relative; aspect-ratio: 16 / 9; width: 100%; max-width: 100%; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--sky-2); box-shadow: 0 10px 40px rgba(0, 0, 0, .35); }
-.an-trilho { display: flex; height: 100%; transition: transform .55s cubic-bezier(.2, .7, .2, 1); touch-action: pan-y; }
-.an-slide { flex: 0 0 100%; height: 100%; display: block; }
-.an-slide picture { display: contents; }
-.an-slide video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
-.an-slide img { width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; -webkit-user-drag: none; }
-.an-seta { position: absolute; top: 50%; translate: 0 -50%; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .25); background: rgba(11, 10, 26, .6); color: #f1eeff; font: 700 1.5rem/1 var(--f-display); cursor: pointer; display: grid; place-items: center; opacity: .85; transition: opacity .2s, background .2s; }
-.an-seta:hover, .an-seta:focus-visible { opacity: 1; background: rgba(124, 58, 237, .85); }
-.an-ant { left: .75rem; } .an-prox { right: .75rem; }
-.an-pontos { display: flex; justify-content: center; gap: .5rem; margin-top: -.5rem; }
-.an-pontos[hidden] { display: none; }
-.an-ponto { width: .5rem; height: .5rem; border-radius: 50%; border: 0; padding: 0; background: rgba(255, 255, 255, .3); cursor: pointer; transition: background .3s, transform .3s; }
-.an-ponto:hover { background: rgba(255, 255, 255, .6); }
-.an-ponto[aria-current="true"] { background: #b99bff; transform: scale(1.25); }
-.anuncios.um .an-seta { display: none; }
-/* Última atualização (lida da página Atualizações da Wiki: o primeiro título "## ") */
-.ult-update { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; width: fit-content; max-width: 100%; margin-top: .25rem; padding: .5rem 1rem; border-radius: 1rem; border: 1px solid rgba(95, 216, 203, .35); background: rgba(11, 10, 26, .55); color: #f1eeff; text-decoration: none; font-size: .95rem; transition: border-color .2s, background .2s; }
-.ult-update[hidden] { display: none; }
-.ult-update b { font: 700 .8rem/1 var(--f-display); letter-spacing: .12em; color: #5fd8cb; }
-.ult-update span { min-width: 0; }
-.ult-update .ult-mais { color: #b99bff; font-weight: 700; }
-.ult-update:hover, .ult-update:focus-visible { border-color: #5fd8cb; background: rgba(31, 26, 59, .8); }
-/* Painel das atualizações (abre ao clicar no selo; rola para ver todas) */
-.upd-dlg { width: min(56rem, calc(100vw - 2rem)); height: min(52rem, calc(100dvh - 2rem)); max-width: none; max-height: none; padding: 0; border: 1px solid var(--line); border-radius: 1rem; background: var(--sky); color: var(--ink); display: none; flex-direction: column; overflow: hidden; }
-.upd-dlg[open] { display: flex; }
-.upd-dlg::backdrop { background: rgba(5, 4, 14, .72); backdrop-filter: blur(3px); }
-.upd-top { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); background: var(--sky-2); }
-.upd-top h2 { margin: 0; font: 700 1.35rem/1.2 var(--f-display); flex: 1 1 auto; }
-.upd-top input { flex: 1 1 14rem; min-width: 0; padding: .55rem .8rem; border-radius: .6rem; border: 1px solid var(--line); background: var(--sky); color: var(--ink); font: inherit; }
-.upd-wiki { color: var(--violet-soft); font-weight: 700; text-decoration: none; white-space: nowrap; }
-.upd-x { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--line); background: var(--sky); color: var(--ink); font: 700 1rem/1 var(--f-display); cursor: pointer; }
-.upd-x:hover, .upd-x:focus-visible { background: var(--violet); color: var(--violet-ink); }
-.upd-lista { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 1rem 1.25rem 1.5rem; display: grid; gap: .9rem; align-content: start; }
-.upd-item { border: 1px solid var(--line); border-radius: .8rem; background: var(--sky-2); padding: .9rem 1.1rem; min-width: 0; }
-.upd-item h3 { margin: 0; font: 700 1.1rem/1.3 var(--f-display); text-wrap: balance; }
-.upd-item h3 .ver { color: var(--teal); }
-.upd-data { margin: .2rem 0 .5rem; color: var(--ink-dim); font-size: .85rem; }
-.upd-item h4 { margin: .8rem 0 .3rem; font: 700 1rem/1.3 var(--f-display); }
-.upd-item p { margin: .45rem 0; line-height: 1.55; overflow-wrap: anywhere; }
-.upd-item ul, .upd-item ol { margin: .4rem 0; padding-left: 1.3rem; line-height: 1.55; }
-.upd-item li { margin: .15rem 0; overflow-wrap: anywhere; }
-.upd-item blockquote { margin: .5rem 0; padding: .5rem .8rem; border-left: 3px solid var(--violet-soft); background: var(--sky-3); border-radius: .4rem; }
-.upd-item code { font-family: var(--f-mono); font-size: .9em; }
-.upd-item:first-child { border-color: var(--teal); }
-.upd-vazio { color: var(--ink-dim); }
-@media (max-width: 600px) { .upd-dlg { width: 100vw; height: 100dvh; border-radius: 0; border: 0; } .upd-top { padding-top: max(1rem, env(safe-area-inset-top, 0px)); } .upd-x { order: 1; } .upd-top input { order: 2; } .upd-wiki { order: 3; } }
-/* Com anúncio: o título vira subtítulo em cima e o carrossel ocupa a largura toda logo abaixo (16:5 no PC, 16:9 no celular) */
-.hero-text:has(> .anuncios:not([hidden])) { max-width: none; }
-.hero-text:has(> .anuncios:not([hidden])) > :not(.anuncios, .an-pontos) { max-width: 46rem; }
-.hero-text:has(> .anuncios:not([hidden])) h1 { font-size: clamp(1.5rem, 2.6vw, 2.25rem); max-width: none; }
-.hero .wrap:has(.anuncios:not([hidden])) { padding-block-start: clamp(1.25rem, 3vw, 2rem); }
-.anuncios { aspect-ratio: 16 / 5; }
-@media (max-width: 47.99rem) { .anuncios { aspect-ratio: 16 / 9; } }
-
-:root[data-animacao="desligada"] .an-trilho { transition: none; }
-@media (prefers-reduced-motion: reduce) { .an-trilho { transition: none; } }
-@media (max-width: 30rem) { .an-seta { width: 2.25rem; height: 2.25rem; font-size: 1.2rem; } }
-
-
-/* Seções */
-section.block { padding-block: clamp(3rem, 7vw, 5rem); border-bottom: 1px solid var(--line); }
-.block-head { display: grid; gap: .5rem; margin-bottom: 2rem; }
-.head-row { display: flex; gap: 1.5rem; align-items: end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 2rem; }
-.head-row .block-head { margin: 0; }
-
-/* Busca */
-.search { display: flex; align-items: center; gap: .5rem; background: var(--sky-2); border: 1px solid var(--line); border-radius: 10px; padding: .25rem .25rem .25rem .875rem; width: min(100%, 26rem); }
-.search:focus-within { border-color: var(--violet); box-shadow: 0 0 0 3px color-mix(in srgb, var(--violet) 30%, transparent); }
-.search svg { flex: none; color: var(--ink-dim); }
-.search input { flex: 1; min-width: 0; background: none; border: 0; color: var(--ink); font: 1rem var(--f-body); padding: .5rem 0; outline: none; }
-.search input::placeholder { color: var(--ink-dim); }
-
-/* Sistemas */
-.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
-.feat { background: var(--sky-2); border: 1px solid var(--line); border-radius: 10px; padding: 1.25rem; display: grid; gap: .625rem; align-content: start; min-width: 0; color: var(--ink); text-decoration: none; }
-a.feat:hover { border-color: var(--violet); background: var(--sky-3); }
-a.feat:hover .more { color: var(--ink); }
-.feat p { color: var(--ink-dim); font-size: 1rem; }
-.feat.wide { grid-column: 1 / -1; }
-.feat-icon { width: 36px; height: 36px; }
-.more { font-weight: 700; font-size: .9375rem; color: var(--violet-soft); margin-top: .25rem; }
-.rarity { display: flex; flex-wrap: wrap; gap: .375rem; margin-top: .25rem; }
-.rarity span { font: 600 .8125rem var(--f-display); letter-spacing: .02em; padding: .25rem .5rem; border: 1px solid currentColor; border-radius: 3px; background: color-mix(in srgb, currentColor 10%, transparent); }
-.rarity .sep { border: 0; background: none; color: var(--ink-dim); padding-inline: .125rem; }
-.ladder { display: flex; flex-wrap: wrap; gap: .25rem .5rem; font-size: .875rem; color: var(--ink-dim); }
-.ladder b { color: var(--ink); font-weight: 700; }
-
-/* Como entrar */
-.tabs { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
-.tab { font: 700 .9375rem var(--f-body); padding: .5rem 1rem; border-radius: 6px; border: 1px solid var(--line); background: transparent; color: var(--ink-dim); cursor: pointer; }
-.tab[aria-selected="true"] { background: var(--violet); border-color: var(--violet); color: var(--violet-ink); }
-.panel { background: var(--sky-2); border: 1px solid var(--line); border-radius: 10px; padding: clamp(1.25rem, 3vw, 2rem); display: grid; gap: 1.25rem; }
-.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: .875rem; max-width: 62ch; }
-.steps li { counter-increment: s; display: grid; grid-template-columns: 2rem 1fr; gap: .75rem; align-items: start; }
-.steps li::before { content: counter(s); font: 700 1rem var(--f-display); width: 2rem; height: 2rem; display: grid; place-items: center; background: var(--sky-3); border: 1px solid var(--line); border-radius: 4px; color: var(--violet-soft); }
-.steps li > div { min-width: 0; padding-top: .125rem; }
-.kv { display: grid; grid-template-columns: max-content 1fr; gap: .375rem 1rem; font-size: .9375rem; margin: 0; }
-.kv dt { color: var(--ink-dim); }
-.kv dd { margin: 0; font-family: var(--f-mono); min-width: 0; overflow-wrap: anywhere; }
-.consoles { overflow-x: auto; }
-table { border-collapse: collapse; width: 100%; font-size: .9375rem; }
-th, td { text-align: left; padding: .625rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { color: var(--ink-dim); font-weight: 700; font-size: .8125rem; text-transform: uppercase; letter-spacing: .06em; }
-td.mono { white-space: nowrap; }
-.note { font-size: .9375rem; color: var(--ink-dim); border-left: 3px solid var(--violet); padding-left: .875rem; max-width: 62ch; }
-
-/* Regras */
-.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2rem; }
-.rules ol { margin: .75rem 0 0; padding-left: 1.5rem; display: grid; gap: .5rem; }
-.rules li::marker { font-family: var(--f-display); font-weight: 700; color: var(--violet-soft); }
-.punish { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .5rem; margin-top: 2rem; }
-.punish div { border: 1px solid var(--line); border-radius: 8px; padding: .75rem .875rem; background: var(--sky-2); }
-.punish small { display: block; font: 700 .8125rem var(--f-display); color: var(--violet-soft); letter-spacing: .04em; }
-
-/* Loja */
-.shop { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
-.tier { border: 1px solid var(--line); border-radius: 10px; padding: 1.125rem; background: var(--sky-2); display: grid; gap: .375rem; }
-.tier h3 { font-size: 1.375rem; }
-.tier p { color: var(--ink-dim); font-size: .9375rem; }
-.tier.vip h3 { color: var(--t-vip); } .tier.vipplus h3 { color: var(--t-vipplus); } .tier.supremo h3 { color: var(--t-supremo); } .tier.astral h3 { color: var(--violet-soft); }
-.shop-foot { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
-
-/* FAQ */
-.faq { display: grid; gap: .5rem; max-width: 52rem; }
-.faq details { background: var(--sky-2); border: 1px solid var(--line); border-radius: 8px; padding: .875rem 1rem; }
-.faq summary { cursor: pointer; font-weight: 700; }
-.faq details[open] summary { margin-bottom: .5rem; }
-.faq details p { color: var(--ink-dim); }
-
-/* Rodapé */
-footer { padding-block: 2.5rem; color: var(--ink-dim); font-size: .875rem; }
-footer .wrap { display: grid; gap: 1rem; }
-footer .legal { max-width: 70ch; display: grid; gap: .75rem; }
-footer h3 { font-size: 1rem; color: var(--ink); }
-.toast { position: fixed; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--violet); color: var(--violet-ink); font-weight: 700; padding: .5rem 1rem; border-radius: 6px; z-index: 30; }
-</style>
+<link rel="preload" href="fontes/jersey15.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="css/astral.css">
+<link rel="stylesheet" href="css/inicio.css">
+<link rel="stylesheet" href="css/paginas.css">
 <script src="preferencias.js"></script>
-
 </head>
 <body>
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Rede Astral, início"><img src="img/marca-clara.png" alt="" data-logo="">Rede Astral</a>
-    <nav class="nav" aria-label="Seções">
-      <a href="#inicio" data-tab="">Início</a><a href="#como-entrar" data-tab="como-entrar">Como entrar</a><a href="#sistemas" data-tab="sistemas">Sistemas</a><a href="#rankings" data-tab="rankings">Rankings</a><a href="#primeiros-passos" data-tab="primeiros-passos">Primeiros passos</a><a href="#loja" data-tab="loja">Loja</a><a href="#faq" data-tab="faq">Dúvidas</a><a href="#redes" data-tab="redes">Redes sociais</a><a href="wiki.html#atualizacoes">Atualizações</a><a class="wiki" href="wiki.html">Wiki (Como funciona)</a>
-    <a href="#regras" data-tab="regras">Regras</a></nav>
-    <details class="menu">
-      <summary style="translate: 3px -2px;">Menu</summary>
-      <nav class="nav" aria-label="Seções (menu)">
-        <a href="#inicio" data-tab="">Início</a><a href="#sistemas" data-tab="sistemas">Sistemas</a><a href="#como-entrar" data-tab="como-entrar">Como entrar</a><a href="#regras" data-tab="regras">Regras</a><a href="#primeiros-passos" data-tab="primeiros-passos">Primeiros passos</a><a href="#rankings" data-tab="rankings">Rankings</a><a href="#loja" data-tab="loja">Loja</a><a href="#faq" data-tab="faq">Dúvidas</a><a href="#redes" data-tab="redes">Redes sociais</a><a href="wiki.html#atualizacoes">Atualizações</a><a class="wiki" href="wiki.html">Wiki (Como funciona)</a>
-      </nav>
-    </details>
-    <a class="btn accent" data-link="discord" href="#">Discord</a>
+  <div class="barra">
+    <a class="brand" href="#inicio" aria-label="Rede Astral, início"><img src="img/marca-clara.png" alt="" width="34" height="34"><span>Rede Astral</span></a>
+    <nav class="nav" aria-label="Seções"><a href="#como-entrar" data-tab="como-entrar">Como entrar</a><a href="#sistemas" data-tab="sistemas">Sistemas</a><a href="#rankings" data-tab="rankings">Rankings</a><a href="#loja" data-tab="loja">Loja</a><a href="#redes" data-tab="redes">Redes sociais</a><a class="wiki" href="wiki.html">Wiki</a></nav>
+    <button class="bt abre-menu" type="button" aria-haspopup="dialog" aria-controls="menu-jogo">Menu</button>
+    <a class="bt ouro jogar" href="#como-entrar">Jogar</a>
   </div>
 </header>
+<dialog class="menu-jogo" id="menu-jogo" aria-labelledby="menu-tit">
+  <div class="mj-topo"><h2 id="menu-tit">Menu</h2><button class="mj-x" type="button" aria-label="Fechar o menu">✕</button></div>
+  <nav class="nav mj-grade" aria-label="Seções (menu)"><a href="#inicio" data-tab=""><img src="img/ic/estrela-p.webp" alt="" width="96" height="96" loading="lazy"><span>Início</span></a><a href="#como-entrar" data-tab="como-entrar"><img src="img/ic/menu_tp-p.webp" alt="" width="96" height="96" loading="lazy"><span>Como entrar</span></a><a href="#primeiros-passos" data-tab="primeiros-passos"><img src="img/ic/warps-p.webp" alt="" width="96" height="96" loading="lazy"><span>Primeiros passos</span></a><a href="#sistemas" data-tab="sistemas"><img src="img/ic/kits-p.webp" alt="" width="96" height="96" loading="lazy"><span>Sistemas</span></a><a href="#rankings" data-tab="rankings"><img src="img/ic/rankings-p.webp" alt="" width="96" height="96" loading="lazy"><span>Rankings</span></a><a href="#loja" data-tab="loja"><img src="img/ic/loja-p.webp" alt="" width="96" height="96" loading="lazy"><span>Loja</span></a><a href="#regras" data-tab="regras"><img src="img/ic/protecao-p.webp" alt="" width="96" height="96" loading="lazy"><span>Regras</span></a><a href="#faq" data-tab="faq"><img src="img/ic/wumpus-p.webp" alt="" width="96" height="96" loading="lazy"><span>Dúvidas</span></a><a href="#redes" data-tab="redes"><img src="img/ic/amigos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Redes sociais</span></a><a href="wiki.html#atualizacoes"><img src="img/ic/eventos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Atualizações</span></a><a class="wiki" href="wiki.html"><img src="img/ic/guia-p.webp" alt="" width="96" height="96" loading="lazy"><span>Wiki</span></a></nav>
+  <a class="bt verde mj-dc" data-link="discord" href="#">Entrar no Discord</a>
+</dialog>
 
 <main id="inicio">
-  <section class="hero">
-    <canvas id="stars" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <div class="hero-text">
-        <p class="eyebrow">| sobrevivencia | captura | rpg | skills | pvp |</p>
-        <h1>Bem vindo a Rede Astral</h1>
-        <p class="lead">Servidor focado em Survival com bastante mecanica e sistemas pros jogadores se divertirem, O Servidor está disponivel para Java e Bedrock!</p>
-        <div class="anuncios" id="anuncios" role="region" aria-roledescription="carrossel" aria-label="Anúncios" hidden="">
-          <div class="an-trilho"></div>
-          <button class="an-seta an-ant" type="button" aria-label="Anúncio anterior">‹</button>
-          <button class="an-seta an-prox" type="button" aria-label="Próximo anúncio">›</button>
-        </div>
+<div class="casa">
+  <section class="topo sec" id="topo">
+    <div class="cena" data-mapa="img/cenas/topo-m.webp" data-mapa-cel="img/cenas/topo-cel-m.webp" data-particulas="petalas"><picture><source media="(max-width: 47.99rem) and (orientation: portrait)" type="image/avif" srcset="img/cenas/topo-cel-700.avif 700w, img/cenas/topo-cel-1000.avif 1000w" sizes="100vw"><source type="image/avif" srcset="img/cenas/topo-1400.avif 1400w, img/cenas/topo-2200.avif 2200w" sizes="100vw"><img src="img/cenas/topo-1400.webp" alt="" width="2560" height="1440" fetchpriority="high" decoding="async"></picture></div>
+    <div class="larg topo-txt">
+      <div class="topo-oi">
+        <h1>Bem-vindo à Rede Astral</h1>
+        <p class="lead">Um survival para Java e Bedrock onde dá para capturar monstros, forjar minérios que só existem aqui e descer até o Abismo.</p>
+      </div>
+      <div class="srvs">
+        <div class="srv"><img class="srv-ic" src="img/favicon.png" alt="" width="56" height="56"><div class="srv-tx"><b class="srv-nm">Rede Astral <small>Java 1.21.11</small></b><code id="ip-java" data-cfg="java">ultra-07.bedhosting.com.br:30231</code><span class="status" id="st-java" data-st="java" data-state="wait"><span class="sinal" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span><span>Verificando…</span></span></div><button class="bt ouro" type="button" data-copia="java">Copiar</button></div>
+        <div class="srv"><img class="srv-ic" src="img/favicon.png" alt="" width="56" height="56"><div class="srv-tx"><b class="srv-nm">Rede Astral <small>Bedrock</small></b><code><span id="ip-bedrock" data-cfg="bedrock">ultra-07.bedhosting.com.br</span> <span class="porta">porta <span id="port-bedrock" data-cfg="bedrockPorta">30380</span></span></code><span class="status" id="st-bedrock" data-st="bedrock" data-state="wait"><span class="sinal" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span><span>Verificando…</span></span></div><a class="bt ouro" href="#bedrock" data-abre="bedrock">Abrir</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="novas sec" id="novidades">
+    <div class="larg">
+      <h2 class="t2">Novidades</h2>
+      <div class="novas-g">
+        <div class="anuncios" id="anuncios" role="region" aria-roledescription="carrossel" aria-label="Novidades" hidden=""><div class="an-trilho"></div><button class="an-seta an-ant" type="button" aria-label="Novidade anterior">‹</button><button class="an-seta an-prox" type="button" aria-label="Próxima novidade">›</button></div>
+        <div class="ults" id="ult-update" hidden=""><h3>Últimas atualizações</h3><ul class="ult-l"></ul><a class="seta" id="ult-todas" href="wiki.html#atualizacoes">Ver todas</a></div>
         <div class="an-pontos" id="anuncios-pontos" hidden=""></div>
-        <a class="ult-update" id="ult-update" href="wiki.html#atualizacoes" hidden="" style="translate: 29px -3px;"><b>ÚLTIMA ATUALIZAÇÃO</b><span id="ult-update-txt"></span><span class="ult-mais">ver todas →</span></a>
-        <dialog class="upd-dlg" id="upd-dlg" aria-labelledby="upd-dlg-tit">
-          <div class="upd-top">
-            <h2 id="upd-dlg-tit">Atualizações</h2>
-            <input id="upd-busca" type="search" placeholder="Procurar (ex.: pets, v1.12)" autocomplete="off" aria-label="Procurar nas atualizações">
-            <a class="upd-wiki" href="wiki.html#atualizacoes">Abrir na Wiki</a>
-            <button class="upd-x" type="button" id="upd-fechar" aria-label="Fechar" autofocus="">✕</button>
-          </div>
-          <div class="upd-lista" id="upd-lista"><p class="upd-vazio">Carregando…</p></div>
-        </dialog>
-
-        <h2 class="st-title" id="status">Status do Servidor</h2>
-        <div class="ips">
-          <div class="ip">
-            <div class="ip-head"><strong>Java</strong><small>versão 1.21.11</small></div>
-            <div class="ip-row"><code id="ip-java">ultra-07.bedhosting.com.br:30231</code><button class="btn" type="button" data-copy="ip-java">Copiar</button></div>
-            <span class="status" id="st-java" data-state="wait"><i class="dot"></i><span>Verificando…</span></span>
-          </div>
-          <div class="ip">
-            <div class="ip-head"><strong>Bedrock</strong><small>celular, Windows, console</small></div>
-            <div class="ip-row"><code id="ip-bedrock">ultra-07.bedhosting.com.br</code><button class="btn" type="button" data-copy="ip-bedrock">Copiar</button></div>
-            <span class="ip-port">Porta</span>
-            <div class="ip-row port"><code id="port-bedrock">30380</code><button class="btn" type="button" data-copy="port-bedrock" data-copy-msg="Porta copiada">Copiar</button></div>
-            <span class="status" id="st-bedrock" data-state="wait"><i class="dot"></i><span>Verificando…</span></span>
-          </div>
-        </div>
-
-        <div class="hero-cta">
-          <a class="btn accent" href="#como-entrar">Como entrar</a>
-          <a class="btn" href="wiki.html">Wiki (Como funciona)</a>
-          <a class="btn" data-link="discord" href="#">Entrar no Discord</a>
-        </div>
       </div>
+    </div>
+    <dialog class="upd-dlg" id="upd-dlg" aria-labelledby="upd-dlg-tit">
+      <div class="upd-top"><h2 id="upd-dlg-tit">Atualizações</h2><input id="upd-busca" type="search" placeholder="Procurar (ex.: pets, v1.12)" autocomplete="off" aria-label="Procurar nas atualizações"><a class="upd-wiki" href="wiki.html#atualizacoes">Abrir na Wiki</a><button class="mj-x" type="button" id="upd-fechar" aria-label="Fechar">✕</button></div>
+      <div class="upd-lista" id="upd-lista"><p class="upd-vazio">Carregando…</p></div>
+    </dialog>
+  </section>
+
+  <section class="mini sec" id="minigames">
+    <div class="larg cab">
+      <h2 class="t2">Seis minigames na praça do lobby</h2>
+      <p class="lead">Fale com o NPC ou digite o comando. Lá dentro todo mundo joga igual: habilidades, pets e encantamentos ficam desligados.</p>
+    </div>
+    <ul class="rua">
+      <li class="est"><div class="est-v"><img src="img/estandes/battleroyale.webp" alt="Estande do Battle Royale no lobby" width="448" height="688" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="img/estandes/battleroyale.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="est-tx"><h3>Battle Royale</h3><p>Salte do avião, ache armas e seja o último de pé.</p><span class="cmd">/br</span></div></li>
+      <li class="est"><div class="est-v"><img src="img/estandes/skywars.webp" alt="Estande do SkyWars no lobby" width="448" height="688" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="img/estandes/skywars.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="est-tx"><h3>SkyWars</h3><p>Cada time numa ilha. Embaixo, só o vazio.</p><span class="cmd">/sw</span></div></li>
+      <li class="est"><div class="est-v"><img src="img/estandes/duelo1v1.webp" alt="Estande do Duelo 1x1 no lobby" width="448" height="688" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="img/estandes/duelo1v1.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="est-tx"><h3>Duelo 1x1</h3><p>Escolha um dos cinco kits. A luta dura até 5 minutos.</p><span class="cmd">/duelo</span></div></li>
+      <li class="est"><div class="est-v"><img src="img/estandes/duelo2v2.webp" alt="Estande do Duelo 2x2 no lobby" width="448" height="688" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="img/estandes/duelo2v2.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="est-tx"><h3>Duelo 2x2</h3><p>Chame um amigo ou deixe o servidor achar sua dupla.</p><span class="cmd">/duelo 2v2</span></div></li>
+      <li class="est"><div class="est-v"><img src="img/estandes/corrida.webp" alt="Estande do Corrida Parkour no lobby" width="448" height="688" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="img/estandes/corrida.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="est-tx"><h3>Corrida Parkour</h3><p>Três pistas com armadilhas, passeios e caixas de poder.</p><span class="cmd">/corrida</span></div></li>
+      <li class="est"><div class="est-v"><img src="img/estandes/bandeira.webp" alt="Estande do Capture a Bandeira no lobby" width="448" height="688" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="img/estandes/bandeira.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="est-tx"><h3>Capture a Bandeira</h3><p>Até oito bases num mapa com tanques e torretas.</p><span class="cmd">/bandeira</span></div></li>
+    </ul>
+    <p class="mini-pe larg">Cada vitória paga dinheiro, XP de Rank e Glória, a moeda dos minigames.</p>
+  </section>
+
+  <section class="placar sec" id="melhores">
+    <div class="cena" data-mapa="img/cenas/rankings-m.webp" data-particulas="poeira"><picture><source type="image/avif" srcset="img/cenas/rankings-1000.avif 1000w, img/cenas/rankings-2000.avif 2000w" sizes="100vw"><img src="img/cenas/rankings-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+    <div class="larg placar-g">
+      <div class="cab esq">
+        <h2 class="t2">Os melhores do mês</h2>
+        <p class="lead">Tem ranking de tempo jogado, dinheiro, Rank, habilidades, abates, quests, guildas e minigames. Os prêmios caem sozinhos na virada do mês.</p>
+        <div class="conta" id="conta" aria-label="Tempo até o fim do mês" hidden=""></div>
+        <a class="bt ouro" href="#rankings">Ver os rankings</a>
+      </div>
+      <ol class="podio" id="podio" aria-label="Os três primeiros do mês" hidden=""></ol>
     </div>
   </section>
 
-  <section class="block" id="sistemas">
-    <div class="wrap">
-      <div class="head-row">
-        <div class="block-head">
-          <p class="eyebrow">rede astral</p>
-          <h2>Tudo oque temos para você!</h2>
-          <p class="lead">Clique em alguma que você procura ou se interessa, para acessar a Wiki de como funciona.</p>
-        </div>
-        <form class="search" id="home-search" role="search">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-          <input id="home-q" type="search" placeholder="Pesquisar na wiki…" autocomplete="off" aria-label="Pesquisar na wiki">
-          <button class="btn accent" type="submit">Buscar</button>
-        </form>
-      </div>
-      <div class="features">
-        <a class="feat wide" href="wiki.html#captura">
-          <svg class="feat-icon" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="6" height="12" fill="#8b5cf6"></rect><rect x="0" y="3" width="12" height="6" fill="#8b5cf6"></rect><rect x="1" y="1" width="10" height="10" fill="#8b5cf6"></rect><rect x="0" y="5" width="12" height="2" fill="#0b0a1a"></rect><rect x="4" y="4" width="4" height="4" fill="#f1eeff"></rect><rect x="5" y="5" width="2" height="2" fill="#0b0a1a"></rect><rect x="3" y="2" width="2" height="1" fill="#e2d6ff"></rect></svg>
-          <figure class="site-media fundo"><video autoplay="" muted="" loop="" playsinline="" src="midia/screen-1793885202030-mw3lktrv.mp4"></video></figure><h3>Monstros Capturavéis?</h3>
-          <p>Enfraqueça a criatura, jogue um orbe e ela é sua. Pets sobem de nível, ganham pontos de atributo, lutam com você e podem ser trocados com outros jogadores. Até 3 ativos ao mesmo tempo. Quanto mais rara, mais difícil a captura:</p>
-          <div class="rarity" aria-label="Raridades, da mais comum à mais rara" bis_skin_checked="1">
-            <span style="color:var(--r-comum)">Comum</span><span style="color:var(--r-incomum)">Incomum</span><span style="color:var(--r-raro)">Raro</span><span style="color:var(--r-epico)">Épico</span><span style="color:var(--r-lendario)">Lendário</span><span style="color:var(--r-mitico)">Mítico</span><span style="color:var(--r-deus)">Deus</span><span class="sep">e</span><span style="color:var(--r-especial)">Especial</span>
-          </div>
-          <span class="more">Como capturar →</span>
-        </a>
-        <a class="feat" href="wiki.html#minerios">
-          <svg class="feat-icon" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="10" height="10" fill="#3b2a55"></rect><rect x="5" y="2" width="2" height="2" fill="#ff7a8a"></rect><rect x="2" y="6" width="2" height="2" fill="#ff7a8a"></rect><rect x="8" y="5" width="2" height="2" fill="#ff7a8a"></rect><rect x="6" y="8" width="2" height="2" fill="#ff7a8a"></rect><rect x="3" y="3" width="1" height="1" fill="#ffd0d6"></rect></svg>
-          <h3>Minérios novos</h3>
-          <p>Rubi, Safira, Prata, Zinco, Titânio, Urânio, Diamante Rosa e Netherite Vermelho, cada um com ferramentas e armadura.</p>
-          <div class="ladder" bis_skin_checked="1"><span>Cobre</span>→<span>…</span>→<span>Rubi</span>→<span>Safira</span>→<span>Netherite</span>→<span>Titânio</span>→<span>Urânio</span>→<b>Netherite Vermelho</b></div>
-          <span class="more">Ver minérios →</span>
-        </a>
-        <a class="feat" href="wiki.html#mochilas">
-          <svg class="feat-icon" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="4" height="2" fill="#8a5a2b"></rect><rect x="1" y="2" width="10" height="10" fill="#b0743a"></rect><rect x="1" y="5" width="10" height="1" fill="#6b4220"></rect><rect x="5" y="4" width="2" height="3" fill="#b99bff"></rect></svg>
-          <h3>Mochilas</h3>
-          <p>Da Bolsa de 9 espaços até a de Netherite com 4 páginas. Melhorias como ímã, fornalha e bancada portátil, e a mochila não cai quando você morre.</p>
-          <span class="more">Ver mochilas →</span>
-        </a>
-        <a class="feat" href="wiki.html#fornalhas">
-          <svg class="feat-icon" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="10" height="10" fill="#5a5f73"></rect><rect x="2" y="2" width="8" height="3" fill="#3c4052"></rect><rect x="3" y="7" width="6" height="3" fill="#1b1d26"></rect><rect x="4" y="8" width="4" height="2" fill="#ff9d3b"></rect><rect x="5" y="8" width="2" height="1" fill="#ffe08a"></rect></svg>
-          <h3>Fornalhas que evoluem</h3>
-          <p>Cerque a fornalha com 8 blocos de minério para subir de nível. Encaixe módulos de velocidade, duplicação e economia.</p>
-          <span class="more">Ver fornalhas →</span>
-        </a>
-        <a class="feat" href="wiki.html#arena-astral">
-          <svg class="feat-icon" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="1" width="8" height="7" fill="#6b2f8a"></rect><rect x="3" y="3" width="2" height="2" fill="#ff5c5c"></rect><rect x="7" y="3" width="2" height="2" fill="#ff5c5c"></rect><rect x="3" y="6" width="6" height="1" fill="#2a0d38"></rect><rect x="1" y="8" width="10" height="3" fill="#4a1f61"></rect></svg>
-          <h3>Eventos na Arena Astral</h3>
-          <p>Chefes com milhares de pontos de vida, vidas limitadas e tempo contado. Quem vence leva a tag Herói, e no fim todos podem tentar capturar o chefe.</p>
-          <span class="more">Ver eventos →</span>
-        </a>
-        <a class="feat" href="wiki.html">
-          <svg class="feat-icon" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="1" width="8" height="10" fill="#2b2457"></rect><rect x="3" y="3" width="6" height="1" fill="#b99bff"></rect><rect x="3" y="5" width="6" height="1" fill="#b99bff"></rect><rect x="3" y="7" width="4" height="1" fill="#b99bff"></rect><rect x="1" y="1" width="1" height="10" fill="#7c3aed"></rect></svg>
-          <h3>Wiki completa</h3>
-          <p>Todas as mecânicas explicadas: raridades, renascer pets, Especiais, limpeza automática e /lixeira. No jogo, digite <span class="mono">/guia</span>.</p>
-          <span class="more">Abrir a Wiki →</span>
-        </a>
-      </div>
+  <section class="surv sec" id="survival">
+    <div class="cena" data-mapa="img/cenas/survival-m.webp" data-mapa-cel="img/cenas/survival-cel-m.webp" data-particulas="poeira" data-forca=".8"><picture><source media="(max-width: 47.99rem) and (orientation: portrait)" type="image/avif" srcset="img/cenas/survival-cel-700.avif 700w, img/cenas/survival-cel-1000.avif 1000w" sizes="100vw"><source type="image/avif" srcset="img/cenas/survival-1400.avif 1400w, img/cenas/survival-2200.avif 2200w" sizes="100vw"><img src="img/cenas/survival-1400.webp" alt="" width="2400" height="1200" loading="lazy" decoding="async"></picture></div>
+    <div class="larg cab">
+      <h2 class="t2">No survival, a base é sua</h2>
+      <p class="lead">Marque o terreno com o Núcleo de Proteção, arme torretas nas torres e leve seus pets para onde for.</p>
     </div>
   </section>
+
+  <div class="terra">
+    <div class="terra-fundo" aria-hidden="true"></div>
+    <div class="terra-beira" aria-hidden="true"></div>
+    <section class="faz" id="o-que-tem">
+      <div class="larg">
+        <div class="cab">
+          <h2 class="t2">O que tem para fazer</h2>
+          <p class="lead">Toque num cartão para ler como funciona na Wiki.</p>
+        </div>
+        <ul class="cartas">
+          <li class="larga"><a class="carta c-verde" href="wiki.html#captura"><h3>Quase toda criatura pode virar seu pet</h3><p>Deixe com pouca vida, jogue um orbe e torça. Ele sobe de nível, luta do seu lado e você anda com até três de uma vez. Quanto mais raro, mais difícil de pegar:</p><ul class="raras"><li style="--c:#c9cede">Comum</li><li style="--c:#6fe09a">Incomum</li><li style="--c:#6fb4ff">Raro</li><li style="--c:#c58bff">Épico</li><li style="--c:#ffb547">Lendário</li><li style="--c:#ff7ac2">Mítico</li><li style="--c:#ff7d74">Deus</li><li style="--c:#7ff0e4">Especial</li></ul><div class="bichos" aria-hidden="true"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/guardiao.webp"><img src="img/seres/guardiao-vivo.webp" data-parado="img/seres/guardiao.webp" alt="" style="--w:25;--y:0" loading="lazy" decoding="async"></picture><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/gato.webp"><img src="img/seres/gato-vivo.webp" data-parado="img/seres/gato.webp" alt="" style="--w:20;--y:-14" loading="lazy" decoding="async"></picture><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/ursinho.webp"><img src="img/seres/ursinho-vivo.webp" data-parado="img/seres/ursinho.webp" alt="" style="--w:27;--y:0" loading="lazy" decoding="async"></picture><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/bruxa.webp"><img src="img/seres/bruxa-vivo.webp" data-parado="img/seres/bruxa.webp" alt="" style="--w:21;--y:-18" loading="lazy" decoding="async"></picture><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/imperatriz.webp"><img src="img/seres/imperatriz-vivo.webp" data-parado="img/seres/imperatriz.webp" alt="" style="--w:31;--y:-26" loading="lazy" decoding="async"></picture></div></a></li>
+          <li><a class="carta c-azul" href="wiki.html#protecao"><h3>Núcleo de Proteção</h3><p>Todo jogador ganha um. Ele fecha o seu terreno, dá efeitos para quem mora lá e evolui até o nível 50.</p><img src="img/ic/protecao.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-verm" href="wiki.html#torretas"><h3>Torretas</h3><p>São sete tipos. Compre a planta, junte as peças e a torreta se monta na sua frente.</p><img src="img/ic/torreta.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-ouro" href="wiki.html#skills"><h3>Habilidades e Rank</h3><p>Minerar, pescar, lutar, cozinhar: 17 habilidades sobem enquanto você joga, com classe, raça e Rank até 1000.</p><img src="img/ic/habilidades.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-rosa" href="wiki.html#waifus"><h3>Waifus e Husbandos</h3><p>São 425 personagens que lutam, mineram, cortam madeira e colhem com você.</p><img src="img/ic/waifus.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-roxo" href="wiki.html#encantamentos"><h3>Encantamentos</h3><p>Mais de 270 que o Minecraft não tem. É só arrastar o livro em cima do item.</p><img src="img/ic/campanha.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-azul" href="wiki.html#historia"><h3>Campanha e quests</h3><p>Os NPCs do lobby contam a história do servidor. Fora dela, são mais de 600 missões.</p><img src="img/ic/quests.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-ouro" href="wiki.html#empregos"><h3>Empregos</h3><p>Assine a carteira em uma de 12 profissões e receba por tudo o que fizer nela.</p><img src="img/ic/empregos.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-verm" href="wiki.html#mochilas"><h3>Mochilas e fornalhas</h3><p>Mochilas de até 4 páginas que voltam com você quando morre, e fornalhas que às vezes dobram o minério.</p><img src="img/ic/forja.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-ciano" href="wiki.html#loja"><h3>Loja, leilão e banco</h3><p>Os preços sobem e descem, os jogadores dão lances e uma vez por dia aparece o Mercado Negro.</p><img src="img/ic/loja.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-verde" href="wiki.html#guildas"><h3>Guildas</h3><p>Junte os amigos numa guilda com cofre, base, chat e níveis.</p><img src="img/ic/guilda.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+          <li><a class="carta c-rosa" href="wiki.html#lucky"><h3>Lucky Blocks</h3><p>São 11 tipos. Quebre e torça: pode vir um prêmio raro ou uma armadilha.</p><img src="img/ic/misterio.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></a></li>
+        </ul>
+        <div class="faz-pe"><a class="bt" href="#sistemas">Ver todos os sistemas</a></div>
+      </div>
+    </section>
+
+    <section class="mina" id="minas">
+      <div class="larg cab mina-cab">
+        <h2 class="t2">Oito minérios que o Minecraft não tem</h2>
+        <p class="lead">Quanto mais forte, mais fundo. Cada um dá espada, ferramentas e armadura completa. Toque num bloco para quebrar.</p>
+      </div>
+      <div class="mina-corpo">
+        <div class="mina-fundo" aria-hidden="true"><picture><source media="(max-width: 34rem)" type="image/avif" srcset="img/terra/mina-cel-1.avif"><source media="(max-width: 34rem)" srcset="img/terra/mina-cel-1.webp"><source type="image/avif" srcset="img/terra/mina-1.avif"><img src="img/terra/mina-1.webp" alt="" width="2112" height="684" loading="lazy" decoding="async"></picture><picture><source media="(max-width: 34rem)" type="image/avif" srcset="img/terra/mina-cel-2.avif"><source media="(max-width: 34rem)" srcset="img/terra/mina-cel-2.webp"><source type="image/avif" srcset="img/terra/mina-2.avif"><img src="img/terra/mina-2.webp" alt="" width="2112" height="684" loading="lazy" decoding="async"></picture><picture><source media="(max-width: 34rem)" type="image/avif" srcset="img/terra/mina-cel-3.avif"><source media="(max-width: 34rem)" srcset="img/terra/mina-cel-3.webp"><source type="image/avif" srcset="img/terra/mina-3.avif"><img src="img/terra/mina-3.webp" alt="" width="2112" height="684" loading="lazy" decoding="async"></picture><picture><source media="(max-width: 34rem)" type="image/avif" srcset="img/terra/mina-cel-4.avif"><source media="(max-width: 34rem)" srcset="img/terra/mina-cel-4.webp"><source type="image/avif" srcset="img/terra/mina-4.avif"><img src="img/terra/mina-4.webp" alt="" width="2112" height="684" loading="lazy" decoding="async"></picture></div>
+        <div class="brilhos" aria-hidden="true"><i style="--x:-1;--y:172;--t:15;--c:rgba(255,176,92,.30);--d:3.1s"></i><i style="--x:8;--y:172;--t:15;--c:rgba(255,176,92,.30);--d:4.3s"></i><i style="--x:-1;--y:151;--t:14;--c:rgba(255,176,92,.30);--d:3.7s"></i><i style="--x:3;--y:132;--t:17;--c:rgba(255,120,230,.22);--d:5.2s"></i><i style="--x:8;--y:113;--t:20;--c:rgba(255,120,40,.36);--d:2.6s"></i><i style="--x:5;--y:90;--t:19;--c:rgba(60,160,255,.26);--d:4.8s"></i><i style="--x:5;--y:71;--t:16;--c:rgba(90,220,255,.20);--d:4.1s"></i><i style="--x:5;--y:53;--t:21;--c:rgba(130,255,90,.30);--d:3.3s"></i><i style="--x:-1;--y:26;--t:16;--c:rgba(150,70,255,.34);--d:2.9s"></i><i style="--x:14;--y:27;--t:20;--c:rgba(255,110,40,.36);--d:2.4s"></i><i style="--x:41;--y:116;--t:30;--c:rgba(190,90,255,.26);--d:4.6s"></i><i style="--x:-40;--y:93;--t:30;--c:rgba(255,110,40,.30);--d:3.2s"></i></div>
+        <div class="poco" aria-hidden="true"><div class="elev"><img src="img/seres/elevador.webp" alt="" loading="lazy"><b class="elev-y" id="elev-y">Y 48</b></div></div>
+        <ol class="niveis">
+        <li class="nivel" style="--i:0;--c:#a9d8c9"><div class="min"><button class="bloco" type="button" data-quebra="0" aria-label="Quebrar o bloco de Zinco"><img src="img/min/zinco.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:0"></i></button><div class="min-tx"><div class="min-t"><h3>Zinco</h3><span class="alt">Y −16 a 80</span></div><p>É o primeiro que você acha, e já é melhor que o ferro.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:0"></i><i class="pc" style="--x:1;--y:0"></i><i class="pc" style="--x:2;--y:0"></i><i class="pc" style="--x:3;--y:0"></i><i class="pc" style="--x:4;--y:0"></i><i class="pc" style="--x:5;--y:0"></i><i class="pc" style="--x:6;--y:0"></i><i class="pc" style="--x:7;--y:0"></i><i class="pc" style="--x:8;--y:0"></i></div></div></li>
+        <li class="nivel" style="--i:1;--c:#e3e8ff"><div class="min"><button class="bloco" type="button" data-quebra="1" aria-label="Quebrar o bloco de Prata"><img src="img/min/prata.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:1"></i></button><div class="min-tx"><div class="min-t"><h3>Prata</h3><span class="alt">Y −48 a 32</span></div><p>Um degrau acima do ouro.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:1"></i><i class="pc" style="--x:1;--y:1"></i><i class="pc" style="--x:2;--y:1"></i><i class="pc" style="--x:3;--y:1"></i><i class="pc" style="--x:4;--y:1"></i><i class="pc" style="--x:5;--y:1"></i><i class="pc" style="--x:6;--y:1"></i><i class="pc" style="--x:7;--y:1"></i><i class="pc" style="--x:8;--y:1"></i></div></div></li>
+        <li class="nivel" style="--i:2;--c:#ff9ccb"><div class="min"><button class="bloco" type="button" data-quebra="2" aria-label="Quebrar o bloco de Diamante Rosa"><img src="img/min/diamante_rosa.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:2"></i></button><div class="min-tx"><div class="min-t"><h3>Diamante Rosa</h3><span class="alt">Y −63 a 16</span></div><p>Tão forte quanto o diamante, só que rosa.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:2"></i><i class="pc" style="--x:1;--y:2"></i><i class="pc" style="--x:2;--y:2"></i><i class="pc" style="--x:3;--y:2"></i><i class="pc" style="--x:4;--y:2"></i><i class="pc" style="--x:5;--y:2"></i><i class="pc" style="--x:6;--y:2"></i><i class="pc" style="--x:7;--y:2"></i><i class="pc" style="--x:8;--y:2"></i></div></div></li>
+        <li class="nivel" style="--i:3;--c:#ff7f6e"><div class="min"><button class="bloco" type="button" data-quebra="3" aria-label="Quebrar o bloco de Rubi"><img src="img/min/rubi.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:3"></i></button><div class="min-tx"><div class="min-t"><h3>Rubi</h3><span class="alt">Y −63 a 0</span></div><p>Passa do diamante. Quatro extratos viram um rubi.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:3"></i><i class="pc" style="--x:1;--y:3"></i><i class="pc" style="--x:2;--y:3"></i><i class="pc" style="--x:3;--y:3"></i><i class="pc" style="--x:4;--y:3"></i><i class="pc" style="--x:5;--y:3"></i><i class="pc" style="--x:6;--y:3"></i><i class="pc" style="--x:7;--y:3"></i><i class="pc" style="--x:8;--y:3"></i></div></div></li>
+        <li class="nivel" style="--i:4;--c:#7db8ff"><div class="min"><button class="bloco" type="button" data-quebra="4" aria-label="Quebrar o bloco de Safira"><img src="img/min/safira.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:4"></i></button><div class="min-tx"><div class="min-t"><h3>Safira</h3><span class="alt">Y −63 a 8</span></div><p>Fica entre o rubi e a netherite.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:4"></i><i class="pc" style="--x:1;--y:4"></i><i class="pc" style="--x:2;--y:4"></i><i class="pc" style="--x:3;--y:4"></i><i class="pc" style="--x:4;--y:4"></i><i class="pc" style="--x:5;--y:4"></i><i class="pc" style="--x:6;--y:4"></i><i class="pc" style="--x:7;--y:4"></i><i class="pc" style="--x:8;--y:4"></i></div></div></li>
+        <li class="nivel" style="--i:5;--c:#bfe9ff"><div class="min"><button class="bloco" type="button" data-quebra="5" aria-label="Quebrar o bloco de Titânio"><img src="img/min/titanio.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:5"></i></button><div class="min-tx"><div class="min-t"><h3>Titânio</h3><span class="alt">Y −63 a −24</span></div><p>Daqui para baixo, tudo é mais forte que a netherite.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:5"></i><i class="pc" style="--x:1;--y:5"></i><i class="pc" style="--x:2;--y:5"></i><i class="pc" style="--x:3;--y:5"></i><i class="pc" style="--x:4;--y:5"></i><i class="pc" style="--x:5;--y:5"></i><i class="pc" style="--x:6;--y:5"></i><i class="pc" style="--x:7;--y:5"></i><i class="pc" style="--x:8;--y:5"></i></div></div></li>
+        <li class="nivel" style="--i:6;--c:#a8f35c"><div class="min"><button class="bloco" type="button" data-quebra="6" aria-label="Quebrar o bloco de Urânio"><img src="img/min/uranio.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:6"></i></button><div class="min-tx"><div class="min-t"><h3>Urânio</h3><span class="alt">Y −63 a −40</span></div><p>Solta radiação. Leve leite ou vá de roupa Hazmat.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:6"></i><i class="pc" style="--x:1;--y:6"></i><i class="pc" style="--x:2;--y:6"></i><i class="pc" style="--x:3;--y:6"></i><i class="pc" style="--x:4;--y:6"></i><i class="pc" style="--x:5;--y:6"></i><i class="pc" style="--x:6;--y:6"></i><i class="pc" style="--x:7;--y:6"></i><i class="pc" style="--x:8;--y:6"></i></div></div></li>
+        <li class="nivel" style="--i:7.4;--c:#ff8f6b"><div class="min"><button class="bloco" type="button" data-quebra="7" aria-label="Quebrar o bloco de Netherite Vermelho"><img src="img/min/netherite_vermelho.webp" alt="" width="192" height="209" loading="lazy"><img class="rx" src="img/min/racha0.webp" alt="" loading="lazy"><i class="pc sai" style="--x:10;--y:7"></i></button><div class="min-tx"><div class="min-t"><h3>Netherite Vermelho</h3><span class="alt">Nether, Y 8 a 119</span></div><p>O mais forte fora do Abismo. O detrito nunca aparece na parede da caverna: tem que cavar.</p></div><div class="pcs" aria-hidden="true"><i class="pc" style="--x:0;--y:7"></i><i class="pc" style="--x:1;--y:7"></i><i class="pc" style="--x:2;--y:7"></i><i class="pc" style="--x:3;--y:7"></i><i class="pc" style="--x:4;--y:7"></i><i class="pc" style="--x:5;--y:7"></i><i class="pc" style="--x:6;--y:7"></i><i class="pc" style="--x:7;--y:7"></i><i class="pc" style="--x:8;--y:7"></i></div></div></li>
+        </ol>
+      </div>
+    </section>
+    <div class="terra-baixo" aria-hidden="true"></div>
+  </div>
+
+  <section class="abismo sec" id="abismo">
+    <div class="abismo-topo">
+      <div class="cena" data-mapa="img/cenas/abismo-m.webp" data-mapa-cel="img/cenas/abismo-cel-m.webp" data-particulas="almas" data-forca=".8"><picture><source media="(max-width: 47.99rem) and (orientation: portrait)" type="image/avif" srcset="img/cenas/abismo-cel-700.avif 700w, img/cenas/abismo-cel-1000.avif 1000w" sizes="100vw"><source type="image/avif" srcset="img/cenas/abismo-1400.avif 1400w, img/cenas/abismo-2200.avif 2200w" sizes="100vw"><img src="img/cenas/abismo-1400.webp" alt="" width="2400" height="1200" loading="lazy" decoding="async"></picture></div>
+      <div class="barriga" aria-hidden="true"></div>
+      <div class="larg abismo-g">
+        <div class="cab esq">
+          <h2 class="t2">O Abismo</h2>
+          <p class="lead">Um Coração do Abismo abre o portal. Do outro lado é sempre noite, o PvP fica ligado, a sanidade cai no escuro e quem morre perde os itens. É lá que estão os melhores baús do servidor.</p>
+          <a class="bt" href="wiki.html#abismo">Como chegar lá</a>
+        </div>
+        <figure class="cavaleiro"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/cavaleiro.webp"><img src="img/seres/cavaleiro-vivo.webp" data-parado="img/seres/cavaleiro.webp" alt="Cavaleiro Sombrio, com a espada no ombro" width="460" height="560" loading="lazy" decoding="async"></picture><figcaption class="vida"><b class="chefe-n">Cavaleiro Sombrio</b><i style="--v:100"></i><small>13.860 de vida</small></figcaption></figure>
+      </div>
+    </div>
+    <div class="abismo-b">
+      <div><h3 class="sub larg">Dez regiões para explorar</h3>
+      <ul class="regioes" tabindex="0" aria-label="Regiões do Abismo">
+        <li><picture><source type="image/avif" srcset="img/regioes/almas.avif"><img src="img/regioes/almas.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Vale das Almas</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/carmesim.avif"><img src="img/regioes/carmesim.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Mata Carmesim</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/distorcido.avif"><img src="img/regioes/distorcido.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Bosque Distorcido</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/cogumelos.avif"><img src="img/regioes/cogumelos.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Reino dos Cogumelos</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/cristal.avif"><img src="img/regioes/cristal.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Campos de Cristal</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/crepusculo.avif"><img src="img/regioes/crepusculo.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Floresta do Crepúsculo</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/palido.avif"><img src="img/regioes/palido.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Jardim Pálido</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/vulcao.avif"><img src="img/regioes/vulcao.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Terras do Vulcão</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/pantano.avif"><img src="img/regioes/pantano.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Pântano Luminoso</b></li>
+        <li><picture><source type="image/avif" srcset="img/regioes/gelo.avif"><img src="img/regioes/gelo.webp" alt="" width="1000" height="625" loading="lazy" decoding="async"></picture><b>Picos Congelados</b></li>
+      </ul></div>
+      <div class="larg"><h3 class="sub">Cinco templos antes da Cidadela</h3>
+        <ul class="chefes">
+          <li style="--c:#ffb52e"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/predador.webp"><img src="img/seres/predador-vivo.webp" data-parado="img/seres/predador.webp" alt="" width="360" height="420" loading="lazy" decoding="async"></picture><b class="chefe-n">Predador Ancestral</b><span class="vida"><i style="--v:27"></i><small>3.696 de vida</small></span></li>
+          <li style="--c:#c98d54"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/cacador.webp"><img src="img/seres/cacador-vivo.webp" data-parado="img/seres/cacador.webp" alt="" width="360" height="420" loading="lazy" decoding="async"></picture><b class="chefe-n">Grande Caçador</b><span class="vida"><i style="--v:31"></i><small>4.312 de vida</small></span></li>
+          <li style="--c:#8d78ff"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/velado.webp"><img src="img/seres/velado-vivo.webp" data-parado="img/seres/velado.webp" alt="" width="360" height="420" loading="lazy" decoding="async"></picture><b class="chefe-n">O Velado</b><span class="vida"><i style="--v:36"></i><small>4.928 de vida</small></span></li>
+          <li style="--c:#ff5d5d"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/carrasco.webp"><img src="img/seres/carrasco-vivo.webp" data-parado="img/seres/carrasco.webp" alt="" width="360" height="420" loading="lazy" decoding="async"></picture><b class="chefe-n">Carrasco Sangrento</b><span class="vida"><i style="--v:42"></i><small>5.852 de vida</small></span></li>
+          <li style="--c:#47d6c8"><picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="img/seres/palhaco.webp"><img src="img/seres/palhaco-vivo.webp" data-parado="img/seres/palhaco.webp" alt="" width="360" height="420" loading="lazy" decoding="async"></picture><b class="chefe-n">Palhaço Profano</b><span class="vida"><i style="--v:50"></i><small>6.930 de vida</small></span></li>
+        </ul></div>
+      <div class="larg"><h3 class="sub">Sete minérios que só nascem lá</h3>
+        <ul class="seis"><li><img src="img/min/cristal_eco.webp" alt="" width="192" height="209" loading="lazy"><span>Cristal do Eco</span></li><li><img src="img/min/alma_errante.webp" alt="" width="192" height="209" loading="lazy"><span>Alma Errante</span></li><li><img src="img/min/hematita.webp" alt="" width="192" height="209" loading="lazy"><span>Hematita</span></li><li><img src="img/min/sol_negro.webp" alt="" width="192" height="209" loading="lazy"><span>Sol Negro</span></li><li><img src="img/min/onix.webp" alt="" width="192" height="209" loading="lazy"><span>Ônix Sombrio</span></li><li><img src="img/min/rosa_abissal.webp" alt="" width="192" height="209" loading="lazy"><span>Rosa Abissal</span></li><li><img src="img/min/abissita.webp" alt="" width="192" height="209" loading="lazy"><span>Abissita</span></li></ul></div>
+    </div>
+  </section>
+
+  <section class="fim sec" id="entrar-agora">
+    <div class="cena" data-mapa="img/cenas/entrar-m.webp" data-particulas="petalas"><picture><source type="image/avif" srcset="img/cenas/entrar-1000.avif 1000w, img/cenas/entrar-2000.avif 2000w" sizes="100vw"><img src="img/cenas/entrar-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+    <div class="larg cab">
+      <h2 class="t2">Nos vemos no lobby</h2>
+      <p class="lead">Jogar é grátis no PC, no celular e no console.</p>
+      <div class="srvs">
+        <div class="srv"><img class="srv-ic" src="img/favicon.png" alt="" width="56" height="56"><div class="srv-tx"><b class="srv-nm">Rede Astral <small>Java 1.21.11</small></b><code data-cfg="java">ultra-07.bedhosting.com.br:30231</code><span class="status" data-st="java" data-state="wait"><span class="sinal" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span><span>Verificando…</span></span></div><button class="bt ouro" type="button" data-copia="java">Copiar</button></div>
+        <div class="srv"><img class="srv-ic" src="img/favicon.png" alt="" width="56" height="56"><div class="srv-tx"><b class="srv-nm">Rede Astral <small>Bedrock</small></b><code><span data-cfg="bedrock">ultra-07.bedhosting.com.br</span> <span class="porta">porta <span data-cfg="bedrockPorta">30380</span></span></code><span class="status" data-st="bedrock" data-state="wait"><span class="sinal" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span><span>Verificando…</span></span></div><a class="bt ouro" href="#bedrock" data-abre="bedrock">Abrir</a></div>
+      </div>
+      <div class="fim-bt"><a class="bt" href="#como-entrar">Como entrar, passo a passo</a><a class="bt" data-link="discord" href="#">Entrar no Discord</a></div>
+    </div>
+  </section>
+</div>
 
   <section class="block" id="como-entrar">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Como entrar</p>
-        <h2>Escolha onde você joga</h2>
-      </div>
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/entrar-m.webp"><picture><source type="image/avif" srcset="img/cenas/entrar-1000.avif 1000w, img/cenas/entrar-2000.avif 2000w" sizes="100vw"><img src="img/cenas/entrar-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Como entrar</h2><p class="lead">Escolha onde você joga. Todo mundo cai no mesmo lobby.</p></div>
+    </div>
+    <div class="larg folha">
       <div class="tabs" role="tablist" aria-label="Plataforma">
         <button class="tab" role="tab" id="tab-java" aria-controls="p-java" aria-selected="true" type="button">Java (PC)</button>
         <button class="tab" role="tab" id="tab-bedrock" aria-controls="p-bedrock" aria-selected="false" type="button" tabindex="-1">Celular e Windows</button>
-        <button class="tab" role="tab" id="tab-consoles" aria-controls="p-consoles" aria-selected="false" type="button" tabindex="-1">Xbox, PlayStation, Switch</button>
+        <button class="tab" role="tab" id="tab-consoles" aria-controls="p-consoles" aria-selected="false" type="button" tabindex="-1">Xbox, PlayStation e Switch</button>
       </div>
-
       <div class="panel" role="tabpanel" id="p-java" aria-labelledby="tab-java">
-        <dl class="kv"><dt>Versão</dt><dd>1.21.11</dd><dt>Endereço</dt><dd data-cfg="java">ultra-07.bedhosting.com.br:30231</dd></dl>
+        <div class="end"><dl class="kv"><dt>Versão</dt><dd>1.21.11</dd><dt>Endereço</dt><dd class="mono" data-cfg="java">ultra-07.bedhosting.com.br:30231</dd></dl><button class="bt ouro" type="button" data-copia="java">Copiar endereço</button></div>
         <ol class="steps">
-        <li><div bis_skin_checked="1">Abra o Minecraft Java na versão <b>1.21.11 ou superior </b><span>(versões anteriores funcionam, porem com mais casos de aparecerem Bugs)</span>.</div></li>
-        <li><div bis_skin_checked="1">Clique em <b>Multijogador</b> e depois em <b>Adicionar servidor</b>.</div></li>
-        <li><div bis_skin_checked="1">Cole o endereço completo, com a porta depois dos dois-pontos. Sem a porta, não conecta.</div></li>
-        <li><div bis_skin_checked="1">Em <b>Pacotes de recursos do servidor</b>, deixe <b>Ativado</b>. Clique em Concluído e entre.</div></li>
-      </ol>
+          <li><div>Abra o Minecraft Java na versão <b>1.21.11</b>. Versões mais antigas até entram, mas com mais bugs.</div></li>
+          <li><div>Clique em <b>Multijogador</b> e depois em <b>Adicionar servidor</b>.</div></li>
+          <li><div>Cole o endereço inteiro, com a porta depois dos dois-pontos. Sem a porta não conecta.</div></li>
+          <li><div>Em <b>Pacotes de recursos do servidor</b>, deixe <b>Ativado</b>. Clique em Concluído e entre.</div></li>
+        </ol>
       </div>
-
       <div class="panel" role="tabpanel" id="p-bedrock" aria-labelledby="tab-bedrock" hidden="">
-        <dl class="kv"><dt>Endereço</dt><dd data-cfg="bedrock">ultra-07.bedhosting.com.br</dd><dt>Porta</dt><dd data-cfg="bedrockPorta">30380</dd></dl>
+        <div class="end"><dl class="kv"><dt>Endereço</dt><dd class="mono" data-cfg="bedrock">ultra-07.bedhosting.com.br</dd><dt>Porta</dt><dd class="mono" data-cfg="bedrockPorta">30380</dd></dl><div class="end-bt"><a class="bt ouro" href="#bedrock" data-abre="bedrock">Adicionar no Minecraft</a><button class="bt" type="button" data-copia="bedrock">Copiar endereço</button><button class="bt" type="button" data-copia="bedrockPorta">Copiar porta</button></div></div>
+        <p class="note">O botão "Adicionar no Minecraft" abre o jogo com o servidor já preenchido. Se nada acontecer, siga os passos:</p>
         <ol class="steps">
-        <li><div bis_skin_checked="1">Abra o Minecraft e toque em <b>Jogar</b>.</div></li>
-        <li><div bis_skin_checked="1">Vá na aba <b>Servidores</b>, role até o fim e toque em <b>Adicionar servidor</b>.</div></li>
-        <li><div bis_skin_checked="1">Nome: <b>Rede Astral</b>. Preencha o endereço e a porta acima.</div></li>
-        <li><div bis_skin_checked="1">Salve e entre. Quando o jogo perguntar sobre o pacote de recursos, <b>aceite o download</b>.</div></li>
-        <li><div bis_skin_checked="1">Caso apareça uma aba dizendo se você confia neste servidor, você clique em confiar!</div></li>
-      </ol>
-        <p class="note">A porta do Bedrock é diferente da do Java. Com a porta do Java o Bedrock não entra.</p>
+          <li><div>Abra o Minecraft e toque em <b>Jogar</b>.</div></li>
+          <li><div>Vá na aba <b>Servidores</b>, role até o fim e toque em <b>Adicionar servidor</b>.</div></li>
+          <li><div>Nome: <b>Rede Astral</b>. Preencha o endereço e a porta acima.</div></li>
+          <li><div>Salve e entre. Quando o jogo perguntar sobre o pacote de recursos, <b>aceite o download</b>.</div></li>
+          <li><div>Se aparecer um aviso perguntando se você confia neste servidor, toque em confiar.</div></li>
+        </ol>
+        <p class="note">A porta do Bedrock é diferente da porta do Java. Com a do Java, o Bedrock não entra.</p>
       </div>
-
       <div class="panel" role="tabpanel" id="p-consoles" aria-labelledby="tab-consoles" hidden="">
-        <p class="lead">Consoles não deixam adicionar servidor de fora. O jeito usado por todos é o BedrockConnect: você troca o DNS do console e um dos servidores em destaque passa a abrir uma lista onde dá para digitar qualquer endereço.</p>
-        <div class="consoles">
-          <table>
-            <thead><tr><th>Console</th><th>Onde mudar</th><th>DNS primário</th><th>DNS secundário</th></tr></thead>
-            <tbody>
-              <tr><td>Xbox</td><td>Configurações → Geral → Configurações de rede → Configurações avançadas → Configurações de DNS → Manual</td><td class="mono">104.238.130.180</td><td class="mono">8.8.8.8</td></tr>
-              <tr><td>Switch</td><td>Configurações do sistema → Internet → Configurações de Internet → sua rede → Alterar configurações → DNS manual</td><td class="mono">104.238.130.180</td><td class="mono">8.8.8.8</td></tr>
-              <tr><td>PS5</td><td>Configurações → Rede → Configurações → Configurar conexão → sua rede → Configurações avançadas → DNS manual</td><td class="mono">104.238.130.180</td><td class="mono">8.8.8.8</td></tr>
-              <tr><td>PS4</td><td>Configurações → Rede → Configurar conexão com a Internet → Personalizada → DNS manual (o resto automático)</td><td class="mono">104.238.130.180</td><td class="mono">8.8.8.8</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <p class="lead">O console não deixa adicionar servidor de fora. O jeito que todo mundo usa é o BedrockConnect: você troca o DNS do console e, ao abrir um dos servidores em destaque, aparece uma lista onde dá para digitar qualquer endereço.</p>
+        <div class="consoles"><table>
+          <thead><tr><th>Console</th><th>Onde mudar</th><th>DNS primário</th><th>DNS secundário</th></tr></thead>
+          <tbody><tr><td>Xbox</td><td>Configurações → Geral → Configurações de rede → Configurações avançadas → Configurações de DNS → Manual</td><td class="mono" data-r="DNS primário">104.238.130.180</td><td class="mono" data-r="DNS secundário">8.8.8.8</td></tr><tr><td>Switch</td><td>Configurações do sistema → Internet → Configurações de Internet → sua rede → Alterar configurações → DNS manual</td><td class="mono" data-r="DNS primário">104.238.130.180</td><td class="mono" data-r="DNS secundário">8.8.8.8</td></tr><tr><td>PS5</td><td>Configurações → Rede → Configurações → Configurar conexão → sua rede → Configurações avançadas → DNS manual</td><td class="mono" data-r="DNS primário">104.238.130.180</td><td class="mono" data-r="DNS secundário">8.8.8.8</td></tr><tr><td>PS4</td><td>Configurações → Rede → Configurar conexão com a Internet → Personalizada → DNS manual (o resto automático)</td><td class="mono" data-r="DNS primário">104.238.130.180</td><td class="mono" data-r="DNS secundário">8.8.8.8</td></tr></tbody>
+        </table></div>
         <ol class="steps">
-        <li><div bis_skin_checked="1">Troque o DNS como na tabela e reinicie o console.</div></li>
-        <li><div bis_skin_checked="1">No Minecraft, vá em <b>Servidores</b> e entre em um servidor em destaque (por exemplo The Hive, mas Lifeboat costuma funcionar melhor).</div></li>
-        <li><div bis_skin_checked="1">Em vez do servidor, abre a lista do BedrockConnect. Escolha <b>Connect to a Server</b>.</div></li>
-        <li><div bis_skin_checked="1">Digite o IP:&nbsp;<span class="mono" data-cfg="bedrock">ultra-07.bedhosting.com.br</span>porta <span class="mono" data-cfg="bedrockPorta">30380</span>, e envie.</div></li>
-      </ol>
+          <li><div>Troque o DNS como na tabela e reinicie o console.</div></li>
+          <li><div>No Minecraft, vá em <b>Servidores</b> e entre em um servidor em destaque. O Lifeboat costuma funcionar melhor.</div></li>
+          <li><div>Em vez do servidor, abre a lista do BedrockConnect. Escolha <b>Connect to a Server</b>.</div></li>
+          <li><div>Digite o endereço <span class="mono" data-cfg="bedrock">ultra-07.bedhosting.com.br</span>, a porta <span class="mono" data-cfg="bedrockPorta">30380</span> e envie.</div></li>
+        </ol>
         <p class="note">O BedrockConnect é um serviço gratuito de terceiros, não da Rede Astral. Para voltar ao normal, coloque o DNS do console em automático.</p>
       </div>
     </div>
   </section>
-
   <section class="block" id="primeiros-passos">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Primeiros passos</p>
-        <h2>Seus primeiros 10 minutos</h2>
-      </div>
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/passos-m.webp"><picture><source type="image/avif" srcset="img/cenas/passos-1000.avif 1000w, img/cenas/passos-2000.avif 2000w" sizes="100vw"><img src="img/cenas/passos-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Seus primeiros 10 minutos</h2><p class="lead">Entrou e não sabe por onde começar? Faça estas cinco coisas.</p></div>
+    </div>
+    <div class="larg folha">
       <ol class="steps">
-        <li><div bis_skin_checked="1"><b>Aceite o pacote de texturas.</b> Sem ele, orbes, minérios e mochilas aparecem como itens errados.</div></li>
-        <li><div bis_skin_checked="1"><b>Digite <span class="mono">/guia</span>.</b> O menu explica cada sistema e onde encontrar tudo.</div></li>
-        <li><div bis_skin_checked="1"><b>Capture o primeiro pet.</b> Deixe a criatura com pouca vida antes de jogar o orbe: a chance aumenta.</div></li>
-        <li><div bis_skin_checked="1"><b>Entre no Discord.</b> Eventos e atualizações são avisados lá primeiro.</div></li>
-      </ol>
-      <p class="note" style="margin-top:1.5rem">Passo a passo completo, com mais detalhes: <a href="wiki.html#primeiros-passos">Primeiros passos na Wiki</a>.</p>
+          <li><div><b>Aceite o pacote de texturas.</b> Sem ele, orbes, minérios e mochilas aparecem como itens errados.</div></li>
+          <li><div><b>Fale com os NPCs do lobby.</b> A campanha começa ali, e a seta mostra para onde ir.</div></li>
+          <li><div><b>Abra o <span class="cmd">/menu</span>.</b> Quase tudo do servidor está nele. Quando bater uma dúvida, use <span class="cmd">/guia</span>.</div></li>
+          <li><div><b>Marque o seu terreno.</b> Você já entra com um Bloco de Proteção: coloque no chão, no mundo principal.</div></li>
+          <li><div><b>Pegue o primeiro pet.</b> Deixe a criatura com pouca vida antes de jogar o orbe. A chance aumenta.</div></li>
+        </ol>
+      <p class="note">O passo a passo completo está em <a href="wiki.html#primeiros-passos">Primeiros passos</a>, na Wiki.</p>
     </div>
   </section>
-
-  <section class="block" id="regras">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Regras</p>
-        <h2>Valem no servidor e no Discord</h2>
-      </div>
-      <div class="rules">
-        <div>
-          <h3>Convivência</h3>
-          <ol>
-        <li>Respeito com todos. Nada de ofensa, preconceito, ameaça ou assédio.</li>
-        <li>Sem spam, flood ou correntes no chat.</li>
-        <li>Proibido divulgar outros servidores ou links suspeitos.</li>
-        <li>Nada de conteúdo adulto ou violento, nem em nome, skin ou construção.</li>
-        <li>Problema com jogador ou staff? Abra ticket no Discord, não discuta no chat.</li>
-      </ol>
-        </div>
-        <div>
-          <h3>Jogo</h3>
-          <ol start="6">
-        <li>Proibido hack, cliente com vantagem, X-ray e macro.</li>
-        <li>Bug ou duplicação deve ser reportado. Usar em benefício próprio é punido.</li>
-        <li>Não destrua nem roube construções de outros jogadores.</li>
-        <li>Proibido vender itens, contas ou moedas do jogo por dinheiro real.</li>
-        <li>Conta secundária para fugir de punição: as duas são banidas.</li>
-        <li>Golpe em troca de item, pet ou personagem é punido como roubo.</li>
-      </ol>
-        </div>
-      </div>
-      <div class="punish" aria-label="Escala de punições">
-        <div bis_skin_checked="1"><small>1ª vez</small>Aviso</div>
-        <div bis_skin_checked="1"><small>2ª vez</small>Silenciado ou expulso</div>
-        <div bis_skin_checked="1"><small>3ª vez</small>Banimento temporário</div>
-        <div bis_skin_checked="1"><small>Grave</small>Hack, golpe ou ofensa pesada: banimento direto</div>
-      </div>
+  <section class="block" id="sistemas">
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/wiki-m.webp"><picture><source type="image/avif" srcset="img/cenas/wiki-1000.avif 1000w, img/cenas/wiki-2000.avif 2000w" sizes="100vw"><img src="img/cenas/wiki-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Tudo o que tem no servidor</h2><p class="lead">Escolha um sistema para ler como ele funciona.</p></div>
+    </div>
+    <div class="larg folha">
+      <form class="search" id="home-search" role="search"><input id="home-q" type="search" placeholder="Pesquisar na Wiki" autocomplete="off" aria-label="Pesquisar na Wiki"><button class="bt ouro" type="submit">Buscar</button></form>
+        <section class="sis-g"><h3 class="sub">Comece por aqui</h3><ul class="sis"><li><a href="wiki.html#primeiros-passos"><img src="img/ic/warps-p.webp" alt="" width="96" height="96" loading="lazy"><span>Primeiros passos</span></a></li><li><a href="wiki.html#menu"><img src="img/ic/estrela-p.webp" alt="" width="96" height="96" loading="lazy"><span>Menu do servidor</span><small>/menu</small></a></li><li><a href="wiki.html#protecao"><img src="img/ic/protecao-p.webp" alt="" width="96" height="96" loading="lazy"><span>Proteção de terreno</span><small>/protecao</small></a></li><li><a href="wiki.html#sethome-home-criar-homes"><img src="img/ic/casa-p.webp" alt="" width="96" height="96" loading="lazy"><span>Casas</span><small>/sethome</small></a></li><li><a href="wiki.html#essenciais"><img src="img/ic/menu_tp-p.webp" alt="" width="96" height="96" loading="lazy"><span>Teleporte e comandos</span><small>/tpa</small></a></li><li><a href="wiki.html#tela"><img src="img/ic/tela-p.webp" alt="" width="96" height="96" loading="lazy"><span>O que aparece na tela</span></a></li><li><a href="wiki.html#vip"><img src="img/ic/vip-p.webp" alt="" width="96" height="96" loading="lazy"><span>VIP e tags</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Viagem e mundos</h3><ul class="sis"><li><a href="wiki.html#lobby"><img src="img/ic/castelo-p.webp" alt="" width="96" height="96" loading="lazy"><span>Lobby</span><small>/spawn</small></a></li><li><a href="wiki.html#viajar"><img src="img/ic/viajar-p.webp" alt="" width="96" height="96" loading="lazy"><span>Globo de viagem</span><small>/mundos</small></a></li><li><a href="wiki.html#stellarity"><img src="img/ic/end-p.webp" alt="" width="96" height="96" loading="lazy"><span>End renovado</span></a></li><li><a href="wiki.html#abismo"><img src="img/ic/abismo-p.webp" alt="" width="96" height="96" loading="lazy"><span>Abismo Sombrio</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Progresso</h3><ul class="sis"><li><a href="wiki.html#rank"><img src="img/ic/rank-p.webp" alt="" width="96" height="96" loading="lazy"><span>Rank e Ascensão</span><small>/rank</small></a></li><li><a href="wiki.html#skills"><img src="img/ic/habilidades-p.webp" alt="" width="96" height="96" loading="lazy"><span>Habilidades</span><small>/skills</small></a></li><li><a href="wiki.html#classes"><img src="img/ic/classe-p.webp" alt="" width="96" height="96" loading="lazy"><span>Classes</span><small>/classe</small></a></li><li><a href="wiki.html#racas"><img src="img/ic/raca-p.webp" alt="" width="96" height="96" loading="lazy"><span>Raças</span><small>/raca</small></a></li><li><a href="wiki.html#atributos"><img src="img/ic/atributos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Atributos</span><small>/atributos</small></a></li><li><a href="wiki.html#reencarnacao"><img src="img/ic/ciclo-p.webp" alt="" width="96" height="96" loading="lazy"><span>Reencarnação</span><small>/reencarnar</small></a></li><li><a href="wiki.html#boosts-xp"><img src="img/ic/boosts-p.webp" alt="" width="96" height="96" loading="lazy"><span>Boosts de XP</span><small>/boost</small></a></li><li><a href="wiki.html#rankings"><img src="img/ic/rankings-p.webp" alt="" width="96" height="96" loading="lazy"><span>Rankings do mês</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Economia</h3><ul class="sis"><li><a href="wiki.html#moedas"><img src="img/ic/moedas-p.webp" alt="" width="96" height="96" loading="lazy"><span>Moedas do servidor</span></a></li><li><a href="wiki.html#loja"><img src="img/ic/loja-p.webp" alt="" width="96" height="96" loading="lazy"><span>Loja e preços</span><small>/shop</small></a></li><li><a href="wiki.html#empregos"><img src="img/ic/empregos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Empregos</span><small>/empregos</small></a></li><li><a href="wiki.html#banco"><img src="img/ic/banco-p.webp" alt="" width="96" height="96" loading="lazy"><span>Banco Astral</span><small>/banco</small></a></li><li><a href="wiki.html#leilao"><img src="img/ic/leilao-p.webp" alt="" width="96" height="96" loading="lazy"><span>Leilão</span><small>/leilao</small></a></li><li><a href="wiki.html#troca"><img src="img/ic/troca-p.webp" alt="" width="96" height="96" loading="lazy"><span>Troca entre jogadores</span><small>/troca</small></a></li><li><a href="wiki.html#mercado-negro"><img src="img/ic/negro-p.webp" alt="" width="96" height="96" loading="lazy"><span>Mercado Negro</span><small>/mercadonegro</small></a></li><li><a href="wiki.html#boosts"><img src="img/ic/trevo-p.webp" alt="" width="96" height="96" loading="lazy"><span>Mercador de Boosts</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Missões e prêmios</h3><ul class="sis"><li><a href="wiki.html#historia"><img src="img/ic/campanha-p.webp" alt="" width="96" height="96" loading="lazy"><span>Campanha</span><small>/historia</small></a></li><li><a href="wiki.html#quests"><img src="img/ic/quests-p.webp" alt="" width="96" height="96" loading="lazy"><span>Quests</span><small>/quests</small></a></li><li><a href="wiki.html#passe"><img src="img/ic/passe-p.webp" alt="" width="96" height="96" loading="lazy"><span>Passe da Temporada</span><small>/passe</small></a></li><li><a href="wiki.html#diario"><img src="img/ic/diario-p.webp" alt="" width="96" height="96" loading="lazy"><span>Login Bônus</span><small>/diario</small></a></li><li><a href="wiki.html#colecoes"><img src="img/ic/colecoes-p.webp" alt="" width="96" height="96" loading="lazy"><span>Coleções</span><small>/colecoes</small></a></li><li><a href="wiki.html#kits"><img src="img/ic/kits-p.webp" alt="" width="96" height="96" loading="lazy"><span>Kits</span><small>/kits</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Eventos</h3><ul class="sis"><li><a href="wiki.html#eventos"><img src="img/ic/eventos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Eventos do servidor</span><small>/eventos</small></a></li><li><a href="wiki.html#arena-astral"><img src="img/ic/arena-p.webp" alt="" width="96" height="96" loading="lazy"><span>Grandes Eventos</span></a></li><li><a href="wiki.html#abominacao-suprema"><img src="img/ic/monstro-p.webp" alt="" width="96" height="96" loading="lazy"><span>Abominação Suprema</span></a></li><li><a href="wiki.html#dragao-do-end"><img src="img/ic/dragao_end-p.webp" alt="" width="96" height="96" loading="lazy"><span>Evento do Dragão</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Minigames</h3><ul class="sis"><li><a href="wiki.html#battle-royale"><img src="img/ic/br-p.webp" alt="" width="96" height="96" loading="lazy"><span>Battle Royale</span><small>/br</small></a></li><li><a href="wiki.html#skywars"><img src="img/ic/skywars-p.webp" alt="" width="96" height="96" loading="lazy"><span>SkyWars</span><small>/sw</small></a></li><li><a href="wiki.html#duelo"><img src="img/ic/duelo-p.webp" alt="" width="96" height="96" loading="lazy"><span>Duelo 1x1 e 2x2</span><small>/duelo</small></a></li><li><a href="wiki.html#corrida"><img src="img/ic/corrida-p.webp" alt="" width="96" height="96" loading="lazy"><span>Corrida Parkour</span><small>/corrida</small></a></li><li><a href="wiki.html#bandeira"><img src="img/ic/bandeira-p.webp" alt="" width="96" height="96" loading="lazy"><span>Capture a Bandeira</span><small>/bandeira</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Combate e PvP</h3><ul class="sis"><li><a href="wiki.html#pvp-livre"><img src="img/ic/caveira-p.webp" alt="" width="96" height="96" loading="lazy"><span>Arena PvP Livre</span><small>/pvp</small></a></li><li><a href="wiki.html#base-de-treinamento"><img src="img/ic/desafio-p.webp" alt="" width="96" height="96" loading="lazy"><span>Base de Treinamento</span></a></li><li><a href="wiki.html#armas"><img src="img/ic/arma-p.webp" alt="" width="96" height="96" loading="lazy"><span>Armas de fogo</span></a></li><li><a href="wiki.html#trajes-militares"><img src="img/ic/capacete-p.webp" alt="" width="96" height="96" loading="lazy"><span>Trajes Militares</span></a></li><li><a href="wiki.html#torretas"><img src="img/ic/torreta-p.webp" alt="" width="96" height="96" loading="lazy"><span>Torretas</span><small>/torretas</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Equipamentos</h3><ul class="sis"><li><a href="wiki.html#minerios"><img src="img/ic/picareta-p.webp" alt="" width="96" height="96" loading="lazy"><span>Minérios</span></a></li><li><a href="wiki.html#forja"><img src="img/ic/forja-p.webp" alt="" width="96" height="96" loading="lazy"><span>Forja Astral</span><small>/forja</small></a></li><li><a href="wiki.html#encantamentos"><img src="img/ic/livro-p.webp" alt="" width="96" height="96" loading="lazy"><span>Encantamentos</span><small>/encantar</small></a></li><li><a href="wiki.html#varinha-magica"><img src="img/ic/varinha-p.webp" alt="" width="96" height="96" loading="lazy"><span>Varinha Mágica</span><small>/varinha</small></a></li><li><a href="wiki.html#desencantar"><img src="img/ic/mesa-p.webp" alt="" width="96" height="96" loading="lazy"><span>Desencantador</span></a></li><li><a href="wiki.html#carmesim"><img src="img/ic/cajado-p.webp" alt="" width="96" height="96" loading="lazy"><span>Traje e Cajado Carmesim</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Itens</h3><ul class="sis"><li><a href="wiki.html#mochilas"><img src="img/ic/mochila-p.webp" alt="" width="96" height="96" loading="lazy"><span>Mochilas</span><small>/mochila</small></a></li><li><a href="wiki.html#shulker-astral"><img src="img/ic/shulker-p.webp" alt="" width="96" height="96" loading="lazy"><span>Shulker Astral</span></a></li><li><a href="wiki.html#cofres"><img src="img/ic/cofres-p.webp" alt="" width="96" height="96" loading="lazy"><span>Cofres privados</span><small>/cofre</small></a></li><li><a href="wiki.html#comidas"><img src="img/ic/receitas-p.webp" alt="" width="96" height="96" loading="lazy"><span>Comidas e culinária</span><small>/comidas</small></a></li><li><a href="wiki.html#limpeza"><img src="img/ic/lixeira-p.webp" alt="" width="96" height="96" loading="lazy"><span>Limpeza e lixeira</span><small>/lixeira</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Blocos e máquinas</h3><ul class="sis"><li><a href="wiki.html#fornalhas"><img src="img/ic/fornalha-p.webp" alt="" width="96" height="96" loading="lazy"><span>Fornalhas especiais</span><small>/fornalha</small></a></li><li><a href="wiki.html#spawners"><img src="img/ic/spawner-p.webp" alt="" width="96" height="96" loading="lazy"><span>Spawners</span></a></li><li><a href="wiki.html#elevador"><img src="img/ic/elevador-p.webp" alt="" width="96" height="96" loading="lazy"><span>Elevador de mina</span></a></li><li><a href="wiki.html#moveis"><img src="img/ic/moveis-p.webp" alt="" width="96" height="96" loading="lazy"><span>Móveis</span><small>/moveis</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Exploração</h3><ul class="sis"><li><a href="wiki.html#saque"><img src="img/ic/bauzinho-p.webp" alt="" width="96" height="96" loading="lazy"><span>Baús do mundo</span></a></li><li><a href="wiki.html#baus-trancados"><img src="img/ic/mimico-p.webp" alt="" width="96" height="96" loading="lazy"><span>Baús trancados e mímicos</span></a></li><li><a href="wiki.html#radiacao"><img src="img/ic/radiacao-p.webp" alt="" width="96" height="96" loading="lazy"><span>Radiação</span></a></li><li><a href="wiki.html#lucky"><img src="img/ic/lucky-p.webp" alt="" width="96" height="96" loading="lazy"><span>Lucky Blocks</span></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Criaturas e personagens</h3><ul class="sis"><li><a href="wiki.html#captura"><img src="img/ic/orbe-p.webp" alt="" width="96" height="96" loading="lazy"><span>Captura</span></a></li><li><a href="wiki.html#pets"><img src="img/ic/pets-p.webp" alt="" width="96" height="96" loading="lazy"><span>Pets</span><small>/pets</small></a></li><li><a href="wiki.html#central-pets"><img src="img/ic/petcoin-p.webp" alt="" width="96" height="96" loading="lazy"><span>Central dos Pets</span><small>/centralpets</small></a></li><li><a href="wiki.html#waifus"><img src="img/ic/waifus-p.webp" alt="" width="96" height="96" loading="lazy"><span>Waifus e Husbandos</span><small>/waifus</small></a></li><li><a href="wiki.html#mimicos"><img src="img/ic/dragao-p.webp" alt="" width="96" height="96" loading="lazy"><span>Mobs especiais</span></a></li><li><a href="wiki.html#aldeoes"><img src="img/ic/esmeralda-p.webp" alt="" width="96" height="96" loading="lazy"><span>Aldeões</span><small>/aldeao</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Social</h3><ul class="sis"><li><a href="wiki.html#amigos"><img src="img/ic/amigos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Amigos</span><small>/amigos</small></a></li><li><a href="wiki.html#guildas"><img src="img/ic/guilda-p.webp" alt="" width="96" height="96" loading="lazy"><span>Guildas</span><small>/guilda</small></a></li><li><a href="wiki.html#correio"><img src="img/ic/correio-p.webp" alt="" width="96" height="96" loading="lazy"><span>Correio</span><small>/correio</small></a></li><li><a href="wiki.html#convites"><img src="img/ic/convites-p.webp" alt="" width="96" height="96" loading="lazy"><span>Convidar amigos</span><small>/convites</small></a></li><li><a href="wiki.html#discord"><img src="img/ic/wumpus-p.webp" alt="" width="96" height="96" loading="lazy"><span>Discord</span><small>/discord</small></a></li><li><a href="wiki.html#voicechat"><img src="img/ic/voz-p.webp" alt="" width="96" height="96" loading="lazy"><span>Chat de voz</span><small>/voice</small></a></li></ul></section>
+        <section class="sis-g"><h3 class="sub">Visual</h3><ul class="sis"><li><a href="wiki.html#cosmeticos"><img src="img/ic/cosmeticos-p.webp" alt="" width="96" height="96" loading="lazy"><span>Cosméticos</span><small>/cosmeticos</small></a></li><li><a href="wiki.html#aura"><img src="img/ic/aura-p.webp" alt="" width="96" height="96" loading="lazy"><span>Auras</span><small>/aura</small></a></li></ul></section>
     </div>
   </section>
-
   <section class="block" id="rankings">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Rankings</p>
-        <h2>Os melhores do servidor</h2>
-        <p class="lead">Quem mais jogou, quem tem mais dinheiro, os maiores Ranks, os melhores domadores de pets e muito mais. O servidor atualiza sozinho.</p>
-      </div>
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/rankings-m.webp"><picture><source type="image/avif" srcset="img/cenas/rankings-1000.avif 1000w, img/cenas/rankings-2000.avif 2000w" sizes="100vw"><img src="img/cenas/rankings-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Rankings</h2><p class="lead">Os melhores do servidor. A lista atualiza sozinha a cada meia hora.</p></div>
+    </div>
+    <div class="larg folha">
       <div class="rk-modo" role="tablist" aria-label="Período" hidden=""><button type="button" data-modo="mes" aria-selected="true">Este mês</button><button type="button" data-modo="total" aria-selected="false">Total</button></div>
       <p class="rk-tempo" hidden=""></p>
       <div class="rk-chips" role="tablist" aria-label="Escolha o ranking"></div>
@@ -637,64 +317,94 @@ footer h3 { font-size: 1rem; color: var(--ink); }
       <p class="note rk-upd"></p>
     </div>
   </section>
-
   <section class="block" id="loja">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Loja</p>
-        <h2>VIPs abrem em breve</h2>
-        <p class="lead">Jogar é grátis. Os VIPs são opcionais e ajudam a pagar o servidor. O conteúdo de cada um será publicado aqui antes da abertura.</p>
-      </div>
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/loja-m.webp"><picture><source type="image/avif" srcset="img/cenas/loja-1000.avif 1000w, img/cenas/loja-2000.avif 2000w" sizes="100vw"><img src="img/cenas/loja-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Loja</h2><p class="lead">Os VIPs abrem em breve. Jogar é grátis: eles são opcionais e ajudam a pagar o servidor.</p></div>
+    </div>
+    <div class="larg folha">
       <div class="shop">
-        <div class="tier vip" bis_skin_checked="1"><h3>VIP</h3><p>Conteúdo em breve</p></div>
-        <div class="tier vipplus" bis_skin_checked="1"><h3>VIP+</h3><p>Conteúdo em breve</p></div>
-        <div class="tier supremo" bis_skin_checked="1"><h3>Supremo</h3><p>Conteúdo em breve</p></div>
-        <div class="tier astral" bis_skin_checked="1"><h3>Astral</h3><p>Conteúdo em breve</p></div>
+        <div class="tier vip"><h3>VIP</h3><p>Conteúdo em breve</p></div>
+        <div class="tier vipplus"><h3>VIP+</h3><p>Conteúdo em breve</p></div>
+        <div class="tier supremo"><h3>Supremo</h3><p>Conteúdo em breve</p></div>
+        <div class="tier astral"><h3>Astral</h3><p>Conteúdo em breve</p></div>
       </div>
-      <div class="shop-foot">
-        <a class="btn accent" data-link="loja" href="#">Abrir loja</a>
-        <p class="note">Antes de comprar, entre no servidor pelo menos uma vez e confira se o nick está escrito igual ao do jogo.</p>
+      <div class="shop-foot"><a class="bt ouro" data-link="loja" href="#">Abrir a loja</a><p class="note">Antes de comprar, entre no servidor pelo menos uma vez e confira se o nick está escrito igual ao do jogo.</p></div>
+    </div>
+  </section>
+  <section class="block" id="regras">
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/regras-m.webp"><picture><source type="image/avif" srcset="img/cenas/regras-1000.avif 1000w, img/cenas/regras-2000.avif 2000w" sizes="100vw"><img src="img/cenas/regras-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Regras</h2><p class="lead">Valem no servidor e no Discord.</p></div>
+    </div>
+    <div class="larg folha">
+      <div class="rules">
+        <div>
+          <h3>Convivência</h3>
+          <ol>
+            <li>Respeite todo mundo. Nada de ofensa, preconceito, ameaça ou assédio.</li>
+            <li>Sem spam, flood ou correntes no chat.</li>
+            <li>É proibido divulgar outros servidores ou links suspeitos.</li>
+            <li>Nada de conteúdo adulto ou violento, nem em nick, skin ou construção.</li>
+            <li>Problema com jogador ou com a staff? Abra um ticket no Discord, não discuta no chat.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Jogo</h3>
+          <ol start="6">
+            <li>É proibido usar hack, cliente com vantagem, X-ray e macro.</li>
+            <li>Achou um bug ou duplicação? Reporte. Usar em benefício próprio é punido.</li>
+            <li>Não destrua nem roube construções de outros jogadores.</li>
+            <li>É proibido vender itens, contas ou moedas do jogo por dinheiro real.</li>
+            <li>Conta secundária para fugir de punição: as duas são banidas.</li>
+            <li>Golpe em troca de item, pet ou personagem é punido como roubo.</li>
+          </ol>
+        </div>
+      </div>
+      <h3 class="sub">O que acontece com quem quebra uma regra</h3>
+      <div class="punish">
+        <div><small>1ª vez</small>Aviso</div>
+        <div><small>2ª vez</small>Silenciado ou expulso</div>
+        <div><small>3ª vez</small>Banimento temporário</div>
+        <div><small>Grave</small>Hack, golpe ou ofensa pesada: banimento direto</div>
       </div>
     </div>
   </section>
-
-  <section class="block" id="redes">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Redes sociais</p>
-        <h2>Siga a Rede Astral</h2>
-        <p class="lead">Novidades, eventos, vídeos e a comunidade do servidor. Escolha onde quer acompanhar.</p>
-      </div>
-      <div class="redes">
-        <a class="rede rede-dc" data-link="discord" href="#"><span class="rede-ic"><img src="img/redes/discord.webp" alt="Discord"></span><span class="rede-txt"><strong>Discord</strong><small>A Principal rede da Rede Astral, Onde tem Calls, Atualizações, Avisos de ultima hora, Teasers e muito mais.</small></span><b class="rede-cta">Entrar →</b></a><a class="rede rede-yt" data-link="youtube" href="#"><span class="rede-ic"><img src="img/redes/youtube.webp" alt="YouTube"></span><span class="rede-txt"><strong>YouTube</strong><small>Trailers, tutoriais e eventos do servidor em vídeo.</small></span><b class="rede-cta">Inscrever-se →</b></a>
-        <a class="rede rede-ig" data-link="instagram" href="#"><span class="rede-ic"><img src="img/redes/instagram.webp" alt="Instagram"></span><span class="rede-txt"><strong>Instagram</strong><small>Fotos das construções, prévias e avisos rápidos.</small></span><b class="rede-cta">Seguir →</b></a>
-        
-      </div>
-    </div>
-  </section>
-
   <section class="block" id="faq">
-    <div class="wrap">
-      <div class="block-head">
-        <p class="eyebrow">Dúvidas</p>
-        <h2>Perguntas frequentes</h2>
-      </div>
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/duvidas-m.webp"><picture><source type="image/avif" srcset="img/cenas/duvidas-1000.avif 1000w, img/cenas/duvidas-2000.avif 2000w" sizes="100vw"><img src="img/cenas/duvidas-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Dúvidas</h2><p class="lead">As perguntas que mais aparecem no Discord.</p></div>
+    </div>
+    <div class="larg folha">
       <div class="faq">
-        <details><summary>No Java aparece "Não foi possível conectar".</summary><p>Confira se o endereço tem a porta no final (depois dos dois-pontos) e se o jogo está na versão 1.21.11. Se o status no topo da página estiver offline, o servidor está reiniciando: tente em alguns minutos.</p></details>
-        <details><summary>No Bedrock não conecta.</summary><p>Edite o servidor na lista e confira a porta do Bedrock em Como entrar. No console, siga a aba Xbox, PlayStation, Switch.</p></details>
-        <details><summary>Itens aparecem com textura errada ou como outro item.</summary><p>O pacote de texturas não foi aceito. No Java, edite o servidor e coloque Pacotes de recursos em Ativado. No Bedrock, aceite o download ao entrar.</p></details>
-        <details><summary>Onde vejo como cada sistema funciona?</summary><p>Na <a href="wiki.html">Wiki</a>, com imagens e vídeos. Dentro do jogo, digite <span class="mono">/guia</span>.</p></details>
-        <details><summary>Jogador do PC joga com quem está no celular?</summary><p>Sim. Java e Bedrock entram no mesmo mundo e veem os mesmos sistemas.</p></details>
-        <details><summary>Precisa pagar para jogar?</summary><p>Não. O servidor é gratuito. A loja vende VIPs opcionais.</p></details>
+        <details><summary>No Java aparece "Não foi possível conectar".</summary><p>Confira se o endereço está com a porta no fim (depois dos dois-pontos) e se o jogo está na versão 1.21.11. Se o status aqui no site estiver offline, o servidor está reiniciando: tente de novo em alguns minutos.</p></details>
+        <details><summary>No Bedrock não conecta.</summary><p>Edite o servidor na lista e confira a porta, que é diferente da porta do Java. Ela está em <a href="#bedrock">Como entrar</a>. No console, siga a aba Xbox, PlayStation e Switch.</p></details>
+        <details><summary>Os itens aparecem roxos e pretos ou como outro item.</summary><p>O pacote de texturas não foi aceito. No Java, edite o servidor e coloque Pacotes de recursos em Ativado. No Bedrock, aceite o download ao entrar.</p></details>
+        <details><summary>Onde vejo como cada sistema funciona?</summary><p>Na <a href="wiki.html">Wiki</a>. Dentro do jogo, digite <span class="cmd">/guia</span>.</p></details>
+        <details><summary>Quem está no PC joga com quem está no celular?</summary><p>Sim. Java e Bedrock entram no mesmo mundo e veem os mesmos sistemas.</p></details>
+        <details><summary>Precisa pagar para jogar?</summary><p>Não. O servidor é gratuito. Os VIPs da loja são opcionais.</p></details>
         <details><summary>Comprei e não recebi.</summary><p>Abra um ticket de Compras no Discord com o nick usado na compra e o comprovante.</p></details>
-        <details><summary>Encontrei um bug.</summary><p>Reporte no canal de bugs do Discord com print. Não use o bug: usar em benefício próprio é punido.</p></details>
+        <details><summary>Encontrei um bug.</summary><p>Reporte no canal de bugs do Discord com um print. Não use o bug: usar em benefício próprio é punido.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="redes">
+    <div class="capa sec">
+      <div class="cena" data-mapa="img/cenas/redes-m.webp"><picture><source type="image/avif" srcset="img/cenas/redes-1000.avif 1000w, img/cenas/redes-2000.avif 2000w" sizes="100vw"><img src="img/cenas/redes-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div>
+      <div class="larg"><h2 class="t2">Redes sociais</h2><p class="lead">Avisos, eventos, vídeos e a comunidade do servidor.</p></div>
+    </div>
+    <div class="larg folha">
+      <div class="redes">
+        <a class="rede rede-dc" data-link="discord" href="#"><span class="rede-ic"><img src="img/redes/discord.webp" alt=""></span><span class="rede-txt"><strong>Discord</strong><small>É onde tudo é avisado primeiro: atualizações, eventos, sorteios e calls.</small></span><b class="rede-cta">Entrar</b></a>
+        <a class="rede rede-yt" data-link="youtube" href="#"><span class="rede-ic"><img src="img/redes/youtube.webp" alt=""></span><span class="rede-txt"><strong>YouTube</strong><small>Trailers, tutoriais e eventos em vídeo.</small></span><b class="rede-cta">Inscrever-se</b></a>
+        <a class="rede rede-ig" data-link="instagram" href="#"><span class="rede-ic"><img src="img/redes/instagram.webp" alt=""></span><span class="rede-txt"><strong>Instagram</strong><small>Fotos das construções e prévias do que vem por aí.</small></span><b class="rede-cta">Seguir</b></a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="larg">
     <div class="legal" id="termos">
       <h3>Termos e privacidade</h3>
       <p>Ao jogar, você aceita as regras desta página. Guardamos seu nick, seu identificador do Minecraft e os registros de chat e de ações no jogo, usados só para moderação e para o funcionamento do servidor. Pagamentos são processados pela plataforma da loja; não temos acesso aos dados do seu cartão ou banco. Para pedir a remoção dos seus dados, abra um ticket no Discord.</p>
@@ -703,486 +413,9 @@ footer h3 { font-size: 1rem; color: var(--ink); }
     <p>© <span id="year">2026</span> Rede Astral<span class="ed-link" hidden=""> · <a href="wiki.html#modo-editor">Área do editor</a></span></p>
   </div>
 </footer>
-
 <script src="config.js"></script>
-<script>
-/* Links e endereços vêm do arquivo config.js */
-const CONFIG = Object.assign({
-  discord: "", loja: "",
-  java: "ultra-07.bedhosting.com.br:30231", bedrock: "ultra-07.bedhosting.com.br", bedrockPorta: "30380"
-}, window.ASTRAL || {});
-
-document.getElementById("ip-java").textContent = CONFIG.java;
-document.getElementById("ip-bedrock").textContent = CONFIG.bedrock;
-document.getElementById("port-bedrock").textContent = CONFIG.bedrockPorta;
-document.querySelectorAll("[data-cfg]").forEach(el => { if (CONFIG[el.dataset.cfg]) el.textContent = CONFIG[el.dataset.cfg]; });
-
-document.querySelectorAll("[data-link]").forEach(a => {
-  const url = CONFIG[a.dataset.link];
-  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
-  else { a.setAttribute("aria-disabled", "true"); a.removeAttribute("href"); }
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-/* Busca: leva o termo para a Wiki */
-document.getElementById("home-search").addEventListener("submit", e => {
-  e.preventDefault();
-  const v = document.getElementById("home-q").value.trim();
-  try { if (v) sessionStorage.setItem("wikiBusca", v); } catch (err) {}
-  location.href = "wiki.html";
-});
-
-/* Copiar IP */
-function toast(msg) {
-  const t = document.createElement("div");
-  t.className = "toast"; t.setAttribute("role", "status"); t.textContent = msg;
-  document.body.appendChild(t); setTimeout(() => t.remove(), 1800);
-}
-document.querySelectorAll("[data-copy]").forEach(btn => {
-  btn.addEventListener("click", () => {
-    const el = document.getElementById(btn.dataset.copy);
-    const text = el.textContent.trim();
-    const fallback = () => { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast("Selecionado: segure e copie"); };
-    try {
-      navigator.clipboard.writeText(text).then(() => { btn.textContent = "Copiado"; toast(btn.dataset.copyMsg || "Endereço copiado"); setTimeout(() => btn.textContent = "Copiar", 1600); }, fallback);
-    } catch (e) { fallback(); }
-  });
-});
-
-/* Status ao vivo (api.mcsrvstat.us) */
-function setStatus(id, state, text) {
-  const el = document.getElementById(id);
-  el.dataset.state = state; el.querySelector("span").textContent = text;
-}
-/* O Bedrock entra pelo Geyser, dentro do mesmo servidor do Java. A consulta direta ao Bedrock
-   não recebe resposta na porta dele, então o status do Bedrock segue o do Java. */
-async function javaStatus() {
-  const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 7000);
-  try {
-    const r = await fetch("https://api.mcsrvstat.us/3/" + CONFIG.java, { signal: ctrl.signal });
-    const d = await r.json();
-    return { online: !!d.online, n: d.players ? d.players.online : 0, max: d.players ? d.players.max : "?" };
-  } catch (e) { return null; }
-  finally { clearTimeout(timer); }
-}
-/* Status: "auto" consulta o servidor; "online", "offline" e "manutencao" são definidos no editor (status.json) */
-window.showServerStatus = async mode => {
-  const ids = ["st-java", "st-bedrock"];
-  if (mode === "manutencao") return ids.forEach(id => setStatus(id, "maint", "Em manutenção · volta em breve"));
-  if (mode === "offline") return ids.forEach(id => setStatus(id, "off", "Offline"));
-  ids.forEach(id => setStatus(id, "wait", "Verificando…"));
-  const r = await javaStatus();
-  if (r && r.online) {
-    setStatus("st-java", "on", `Online · ${r.n} de ${r.max} jogando`);
-    setStatus("st-bedrock", "on", "Online · mesmo mundo do Java");
-  } else if (mode === "online") ids.forEach(id => setStatus(id, "on", "Online"));
-  else if (r) ids.forEach(id => setStatus(id, "off", "Offline agora"));
-  else ids.forEach(id => setStatus(id, "wait", "Status indisponível no momento"));
-};
-(async () => {
-  let mode = "auto";
-  try { const r = await fetch("status.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) mode = String((await r.json()).modo || "auto").toLowerCase(); } catch (e) {}
-  showServerStatus(mode);
-})();
-
-/* Abas de Como entrar */
-const tabs = [...document.querySelectorAll(".tab")];
-function selectTab(tab, focus) {
-  tabs.forEach(t => {
-    const on = t === tab;
-    t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
-    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-  });
-  if (focus) tab.focus();
-}
-tabs.forEach((t, i) => {
-  t.addEventListener("click", () => selectTab(t));
-  t.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-      const n = tabs.at((i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length);
-      selectTab(n, true);
-    }
-  });
-});
-/* Abas da página: Início (topo, status e IPs) e uma aba para cada seção */
-// cada <section class="block" id="..."> dentro do <main> é uma aba (inclusive as criadas pelo editor)
-const abas = () => [...document.querySelectorAll("main > section.block[id]")].map(s => s.id);
-function fromHash() {
-  let h = location.hash.slice(1);
-  const plat = { consoles: "tab-consoles", bedrock: "tab-bedrock", java: "tab-java" }[h];
-  if (plat) { selectTab(document.getElementById(plat)); h = "como-entrar"; }
-  const tab = abas().includes(h) ? h : "";
-  document.querySelector(".hero").hidden = !!tab;
-  document.querySelectorAll("main > section.block").forEach(sec => { sec.hidden = sec.id !== tab; sec.classList.add("tab-page"); });
-  document.querySelectorAll(".nav a[data-tab]").forEach(a => { if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-  const lk = tab ? document.querySelector(`.nav a[data-tab="${tab}"]`) : null, name = lk ? lk.textContent : "";
-  document.title = name ? name + " · Rede Astral" : "Rede Astral";
-  window.scrollTo({ top: 0, behavior: "instant" });
-}
-fromHash(); addEventListener("hashchange", fromHash);
-
-/* Se as abas não cabem no topo, mostra o botão Menu (vale para abas novas criadas no editor) */
-function ajustaMenu() {
-  const top = document.querySelector(".top .wrap"), nav = top && top.querySelector(":scope > .nav");
-  if (!top || !nav) return;
-  document.documentElement.classList.remove("nav-cheia");
-  if (getComputedStyle(nav).display === "none") return;
-  if (top.scrollWidth > top.clientWidth + 1 || nav.scrollWidth > nav.clientWidth + 1) document.documentElement.classList.add("nav-cheia");
-}
-window.astralAjustaMenu = ajustaMenu;
-addEventListener("resize", ajustaMenu); addEventListener("load", ajustaMenu); setTimeout(ajustaMenu, 400);
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustaMenu);
-ajustaMenu();
-
-/* Anúncios: carrossel no Início com as imagens do arquivo anuncios.json (veja as instruções dentro dele) */
-(() => {
-  const box = document.getElementById("anuncios");
-  if (!box) return;
-  const trilho = box.querySelector(".an-trilho"), pontos = document.getElementById("anuncios-pontos");
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-  const parado = () => matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.getAttribute("data-animacao") === "desligada";
-  let n = 0, i = 0, timer = null, seg = 7, pausa = false;
-  function ir(k, foco) {
-    if (!n) return;
-    i = (k + n) % n;
-    trilho.style.transform = `translateX(${-100 * i}%)`;
-    [...pontos.children].forEach((p, j) => p.setAttribute("aria-current", j === i ? "true" : "false"));
-    [...trilho.children].forEach((s, j) => {
-      s.setAttribute("aria-hidden", j === i ? "false" : "true"); s.tabIndex = j === i ? 0 : -1;
-      const v = s.querySelector("video");
-      if (v) { if (j === i && !document.hidden) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause(); }
-    });
-    if (foco) pontos.children[i].focus();
-  }
-  function auto() {
-    clearInterval(timer); timer = null;
-    if (n > 1 && !pausa && !parado() && !document.hidden) timer = setInterval(() => ir(i + 1), seg * 1000);
-  }
-  // Atualizações: tudo vem de wiki/atualizacoes.md (edita pela Wiki e o site muda sozinho).
-  // O selo mostra o primeiro "## " (a mais nova); clicar abre o painel grande com todas, rolando.
-  (() => {
-    const selo = document.getElementById("ult-update"), dlg = document.getElementById("upd-dlg"), lista = document.getElementById("upd-lista"), busca = document.getElementById("upd-busca");
-    if (!selo) return;
-    const esc = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-    const inl = t => esc(t).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, "$1<em>$2</em>")
-      .replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
-    function bloco(md) { // markdown simples: ###, listas, citação e parágrafos
-      let h = "", lst = null;
-      const fecha = () => { if (lst) { h += `</${lst}>`; lst = null; } };
-      for (const raw of md.split("\n")) {
-        const l = raw.trimEnd(); let m;
-        if (!l.trim()) { fecha(); continue; }
-        if ((m = /^#{3,6}\s+(.*)$/.exec(l))) { fecha(); h += `<h4>${inl(m[1])}</h4>`; continue; }
-        if ((m = /^\s*[-•]\s+(.*)$/.exec(l))) { if (lst !== "ul") { fecha(); h += "<ul>"; lst = "ul"; } h += `<li>${inl(m[1])}</li>`; continue; }
-        if ((m = /^\s*\d+[.)]\s+(.*)$/.exec(l))) { if (lst !== "ol") { fecha(); h += "<ol>"; lst = "ol"; } h += `<li>${inl(m[1])}</li>`; continue; }
-        if ((m = /^>\s?(.*)$/.exec(l))) { fecha(); h += `<blockquote>${inl(m[1])}</blockquote>`; continue; }
-        fecha(); h += `<p>${inl(l)}</p>`;
-      }
-      fecha(); return h;
-    }
-    let itens = [];
-    function mostrar(q) {
-      q = (q || "").trim().toLowerCase();
-      const vis = q ? itens.filter(x => x.txt.includes(q)) : itens;
-      lista.innerHTML = vis.length ? vis.map(x => x.html).join("") : '<p class="upd-vazio">Nada encontrado.</p>';
-      lista.scrollTop = 0;
-    }
-    fetch("wiki/atualizacoes.md?t=" + Math.floor(Date.now() / 60000), { cache: "no-cache" }).then(r => r.ok ? r.text() : "").then(md => {
-      md = (md || "").replace(/<!--[\s\S]*?-->/g, "");
-      const partes = md.split(/^## /m).slice(1);
-      if (!partes.length) return;
-      itens = partes.map(p => {
-        const nl = p.indexOf("\n"), tit = (nl < 0 ? p : p.slice(0, nl)).trim(), resto = nl < 0 ? "" : p.slice(nl + 1);
-        const dm = /^\s*\*(\d{2}\/\d{2}\/\d{4})\*\s*$/m.exec(resto), corpo = dm ? resto.replace(dm[0], "") : resto;
-        const [ver, ...nome] = tit.split(" — "), t2 = nome.length ? `<span class="ver">${inl(ver)}</span> — ${inl(nome.join(" — "))}` : inl(tit);
-        return { html: `<article class="upd-item"><h3>${t2}</h3>${dm ? `<p class="upd-data">${dm[1]}</p>` : ""}${bloco(corpo)}</article>`, txt: (tit + " " + corpo).toLowerCase() };
-      });
-      document.getElementById("ult-update-txt").textContent = partes[0].split("\n")[0].replace(/[*_`]/g, "").trim();
-      selo.hidden = false;
-    }).catch(() => {});
-    selo.addEventListener("click", e => {
-      if (!itens.length || !dlg || typeof dlg.showModal !== "function") return; // sem painel: segue o link para a Wiki
-      e.preventDefault(); busca.value = ""; mostrar(""); dlg.showModal();
-    });
-    if (dlg) {
-      document.getElementById("upd-fechar").addEventListener("click", () => dlg.close());
-      dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-      busca.addEventListener("input", () => mostrar(busca.value));
-    }
-  })();
-  fetch("anuncios.json?t=" + Math.floor(Date.now() / 60000), { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(d => {
-    if (!d || !Array.isArray(d.slides)) return;
-    const hoje = new Date().toISOString().slice(0, 10);
-    const lista = d.slides.filter(s => s && s.imagem && s.ativo !== false && !(s.ate && String(s.ate) < hoje));
-    if (!lista.length) return;
-    seg = Math.max(3, Number(d.segundos) || 7);
-    n = lista.length;
-    trilho.innerHTML = lista.map((s, j) => {
-      const celular = matchMedia("(max-width: 47.99rem)").matches;
-      const cel = s.imagem_celular ? `<source media="(max-width: 47.99rem)" srcset="${esc(s.imagem_celular)}">` : "";
-      let img = `<picture>${cel}<img src="${esc(s.imagem)}" alt="${esc(s.titulo || "Anúncio")}" ${j ? 'loading="lazy"' : ""} draggable="false"></picture>`;
-      const vid = celular && s.video_celular ? s.video_celular : s.video;
-      if (vid && !parado()) { // vídeo em loop (sem som); com animações desligadas fica só a imagem
-        const capa = celular && s.imagem_celular ? s.imagem_celular : s.imagem;
-        img = `<video src="${esc(vid)}" ${capa ? `poster="${esc(capa)}"` : ""} muted loop playsinline preload="${j ? "none" : "auto"}" aria-label="${esc(s.titulo || "Anúncio")}"></video>`;
-      }
-      return s.link ? `<a class="an-slide" href="${esc(s.link)}" aria-roledescription="slide" aria-label="${j + 1} de ${n}">${img}</a>`
-                    : `<div class="an-slide" role="group" aria-roledescription="slide" aria-label="${j + 1} de ${n}">${img}</div>`;
-    }).join("");
-    pontos.innerHTML = lista.map((s, j) => `<button class="an-ponto" type="button" aria-label="Anúncio ${j + 1}"></button>`).join("");
-    [...pontos.children].forEach((p, j) => p.addEventListener("click", () => { ir(j); auto(); }));
-    box.classList.toggle("um", n === 1);
-    box.hidden = false;
-    pontos.hidden = n < 2;
-    ir(0); auto();
-  }).catch(() => {});
-  box.querySelector(".an-ant").addEventListener("click", () => { ir(i - 1); auto(); });
-  box.querySelector(".an-prox").addEventListener("click", () => { ir(i + 1); auto(); });
-  pontos.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") { ir(i + 1, true); auto(); }
-    else if (e.key === "ArrowLeft") { ir(i - 1, true); auto(); }
-  });
-  box.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") { ir(i + 1, e.target.classList.contains("an-ponto")); auto(); }
-    else if (e.key === "ArrowLeft") { ir(i - 1, e.target.classList.contains("an-ponto")); auto(); }
-  });
-  box.addEventListener("mouseenter", () => { pausa = true; auto(); });
-  box.addEventListener("mouseleave", () => { pausa = false; auto(); });
-  box.addEventListener("focusin", () => { pausa = true; auto(); });
-  box.addEventListener("focusout", () => { pausa = false; auto(); });
-  document.addEventListener("visibilitychange", () => { auto(); if (n) ir(i); });
-  // arrastar com o dedo (ou mouse) para trocar
-  let x0 = null, arrastou = false;
-  trilho.addEventListener("pointerdown", e => { x0 = e.clientX; arrastou = false; });
-  trilho.addEventListener("pointerup", e => {
-    if (x0 === null) return;
-    const dx = e.clientX - x0; x0 = null;
-    if (Math.abs(dx) > 40 && n > 1) { arrastou = true; ir(i + (dx < 0 ? 1 : -1)); auto(); }
-  });
-  trilho.addEventListener("click", e => { if (arrastou) { e.preventDefault(); arrastou = false; } }, true);
-})();
-
-/* Rankings: o servidor manda o arquivo rankings.json (veja o formato no fim deste bloco) */
-(() => {
-  const chips = document.querySelector(".rk-chips"), board = document.querySelector(".rk-board"), upd = document.querySelector(".rk-upd");
-  if (!chips || !board) return;
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-  const num = n => Number(n).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
-  function fmt(v, f) {
-    v = Number(v) || 0;
-    if (f === "tempo") { // minutos
-      const d = Math.floor(v / 1440), h = Math.floor((v % 1440) / 60), m = Math.floor(v % 60);
-      return d ? `${d} d ${h} h` : h ? `${h} h ${m} min` : `${m} min`;
-    }
-    if (f === "dinheiro") return "$ " + num(Math.floor(v));
-    if (f === "nivel") return "Nv. " + num(v);
-    return num(v);
-  }
-  const ICONES = new Set(["mineracao", "lenhador", "escavacao", "agricultura", "pesca", "espadas", "machados", "desarmado", "arqueria", "armas-pesadas", "defesa", "acrobacia", "alquimia", "encantamento", "domesticacao", "forja", "culinaria", "forca", "vida", "regeneracao", "sorte", "sabedoria", "resistencia", "agilidade", "precisao", "pets"]);
-  const iconeDe = r => {
-    const k = String(r.id || "").replace(/^hab-/, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const t = String(r.titulo || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const n = ICONES.has(k) ? k : ICONES.has(t) ? t : null;
-    return n ? `<img class="rk-ic" src="img/icones/${n}.svg" alt="" loading="lazy">` : "";
-  };
-  let items = [], dados = null, modo = "mes";
-  try { modo = localStorage.getItem("astralRkModo") || "mes"; } catch (e) {}
-  const modoBox = document.querySelector(".rk-modo"), tempoEl = document.querySelector(".rk-tempo"), antEl = document.querySelector(".rk-ant");
-  const temMes = () => dados && dados.mes && Array.isArray(dados.rankings) && dados.rankings.some(r => Array.isArray(r.mes));
-  function falta(fim) {
-    const ms = new Date(fim) - Date.now(); if (!(ms > 0)) return "";
-    const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
-    return d ? `${d} d ${h} h` : h ? `${h} h ${m} min` : `${m} min`;
-  }
-  function mais(v, f) {
-    if (f === "nivel") { const n = Math.floor(Number(v) || 0); return "+" + n + (n === 1 ? " nível" : " níveis"); }
-    return "+" + fmt(v, f).replace(/^\$ /, "$ ");
-  }
-  const sub = document.querySelector(".rk-sub");
-  /* Painel de recompensas: cada colocação com os itens (ícone + texto). Itens separados por " | " no texto do prêmio. */
-  const prBox = document.querySelector(".rk-premios");
-  const semAcento = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-  function iconePr(t) {
-    const n = semAcento(t), P = "img/premios/";
-    let f = null, tag = false;
-    if (/vip\+/.test(n)) { f = "vipplus.png"; tag = true; }
-    else if (/\bvip\b/.test(n)) { f = "vip.png"; tag = true; }
-    else if (/^\$|\bdinheiro\b/.test(n)) f = "dinheiro.png";
-    else if (/chave.*rara|chave.*raro/.test(n)) f = "chave_rara.png";
-    else if (/chave.*incomum/.test(n)) f = "chave_incomum.png";
-    else if (/chave/.test(n)) f = "chave_normal.png";
-    else if (/lucky/.test(n)) f = "lucky_" + (/lendario/.test(n) ? "lendario" : /epico/.test(n) ? "epico" : /raro/.test(n) ? "raro" : "tradicional") + ".png";
-    else if (/moedas? wh/.test(n)) f = "moeda_wh.png";
-    else if (/pet ?coins?|moedas? de pet/.test(n)) f = "moeda_pets.png";
-    else if (/boost/.test(n)) f = /x3/.test(n) ? "boost_x3_4h.png" : /x2/.test(n) ? "boost_x2_3h.png" : /50/.test(n) ? "boost_50_3h.png" : "boost_25_3h.png";
-    else if (/rosa/.test(n)) f = "rosa.png";
-    return f ? `<span class="rk-pr-ic${tag ? " tag" : ""}"><img src="${P}${f}" alt=""></span>` : `<span class="rk-pr-ic vazio"></span>`;
-  }
-  const itensPr = t => `<ul class="rk-pr-itens">${String(t).split(/\s*\|\s*|\s+\+\s+/).filter(Boolean).map(x => `<li>${iconePr(x)}<span>${esc(x)}</span></li>`).join("")}</ul>`;
-  function painel(r, lista) {
-    if (!prBox) return;
-    const ativo = dados && dados.mes && dados.mes.premios !== false;
-    if (!ativo) { prBox.hidden = true; return; }
-    prBox.hidden = false;
-    const head = `<h3 class="rk-pr-head">🏆 <span>Recompensas<small>${esc(r.titulo || "")}${dados.mes.nome ? " · " + esc(dados.mes.nome) : ""}</small></span></h3>`;
-    const part = lista.find(t => typeof t === "string" && t.startsWith("P:"));
-    const col = lista.filter(t => !(typeof t === "string" && t.startsWith("P:")));
-    // junta colocações seguidas com o mesmo prêmio (ex.: 4º ao 10º)
-    const grupos = [];
-    col.forEach((t, i) => { const g = grupos[grupos.length - 1]; if (t && g && g.t === t) g.ate = i + 1; else if (t) grupos.push({ de: i + 1, ate: i + 1, t }); });
-    const cards = grupos.map(g => `<div class="rk-pr-card${g.de <= 3 && g.de === g.ate ? " p" + g.de : ""}"><p class="rk-pr-pos">${g.de === 1 ? "🥇" : g.de === 2 ? "🥈" : g.de === 3 && g.ate === 3 ? "🥉" : "🎖️"} ${g.de === g.ate ? g.de + "º lugar" : g.de + "º ao " + g.ate + "º lugar"}</p>${itensPr(g.t)}</div>`).join("");
-    const partCard = part ? `<div class="rk-pr-card part"><p class="rk-pr-pos">🎁 Participação</p><p class="rk-pr-nota" style="margin:0 0 .5rem">Para quem jogou pelo menos 1 hora no mês e não ganhou outro prêmio.</p>${itensPr(part.slice(2))}</div>` : "";
-    prBox.innerHTML = head + (cards || (r.id === "eventos" ? `<p class="rk-pr-vazio">As recompensas dos eventos aparecem aqui quando o primeiro evento começar.</p>` : `<p class="rk-pr-vazio">Este ranking não dá prêmio neste mês.</p>`))
-      + partCard + `<p class="rk-pr-nota">Os prêmios caem sozinhos na virada do mês: quem estiver online recebe na hora, quem estiver offline recebe ao entrar.</p>`;
-  }
-  let show = function (list, k) {
-    const r = list[k];
-    chips.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-selected", items[i].idxs.includes(k)));
-    const it = items.find(x => x.idxs.includes(k));
-    if (it && it.grupo) {
-      sub.hidden = false;
-      sub.innerHTML = it.idxs.map(i => `<button type="button" data-i="${i}" aria-selected="${i === k}" title="${esc(list[i].titulo)}">${iconeDe(list[i]) || '<span class="rk-ic-vazio"></span>'}<span>${esc(list[i].titulo)}</span></button>`).join("");
-      sub.querySelectorAll("button").forEach(b => b.addEventListener("click", () => show(list, +b.dataset.i)));
-      it.last = k;
-    } else sub.hidden = true;
-    const doMes = modo === "mes" && temMes();
-    const todosPr = dados && dados.mes && dados.mes.premios !== false && Array.isArray(r.premios) ? r.premios : [];
-    const premios = doMes ? todosPr.filter(t => !(typeof t === "string" && t.startsWith("P:"))) : [];
-    painel(r, todosPr);
-    const lista = (doMes ? r.mes : r.jogadores) || [];
-    const n = Math.min(Number(r.limite) || 10, Math.max(lista.length, premios.length));
-    const rows = Array.from({ length: n }, (_, i) => lista[i] || null);
-    // vencedores do mês passado neste ranking
-    const ant = doMes && dados.anterior && (dados.anterior.rankings || []).find(x => x.id === r.id);
-    antEl.hidden = !ant;
-    if (ant) antEl.innerHTML = `Vencedores de <b>${esc(dados.anterior.nome)}</b>: ` + ant.jogadores.slice(0, 3).map((p, i) => `${i + 1}º <b>${esc(p.nome)}</b>${p.premio ? " (" + esc(p.premio) + ")" : ""}`).join(" · ");
-    const titulo = r.grupo ? `<h3 class="rk-title">${iconeDe(r)}${esc(r.titulo)}</h3>` : "";
-    const descr = doMes && r.id === "dinheiro" ? "No mês conta o dinheiro que você GANHOU (vendas, empregos, quests, prêmios). Gastar não tira pontos. Dinheiro recebido de outros jogadores (/pay e transferências) não conta." : r.descricao;
-    board.innerHTML = titulo + (descr ? `<p class="rk-desc">${esc(descr)}</p>` : "") + (rows.length ? rows.map((p, i) => {
-      const pr = "";
-      const cls = `rk-row${i < 3 ? " p" + (i + 1) : ""}${pr ? " prize" : ""}${p ? "" : " vago"}`;
-      if (!p) return `<div class="${cls}"><span class="rk-pos">${i + 1}º</span><span class="rk-head"></span><span class="rk-name">Ninguém ainda</span><span class="rk-val"></span>${pr}</div>`;
-      const nome = String(p.nome || "?"), java = r.cabecas !== false && /^[A-Za-z0-9_]{3,16}$/.test(nome);
-      const ini = (nome.replace(/^[^A-Za-z0-9À-ú]+/, "")[0] || "?").toUpperCase();
-      const head = java ? `<img src="https://mc-heads.net/avatar/${encodeURIComponent(nome)}/36" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${esc(ini)}'))">` : esc(ini);
-      const val = doMes ? mais(p.valor, r.formato) : (p.texto || fmt(p.valor, r.formato));
-      return `<div class="${cls}"><span class="rk-pos">${i + 1}º</span><span class="rk-head">${head}</span><span class="rk-name">${esc(nome)}</span><span class="rk-val">${esc(val)}</span>${pr}</div>`;
-    }).join("") : `<p class="rk-empty">${r.vazio ? esc(r.vazio) : doMes ? "Ninguém subiu neste ranking ainda este mês." : "Ninguém neste ranking ainda."}</p>`);
-    try { localStorage.setItem("astralRk", r.id || k); } catch (e) {}
-  };
-  fetch("rankings.json?t=" + Math.floor(Date.now() / 60000), { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(d => {
-    const list = d && Array.isArray(d.rankings) ? d.rankings.filter(r => r && r.titulo) : [];
-    if (list.length && !list.some(r => r.id === "eventos")) list.push({ id: "eventos", titulo: "Eventos", formato: "numero", jogadores: [], mes: [], premios: [], vazio: "Nenhum evento ainda. Os rankings dos eventos do servidor vão aparecer aqui." });
-    dados = d;
-    if (!list.length) { board.innerHTML = `<p class="rk-empty">Os rankings aparecem aqui assim que o servidor começar a enviar os dados.</p>`; return; }
-    // rankings com o mesmo "grupo" (ex.: Habilidades) viram um botão só, com os botões de cada um embaixo
-    items = [];
-    list.forEach((r, i) => {
-      if (r.grupo) { let g = items.find(x => x.grupo === r.grupo); if (!g) items.push(g = { label: r.grupo, grupo: r.grupo, idxs: [] }); g.idxs.push(i); }
-      else items.push({ label: r.titulo, idxs: [i] });
-    });
-    chips.innerHTML = items.map(it => `<button type="button" role="tab" aria-selected="false">${esc(it.label)}</button>`).join("");
-    chips.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => show(list, items[i].last ?? items[i].idxs[0])));
-    let saved = null; try { saved = localStorage.getItem("astralRk"); } catch (e) {}
-    let k = Math.max(0, list.findIndex(r => r.id === saved));
-    if (temMes()) {
-      modoBox.hidden = false;
-      const marcaModo = () => {
-        modoBox.querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.modo === modo));
-        tempoEl.hidden = modo !== "mes";
-        tempoEl.innerHTML = `Ranking de <b>${esc(d.mes.nome || "")}</b>: conta só o que cada um subiu neste mês.`
-          + (d.mes.premios !== false ? " Os prêmios caem sozinhos na virada do mês." : "")
-          + `<span class="rk-cd" aria-live="off"><span>Termina em</span>`
-          + ["dias", "horas", "min", "seg"].map(u => `<span class="rk-cd-box"><b data-u="${u}">--</b><small>${u}</small></span>`).join("") + `</span>`;
-        tick();
-      };
-      // contador ao vivo até o fim do mês
-      const fim = new Date(d.mes.fim).getTime();
-      const tick = () => {
-        const cd = tempoEl.querySelector(".rk-cd"); if (!cd) return;
-        let ms = fim - Date.now();
-        if (!(ms > 0)) { cd.innerHTML = `<span>O mês acabou: os prêmios saem em instantes e o ranking zera.</span>`; return; }
-        const v = { dias: Math.floor(ms / 864e5), horas: Math.floor(ms % 864e5 / 36e5), min: Math.floor(ms % 36e5 / 6e4), seg: Math.floor(ms % 6e4 / 1e3) };
-        cd.querySelectorAll("b[data-u]").forEach(b => { const t = String(v[b.dataset.u]).padStart(b.dataset.u === "dias" ? 1 : 2, "0"); if (b.textContent !== t) b.textContent = t; });
-      };
-      setInterval(tick, 1000);
-      modoBox.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-        modo = b.dataset.modo; try { localStorage.setItem("astralRkModo", modo); } catch (e) {}
-        marcaModo(); show(list, k);
-      }));
-      marcaModo();
-    } else { modo = "total"; }
-    const show0 = show;
-    show = (l, i) => { k = i; show0(l, i); };
-    show(list, k);
-    if (d.atualizado) { const t = new Date(d.atualizado); if (!isNaN(t)) upd.textContent = "Atualizado em " + t.toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" }) + "."; }
-  }).catch(() => { board.innerHTML = `<p class="rk-empty">Não deu para carregar os rankings agora. Tente de novo em alguns minutos.</p>`; });
-  /* Formato do rankings.json:
-     { "atualizado": "2026-11-05T12:00:00Z",
-       "rankings": [ { "id": "tempo", "titulo": "Tempo jogado", "formato": "tempo" (minutos) | "dinheiro" | "nivel" | "numero",
-                       "descricao": "opcional", "limite": 10,
-                       "jogadores": [ { "nome": "Steve", "valor": 1234 }, ... ] } ] } */
-})();
-
-/* Fecha o menu do celular ao escolher um item */
-document.querySelectorAll(".menu .nav a").forEach(a => a.addEventListener("click", () => a.closest("details").open = false));
-
-/* Céu de estrelas em pixel com paralaxe: ao rolar, cada camada se move numa velocidade */
-(() => {
-  const c = document.getElementById("stars"), ctx = c.getContext("2d");
-  const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.getAttribute("data-animacao") === "desligada";
-  let stars = [], w = 0, h = 0, seed = 7, running = false, queued = false;
-  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const NEB = [{ x: .82, y: .3, r: .55, d: .12, c: "124,58,237", a: .26 }, { x: .12, y: .85, r: .4, d: .3, c: "95,216,203", a: .08 }, { x: .5, y: .05, r: .35, d: .45, c: "185,155,255", a: .1 }];
-  function size() {
-    const dpr = Math.min(devicePixelRatio || 1, 2);
-    w = c.clientWidth; h = c.clientHeight; c.width = w * dpr; c.height = h * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    seed = 7; stars = Array.from({ length: Math.round(w * h / 2400) }, () => {
-      const d = [.08, .22, .45][Math.floor(rnd() * 3)];
-      return { x: Math.floor(rnd() * w / 3) * 3, y: rnd() * h, s: d > .4 ? (rnd() < .35 ? 4 : 2) : (rnd() < .5 ? 2 : 1), p: rnd() * 6.28, v: rnd() < .25, d };
-    });
-  }
-  function render(t) {
-    const calm = still(), sy = calm ? 0 : Math.max(0, scrollY);
-    ctx.clearRect(0, 0, w, h);
-    for (const n of NEB) {
-      const cy = n.y * h + sy * n.d, rad = n.r * Math.max(w, h);
-      const g = ctx.createRadialGradient(n.x * w, cy, 0, n.x * w, cy, rad);
-      g.addColorStop(0, `rgba(${n.c},${n.a})`); g.addColorStop(1, `rgba(${n.c},0)`);
-      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-    }
-    for (const s of stars) {
-      const a = calm ? .8 : .4 + .6 * Math.abs(Math.sin(t / 1400 + s.p));
-      const y = Math.floor(((s.y + sy * s.d) % h + h) % h / 3) * 3;
-      ctx.globalAlpha = a; ctx.fillStyle = s.v ? "#b99bff" : "#e6e2ff";
-      ctx.fillRect(s.x, y, s.s, s.s);
-      if (s.s === 4) { ctx.globalAlpha = a * .5; ctx.fillRect(s.x - 3, y + 1, 2, 2); ctx.fillRect(s.x + 5, y + 1, 2, 2); ctx.fillRect(s.x + 1, y - 3, 2, 2); ctx.fillRect(s.x + 1, y + 5, 2, 2); }
-    }
-    ctx.globalAlpha = 1;
-  }
-  function loop(t) { render(t); running = !still(); if (running) setTimeout(() => requestAnimationFrame(loop), 120); }
-  size(); loop(performance.now());
-  addEventListener("scroll", () => { if (!running || queued) return; queued = true; requestAnimationFrame(t => { queued = false; render(t); }); }, { passive: true });
-  addEventListener("resize", () => { size(); render(performance.now()); });
-  addEventListener("astralprefs", () => { if (!running) loop(performance.now()); });
-  addEventListener("hashchange", () => setTimeout(() => { size(); render(performance.now()); }, 0));
-})();
-
-/* Modo editor: só carrega para quem entrou com a chave (ver Wiki → Área do editor) */
-try { if (localStorage.getItem("astralGH")) { const s = document.createElement("script"); s.src = "editor-inicio.js?v=" + Date.now(); s.className = "ed-ui"; document.body.appendChild(s); } } catch (e) {}
-</script>
-
-
-
-
-
-
-
-
-
-
-
-
+<script src="js/inicio.js"></script>
+<script src="js/rankings.js"></script>
+<script src="js/cena.js"></script>
+<script src="editor-inicio.js"></script>
 </body></html>

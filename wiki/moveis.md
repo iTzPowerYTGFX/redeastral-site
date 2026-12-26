@@ -2,16 +2,15 @@
 
 Móveis 3D de taverna e da loja de poções: sentar, baús, luz e decoração.
 
-<!-- busca: astralfurniture, movel, moveis, furniture, decoracao, lojamoveis -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
+<!-- busca: astralfurniture, movel, moveis, furniture, decoracao, lojamoveis, móveis, cadeira, mesa, taverna, poções, decoração -->
+
+**No jogo:** `/moveis loja`
+
+![A loja de móveis](midia/menus/moveis.webp)
 
 ## Como conseguir
 
-Os móveis são vendidos no **NPC de móveis** (ou `/moveis loja`). Escolha a categoria e o móvel.
-
-No **Java**: clique esquerdo compra 1, clique direito compra 8.
-
-No **Bedrock**: toque no móvel e escolha a quantidade.
+Os móveis são vendidos no **NPC de móveis** (ou `/moveis loja`). Escolha a categoria, toque no móvel e diga a quantidade; o total aparece antes de confirmar.
 
 Quase todos também têm **receita na bancada de trabalho**. Abra o livro de receitas e procure pelo nome.
 
@@ -36,8 +35,10 @@ Para construir encostado num móvel, segure Shift com o bloco na mão.
 - **Bancos, banquinhos e poltrona**: sentar (Shift para levantar).
 - **Barris, estantes, armários e balcões**: baú. Os itens ficam guardados no móvel.
 - **Bancada do Alquimista**: abre uma mesa de trabalho.
-- **Caldeirão**: troca a cor da poção. **Lampião**: acende/apaga. **Grimório**: abre/fecha o livro.
-- Velas, frascos, lampião e cristal dão **luz**.
+- **Caldeirão**: troca a cor da poção.
+- **Lampião**: acende e apaga.
+- **Grimório**: abre e fecha o livro.
+- **Velas, frascos, lampião e cristal**: dão **luz**.
 
 Quebrar um móvel com baú derruba tudo o que estava dentro.
 
@@ -48,7 +49,3 @@ Quebrar um móvel com baú derruba tudo o que estava dentro.
 - `/moveis info`: mostra o dono do móvel na sua mira
 
 Atalhos: `/movel`, `/lojamoveis`
-
-## Atalhos no jogo
-
-- Abrir a loja de móveis: `/moveis loja`

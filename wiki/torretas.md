@@ -1,70 +1,113 @@
 # Torretas
 
-Defenda sua base com torretas: arquitetura, peças e munição.
+Defenda sua base com torretas: planta, peças, montagem e munição.
 
-<!-- busca: astraltorretas, torreta, canhao, canhoes, turrets -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
+<!-- busca: astraltorretas, torreta, canhao, canhoes, turrets, planta, torretas, canhão, defesa, oficina, peças, munição, tesla, morteiro -->
 
-## Como funciona
+**No jogo:** `/torretas` · `/torretas oficina`
+
+animacao: midia/torretas/torretas.mp4
+
+## Como montar
 
 Fale com o **Mecânico Chefe dos Canhões** no lobby ou use `/torretas`.
 
-1. Compre a **Arquitetura** (planta azul) da torreta na **Loja de Arquiteturas**.
-2. Clique direito no chão: aparece o modelo azul (fantasma) da torreta.
-3. Clique nele para ver as peças que faltam e entregar as que você tem.
-4. Com todas as peças, a torreta monta sozinha. Clique direito nela para configurar.
+1. Compre a **planta** da torreta na aba **Plantas**.
+2. Clique direito no chão: a planta se abre no ar, com o desenho da torreta.
+3. Clique na planta: o menu mostra as **6 peças** que ela pede. Toque numa peça para **fabricar ali mesmo** ou ver onde encontrar.
+4. Com tudo pronto, aperte **Montar**: a planta se enrola, as peças voam para dentro e a torreta nasce no lugar.
 
-Uma torreta precisa ficar a **50 blocos** de qualquer outra torreta ou arquitetura.
+Dá para **guardar as peças na planta** aos poucos. **Desmontar** devolve tudo.
 
-Ela **nunca ataca** você, seus amigos da torreta, sua guilda, seus **pets** nem suas **waifus**.
+Uma torreta precisa ficar a **50 blocos** de qualquer outra torreta ou planta.
+
+::: lado
+animacao: midia/torretas/montando.mp4
++++
+![A planta mostra as peças que faltam (exemplo)](midia/menus/torretas-montar.webp)
+:::
 
 ## Tipos de torreta
 
-- **Carbonizante**: tiro direto. **Morteiro**: tiro em arco que explode. **Canhão Curador**: cura aliados.
-- **Lentidão**: deixa os inimigos lentos (sem munição).
-- **Tesla**: raio que pula entre inimigos. **Gelo**: congela. **Lança-chamas**: fogo em cone.
+- **Carbonizante**: seis canos girando, tiro rápido.
+- **Morteiro**: tiro em arco que explode.
+- **Canhão Curador**: cura aliados.
+- **Lentidão**: deixa os inimigos lentos.
+- **Tesla**: raio que pula entre inimigos.
+- **Gelo**: congela.
+- **Lança-chamas**: fogo em cone.
 
-Na configuração você escolhe os **alvos** (jogadores, monstros, animais...), liga/desliga, adiciona amigos e coloca munição.
+A cabeça vira para o alvo. As **estrelas** na base são o nível. Luz **verde**: pronta. Luz **vermelha**: sem munição. Cano baixo e luz apagada: desligada.
 
-## Peças: receitas e preço
+Clique direito nela para abrir o **painel**: vida e nível em cima, a torreta girando do lado e os botões de ligar, **munição**, **melhorar**, alvos, prioridade e amigos.
 
-Fabrique na **Oficina de Peças** (`/torretas oficina`) ou compre pronta em **Comprar peças** (`/torretas comprar`).
+Em **Prioridade** você escolhe em quem ela atira primeiro: o mais perto, o com menos vida ou o mais forte.
 
-Engrenagem Reforçada: 8x Barra de Ferro, 2x Lingote de Zinco • pronta: $25.000
+**Nome** muda o que aparece em cima dela. **Recolher** devolve a torreta com o nível, as opções e a munição (precisa estar com a vida cheia).
 
-- **Placa Blindada**: 2x Bloco de Ferro, 2x Lingote de Titânio • pronta: $60.000
+Ela **nunca ataca** você, seus amigos da torreta, sua guilda, seus **pets** nem suas **waifus**.
 
-Cano de Disparo: 12x Barra de Ferro, 8x Barra de Cobre • pronta: $30.000
+![O painel da torreta (os números são de exemplo)](midia/menus/torretas-painel.webp)
 
-- **Circuito de Mira**: 32x Redstone, 4x Barra de Ouro, 1x Lingote de Prata • pronta: $45.000
-- **Mola de Recarga**: 6x Barra de Ferro, 4x Bola de Slime • pronta: $20.000
-- **Lente de Precisão**: 8x Vidro, 4x Fragmento de Ametista, 1x Safira • pronta: $50.000
-- **Núcleo de Energia**: 2x Diamante, 2x Bloco de Redstone, 2x Rubi, 1x Lingote de Urânio • pronta: $150.000
-- **Bobina Tesla**: 4x Bloco de Cobre, 2x Para-raios, 2x Lingote de Prata • pronta: $80.000
-- **Cristal Criogênico**: 8x Gelo Azul, 4x Cristais de Prismarinho, 2x Safira • pronta: $70.000
-- **Tanque de Combustível**: 8x Pó de Blaze, 4x Bloco de Carvão, 4x Bloco de Magma, 1x Rubi • pronta: $65.000
+## Peças raras
 
-Tubo de Morteiro: 1x Bloco de Ferro, 4x TNT, 1x Lingote de Titânio • pronta: $55.000
+Cada torreta pede **1 peça rara** só dela. Não dá para fabricar nem comprar: é preciso **explorar**.
 
-- **Cristal Restaurador**: 2x Maçã Dourada, 8x Fatia de Melancia Reluzente, 1x Diamante Rosa • pronta: $90.000
+| Peça | Torreta | Onde procurar |
+|---|---|---|
+| **Motor Giratório** | Carbonizante | Navios naufragados, ruínas no fundo do mar e tesouros enterrados. O Guardião-Mestre também pode soltar. |
+| **Culatra Pesada** | Morteiro | Postos de saqueadores e mansões da floresta. O Devastador também pode soltar. |
+| **Válvula Vital** | Canhão Curador | Templos da selva e pirâmides do deserto. Bruxas às vezes carregam uma. |
+| **Cronômetro Temporal** | Lentidão | Cidades ancestrais e fortalezas do portal do End. O Sentinela (Warden) costuma guardar um. |
+| **Capacitor de Alta Tensão** | Tesla | Câmaras do Desafio: nos cofres (o Cofre Sombrio tem mais chance) e nos baús. O Vórtice (Breeze) também pode soltar. |
+| **Compressor Glacial** | Gelo | Porões de iglu, casas das vilas nevadas e a câmara de gelo da cidade ancestral. Errantes raramente soltam. |
+| **Queimador Infernal** | Lança-chamas | Fortalezas e bastiões do Nether. Também em portais em ruínas, com Piglins Bárbaros e, bem raro, com Blazes. |
+
+Criaturas de gerador ou de ovo não soltam peça rara.
+
+## Peças que se fabricam
+
+Fabrique tocando na peça dentro da planta, ou na aba **Oficina** (`/torretas oficina`).
+
+- **Placa Blindada**: 4x Bloco de Ferro, 2x Lingote de Titânio, 1x Fragmento de Netherite
+- **Base Reforçada**: 3x Placa Blindada, 64x Ardosiabissal Polida, 16x Obsidiana, 8x Lingote de Zinco
+- **Engrenagem Reforçada**: 2x Bloco de Ferro, 4x Bloco de Cobre, 6x Lingote de Zinco
+- **Circuito de Mira**: 8x Bloco de Redstone, 4x Comparador, 4x Lingote de Prata, 2x Fragmento de Eco
+- **Mola de Recarga**: 4x Vara de Vórtice, 2x Bloco de Slime, 1x Bloco de Ferro
+- **Lente de Precisão**: 1x Luneta, 4x Bloco de Ametista, 2x Vara do End, 3x Safira
+- **Núcleo de Energia**: 2x Bloco de Diamante, 4x Lingote de Urânio, 4x Rubi, 8x Vara de Blaze
+- **Cano de Disparo**: 1x Bloco de Ferro, 2x Bloco de Cobre, 1x Lingote de Titânio
+- **Tubo de Morteiro**: 8x Bloco de Ferro, 4x Lingote de Titânio, 16x TNT, 1x Alto-forno
+- **Bobina Tesla**: 8x Bloco de Cobre, 4x Para-raios, 4x Lingote de Prata, 2x Vara de Vórtice
+- **Cristal Criogênico**: 16x Gelo Azul, 16x Cristais de Prismarinho, 2x Safira
+- **Tanque de Combustível**: 1x Balde de Lava, 8x Vara de Blaze, 16x Bloco de Magma, 2x Rubi
+- **Cristal Restaurador**: 4x Maçã Dourada, 4x Lágrima de Ghast, 2x Diamante Rosa
+- **Emissor de Pulso**: 2x Casco de Shulker, 8x Bloco de Ametista, 4x Olho de Ender, 2x Safira
+
+![As plantas e as peças](midia/torretas/pecas.webp)
 
 ## Munição
 
-Compre no botão **Munições** do Mecânico (`/torretas municoes`): cada compra vem com **384**.
+Cada torreta usa a **sua** munição, com desenho próprio. Todas gastam 1 por tiro.
 
-Para colocar: clique direito na torreta → **Munição**.
+Dá para **fabricar** na aba **Munição** (`/torretas municoes`) ou no painel da torreta, em **Munição** → Fabricar. Também dá para comprar pronta.
+
+Para colocar: clique na torreta → **Munição** → **Colocar**.
+
+| Munição | Torreta | Faz | Ingredientes |
+|---|---|---|---|
+| **Cinta de Balas** | Carbonizante | 128 | 4 Barras de Ferro, 8 Barras de Cobre, 6 Pólvoras |
+| **Granada de Morteiro** | Morteiro | 32 | 4 Barras de Ferro, 8 Pólvoras, 4 Redstones |
+| **Ampola de Cura** | Canhão Curador | 32 | 4 Vidros, 2 Fatias de Melancia Reluzente, 4 Fragmentos de Ametista |
+| **Ampulheta de Areia Lenta** | Lentidão | 64 | 8 Areias, 4 Fragmentos de Ametista, 2 Barras de Ouro |
+| **Célula Tesla** | Tesla | 64 | 8 Barras de Cobre, 12 Redstones, 4 Pós de Pedra Luminosa |
+| **Cartucho de Gelo** | Gelo | 64 | 4 Gelos Compactados, 4 Cristais de Prismarinho, 2 Barras de Ferro |
+| **Galão de Combustível** | Lança-chamas | 64 | 12 Carvões, 2 Cremes de Magma, 2 Barras de Ferro |
 
 ## Comandos
 
-- `/torretas`: menu (arquiteturas, oficina, peças, munição, suas torretas)
+- `/torretas`: menu (plantas, oficina, munição, suas torretas)
 - `/torretas oficina`: fabricar peças
-- `/torretas comprar`: comprar peças prontas
 - `/torretas receitas`: receitas de todas as peças no chat
-- `/torretas municoes`: comprar munição
-- `/torretas lista`: onde estão suas torretas e arquiteturas
-
-## Atalhos no jogo
-
-- Abrir Torretas: `/torretas`
-- Oficina de Peças: `/torretas oficina`
-- Comprar peças: `/torretas comprar`
+- `/torretas municoes`: fabricar ou comprar munição
+- `/torretas lista`: onde estão suas torretas e plantas

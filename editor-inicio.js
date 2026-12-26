@@ -12,25 +12,29 @@
   /* ---------- o que pode ser editado ---------- */
   // Textos soltos (uma linha = Enter não quebra linha)
   const EDITABLE = [
-    [".hero .eyebrow", 1], [".hero h1", 1], [".hero .lead", 0], [".hero .st-title", 1],
-    [".block-head .eyebrow", 1], [".block-head h2", 1], [".block-head .lead", 0],
-    [".feat h3", 1], [".feat > p", 0], [".feat .more", 1],
-    [".panel > .lead", 0], [".steps li > div", 0], [".panel .note", 0], ["#primeiros-passos > .wrap > .note", 0],
-    [".rules h3", 1], [".rules li", 0],
-    [".punish > div", 0],
-    [".tier h3", 1], [".tier p", 0], [".shop-foot .note", 0],
+    // página inicial
+    [".topo h1", 1], [".t2", 1], [".sub", 1], [".lead", 0], [".srv-nm", 1], ["#ult-update > h3", 1], ["#ult-todas", 1],
+    [".est h3", 1], [".est-tx > p", 0], [".est .cmd", 1], [".mini-pe", 0],
+    [".carta > h3", 1], [".carta > p", 0], [".raras li", 1],
+    [".nivel h3", 1], [".nivel .alt", 1], [".min-tx > p", 0],
+    [".regioes b", 1], [".chefe-n", 1], [".chefes small", 1], [".seis li > span", 1],
+    // as outras páginas
+    [".steps li > div", 0], [".folha .note:not(.rk-upd)", 0], [".kv dt", 1], [".consoles th", 1], [".consoles td", 0],
+    [".sis a > span", 1], [".sis a > small", 1],
+    [".rules h3", 1], [".rules li", 0], [".punish > div", 0], [".tier h3", 1], [".tier p", 0],
     [".faq summary", 1], [".faq details p", 0],
     ["footer .legal h3", 1], ["footer .legal p", 0],
     [".rede-txt strong", 1], [".rede-txt small", 0], [".rede-cta", 1],
-    // botões e menu
-    [".hero-cta .btn", 1], [".shop-foot .btn", 1], [".top .nav a", 1], [".tab", 1], ["#home-search button", 1]
+    // botões e menu (na janela Menu o nome fica num <span>, ao lado do ícone)
+    ["main .bt:not([data-copia])", 1], [".tab", 1], [".top .nav a", 1], [".mj-grade a > span", 1]
   ];
   // Listas onde dá para adicionar e remover itens
   const LISTS = [
-    [".features", "cartão"], [".rules ol", "regra"], [".punish", "punição"], [".shop", "VIP"],
-    [".faq", "pergunta"], ["#primeiros-passos .steps", "passo"],
-    ["#p-java .steps", "passo"], ["#p-bedrock .steps", "passo"], ["#p-consoles .steps", "passo"]
+    [".cartas", "cartão"], [".rua", "minigame"], [".regioes", "região"], [".chefes", "chefe"], [".sis", "sistema"],
+    [".rules ol", "regra"], [".punish", "punição"], [".shop", "VIP"], [".faq", "pergunta"], [".steps", "passo"]
   ];
+  // Partes que seguram a página: dá para mexer no que está dentro delas, mas não apagar nem usar de alvo
+  const FIXOS = "main > section, .casa, .casa > section, .terra, .terra > *, .larg, .folha, .cab, .capa, .cena, .cena *, .topo-txt, .topo-oi, .srvs, .novas-g, .placar-g, .cartas, .mina-corpo, .mina-corpo > *, .niveis, .niveis > li, .abismo-topo, .abismo-b, .abismo-b > *, .abismo-g, .barriga, .panel, .rk-layout, #anuncios, #anuncios *, #anuncios-pontos, #ult-update, .ult-l, #upd-dlg, #upd-dlg *, #conta, #podio, #podio *, .top, .top *, .menu-jogo, .menu-jogo *";
 
   /* ---------- GitHub ---------- */
   const API = "https://api.github.com";
@@ -62,9 +66,9 @@
   style.textContent = `
   .ed-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: #1b1438; border-top: 2px solid #7c3aed;
     padding: .625rem max(16px, env(safe-area-inset-right, 0px)) calc(.625rem + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
-    display: flex; flex-direction: column; gap: .4rem; font: 600 .9375rem "Atkinson Hyperlegible", system-ui, sans-serif; color: #f1eeff; }
-  .ed-bar strong { font-family: "Chakra Petch", system-ui, sans-serif; margin-right: .25rem; }
-  .ed-bar .grow { flex: 1; min-width: 8rem; color: #b2abd3; font-weight: 400; font-size: .875rem; }
+    display: flex; flex-direction: column; gap: .4rem; font: 600 .9375rem "Nunito", system-ui, sans-serif; color: #f1eeff; }
+  .ed-bar strong { font: 400 1.25rem/1 "Jersey 15", system-ui, sans-serif; color: #ffc94a; margin-right: .25rem; }
+  .ed-bar .grow { flex: 1 1 16rem; min-width: 12rem; color: #b2abd3; font-weight: 400; font-size: .875rem; }
   .ed-bar .grow.ok { color: #5fd8cb; } .ed-bar .grow.err { color: #ffb547; }
   .ed-bar button, .ed-bar a { padding: .4rem .75rem; border-radius: 6px; border: 1px solid #2e2853; background: #151229; color: #f1eeff; font-family: inherit; font-size: .875rem; font-weight: 700; cursor: pointer; text-decoration: none; }
   .ed-bar .acc { background: #7c3aed; border-color: #7c3aed; color: #fff; }
@@ -78,7 +82,7 @@
   body.ed-on { padding-bottom: 10rem; }
   .ed-sel { outline: 2px solid #5fd8cb !important; outline-offset: 3px; }
   body.ed-on [data-ed] { outline: 1px dashed color-mix(in srgb, #b99bff 55%, transparent); outline-offset: 3px; border-radius: 3px; cursor: text; }
-  body.ed-on .btn[aria-disabled="true"] { pointer-events: auto; cursor: text; }
+  body.ed-on .bt[aria-disabled="true"] { pointer-events: auto; cursor: text; }
   .ed-linkbox { display: inline-flex; align-items: center; gap: .35rem; font-weight: 400; color: #b2abd3; }
   .ed-linkbox input { min-width: 12rem; }
   body.ed-on [data-ed]:focus { outline: 2px solid #b99bff; background: color-mix(in srgb, #7c3aed 12%, transparent); }
@@ -88,7 +92,9 @@
   .ed-add { display: block; margin: .75rem 0 0; padding: .45rem .9rem; border-radius: 6px; border: 1px dashed #b99bff; background: transparent; color: #b99bff; font: 700 .875rem system-ui; cursor: pointer; }
   .ed-href { position: absolute; left: .75rem; right: .75rem; bottom: -1.1rem; z-index: 5; display: flex; gap: .25rem; align-items: center; background: #1b1438; border: 1px solid #7c3aed; border-radius: 6px; padding: .2rem .4rem; font: 600 .75rem system-ui; color: #b99bff; }
   .ed-href input { flex: 1; min-width: 0; background: transparent; border: 0; color: #f1eeff; font: .8125rem system-ui; }
-  body.ed-on .feat.ed-item { margin-bottom: 1.25rem; }
+  :is(.cartas, .rua, .sis) > li > .ed-del { top: -.5rem; right: -.4rem; transform: none; }
+  :is(.regioes, .chefes) > li > .ed-del { top: .4rem; right: .4rem; transform: none; }
+  body.ed-on .menu-jogo[open]:not(:modal) { position: fixed; inset: 4.5rem 0 9rem; margin: auto; z-index: 39; }
   .ed-rz { position: fixed; z-index: 45; width: 20px; height: 20px; border-radius: 50%; background: #7c3aed; border: 2px solid #fff; cursor: ew-resize; touch-action: none; box-shadow: 0 0 0 4px rgba(124,58,237,.35); }
   .ed-mv { position: fixed; z-index: 60; background: #5fd8cb; color: #06221f; border: 0; border-radius: 6px; padding: .2rem .5rem; font: 700 .75rem system-ui; cursor: grab; touch-action: none; user-select: none; box-shadow: 0 2px 8px rgba(0,0,0,.45); }
   .ed-mv-ind { position: fixed; z-index: 59; background: #5fd8cb; border-radius: 3px; pointer-events: none; box-shadow: 0 0 0 3px rgba(95,216,203,.3); }
@@ -192,10 +198,11 @@
     histPush({ nome, desfazer() { a.els.forEach((el, i) => porAttrs(el, a.antes[i])); }, refazer() { a.els.forEach((el, i) => porAttrs(el, depois[i])); } });
   }
   // textos: o Ctrl+Z do navegador desfaz a digitação; ao sair do texto, a edição inteira vira um passo
+  const rotulo = a => a.querySelector(":scope > span") || a;
   function gemeos(el) {
-    if (!el.matches(".top .nav a")) return [el];
-    const key = el.dataset.tab !== undefined ? `[data-tab="${el.dataset.tab}"]` : (el.classList.contains("wiki") ? ".wiki" : null);
-    return key ? [...document.querySelectorAll(".top .nav a" + key)] : [el];
+    const a = el.closest(".nav a"); if (!a) return [el];
+    const key = a.dataset.tab ? `[data-tab="${a.dataset.tab}"]` : (a.classList.contains("wiki") ? ".wiki" : null);
+    return key ? [...document.querySelectorAll(".nav a" + key)].map(rotulo) : [el];
   }
   const htmlLimpo = el => { const c = el.cloneNode(true); c.querySelectorAll(".ed-ui").forEach(x => x.remove()); return c.innerHTML; };
   function porHtml(el, html) {
@@ -259,7 +266,7 @@
         if (h && !/^\s*(javascript|data|vbscript):/i.test(h)) e.setAttribute("href", h);
         if (/^https?:/i.test(h)) { e.setAttribute("target", "_blank"); e.setAttribute("rel", "noopener"); }
       }
-      if (tag === "span") { if (n.classList.contains("mono")) e.className = "mono"; if (n.dataset.cfg) e.setAttribute("data-cfg", n.dataset.cfg); }
+      if (tag === "span") { const cl = ["mono", "cmd", "porta"].filter(c => n.classList.contains(c)).join(" "); if (cl) e.className = cl; if (n.dataset.cfg) e.setAttribute("data-cfg", n.dataset.cfg); }
       sanitizeInto(n, e, doc); dst.appendChild(e);
     }
     while (dst.lastChild && dst.lastChild.nodeName === "BR") dst.removeChild(dst.lastChild);
@@ -280,6 +287,8 @@
       el.removeAttribute("aria-current");
       if (el.tagName === "SECTION" && el.classList.contains("block")) { el.removeAttribute("hidden"); el.classList.remove("tab-page"); }
       if (el.tagName === "DETAILS") el.removeAttribute("open");
+      if (el.tagName === "VIDEO" && el.dataset.src) { el.removeAttribute("src"); el.classList.remove("toca"); if (!el.getAttribute("class")) el.removeAttribute("class"); }
+      if (el.dataset.vivo) { el.setAttribute("src", el.dataset.vivo); el.removeAttribute("data-vivo"); }
     }
     return c;
   }
@@ -301,17 +310,6 @@
       dirty = true; msg("Item removido. Clique em Salvar para gravar. (Ctrl+Z desfaz)");
     });
     item.appendChild(del);
-    if (item.matches("a.feat")) {
-      const box = document.createElement("label");
-      box.className = "ed-href ed-ui"; box.setAttribute("contenteditable", "false");
-      box.innerHTML = `Link:<input type="text" spellcheck="false">`;
-      const inp = box.querySelector("input"); inp.value = item.getAttribute("href") || "";
-      inp.addEventListener("input", () => { histAbrir("link-cartao", [item]); item.setAttribute("href", inp.value.trim() || "wiki.html"); dirty = true; });
-      inp.addEventListener("change", () => histFechar("link-cartao", "link"));
-      inp.addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); inp.focus(); });
-      box.addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); });
-      item.appendChild(box);
-    }
     EDITABLE.forEach(([sel, single]) => item.querySelectorAll(sel).forEach(el => makeEditable(el, single)));
     if (item.matches("li") && item.closest(".rules")) makeEditable(item, 0);
     if (item.matches(".punish > div")) makeEditable(item, 0);
@@ -364,7 +362,7 @@
         <label class="ed-op" id="ed-ef-brilho" title="Brilho em volta das letras (duplo clique volta a 0%)">Brilho <input type="range" data-ef="brilho" min="0" max="100" step="5" value="0"><b>0%</b><input type="color" id="ed-ef-cor2" data-cor="brilho" value="#b99bff" title="Cor do brilho"></label>
         <label class="ed-op" id="ed-ef-fundo" hidden title="Opacidade e desfoque valem só para a imagem/vídeo de fundo"><input type="checkbox"> só no fundo</label>
       </span>
-      <label class="ed-linkbox" id="ed-linkbox" hidden>Link do botão: <input type="text" id="ed-href" spellcheck="false" placeholder="#regras, wiki.html#captura ou https://…"></label>
+      <label class="ed-linkbox" id="ed-linkbox" hidden>Link: <input type="text" id="ed-href" spellcheck="false" placeholder="#regras, wiki.html#captura ou https://…"></label>
       <button type="button" id="ed-b" title="Negrito">Negrito</button>
       <button type="button" id="ed-l" title="Link no texto selecionado">Link</button>
       <button type="button" id="ed-ul" title="Tirar link do texto selecionado">Tirar link</button>
@@ -432,7 +430,7 @@
       histAbrir("link-botao", [a]);
       a.setAttribute("href", e.target.value.trim() || "#"); a.setAttribute("data-ed-href", "1"); dirty = true;
     });
-    msg("Clique em qualquer coisa: texto marcado para escrever, bolinha para o tamanho, \"✥ Mover\" para mudar de lugar.");
+    msg("Clique em qualquer coisa: texto marcado para escrever, bolinha para o tamanho, \"✥ Mover\" para mudar de lugar. Num cartão, o link aparece aqui embaixo.");
   }
 
   /* ---------- comportamento durante a edição ---------- */
@@ -440,6 +438,9 @@
     if (!editing) return;
     const a = e.target.closest("a");
     if (a && !a.closest(".ed-ui") && a.closest("main")) e.preventDefault();
+    if (a && a.closest(".mj-grade") && e.target.closest("[data-ed]")) { e.preventDefault(); e.stopPropagation(); }
+    // na barra do topo, clicar no nome já abre a página dele (e deixa o nome pronto para escrever)
+    if (a && a.closest(".top .nav") && a.dataset.tab !== undefined) { e.preventDefault(); if (decodeURIComponent(location.hash.slice(1)) !== a.dataset.tab) { location.hash = a.dataset.tab; setTimeout(() => { a.focus({ preventScroll: true }); const sl = document.getSelection(); sl.selectAllChildren(a); sl.collapseToEnd(); selectEl(a); }, 60); } }
     if (e.target.closest(".faq summary")) e.preventDefault();
   }, true);
   document.addEventListener("keydown", e => {
@@ -469,10 +470,7 @@
     if (!el) return;
     dirty = true; el.setAttribute("data-ed-changed", "1");
     // o menu existe duas vezes (computador e celular): o mesmo item muda nos dois
-    if (el.matches(".top .nav a")) {
-      const key = el.dataset.tab !== undefined ? `[data-tab="${el.dataset.tab}"]` : (el.classList.contains("wiki") ? ".wiki" : null);
-      if (key) document.querySelectorAll(".top .nav a" + key).forEach(o => { if (o !== el) { o.innerHTML = el.innerHTML; o.setAttribute("data-ed-changed", "1"); } });
-    }
+    gemeos(el).forEach(o => { if (o !== el) { o.innerHTML = htmlLimpo(el); o.setAttribute("data-ed-changed", "1"); } });
   }, true);
   addEventListener("beforeunload", e => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
 
@@ -500,7 +498,7 @@
   const mvTip = document.createElement("div"); mvTip.className = "ed-mv-tip ed-ui"; mvTip.hidden = true;
   document.body.append(mvH, mvInd, mvTip);
   let mvDrag = null;
-  const isWrapper = el => !el || el.matches("html, body, main, header, footer, script, style, .ed-ui") || !el.closest("main, header, footer");
+  const isWrapper = el => !el || el.matches("html, body, main, header, footer, dialog, script, style, .ed-ui, main > section, .casa, .casa > section, .terra, .terra > *, .larg, .folha, .capa, .cena, .cena *, .mina-corpo, .mina-corpo > *, .niveis, .abismo-topo, .abismo-b") || !el.closest("main, header, footer, #menu-jogo");
   function mvTarget(x, y) {
     const M = mvDrag.el;
     const hit = document.elementsFromPoint(x, y).find(n => !(n.closest && n.closest(".ed-ui")));
@@ -556,11 +554,11 @@
       el.setAttribute("data-ed-pos", "1"); dirty = true;
       msg("Movido livre. Clique em Salvar para gravar. (Duplo clique no ✥ Mover volta para a posição original.)", "ok");
     } else if (d) {
-      const nos = el.matches(".top .nav a") ? [...new Set([el, ...document.querySelectorAll(".top nav.nav > a")])] : [el];
+      const nos = el.matches(".nav a") ? [...new Set([el, ...document.querySelectorAll("nav.nav > a")])] : [el];
       const antesMv = histPosicoes(nos), flags = nos.map(n => n.hasAttribute("data-ed-moved"));
       d.t.parentElement.insertBefore(el, d.after ? d.t.nextSibling : d.t);
       el.setAttribute("data-ed-moved", "1"); dirty = true;
-      if (el.matches(".top .nav a")) espelharMenu(el.closest(".nav"));
+      if (el.matches(".nav a")) espelharMenu(el.closest(".nav"));
       histPosFim(antesMv, "mover");
       if (window.astralAjustaMenu) window.astralAjustaMenu();
       msg("Movido. Clique em Salvar para gravar (Cancelar desfaz tudo).", "ok");
@@ -578,7 +576,7 @@
     const m = (el.style.translate || "").match(/(-?[\d.]+)px(?:\s+(-?[\d.]+)px)?/);
     return m ? { x: +m[1], y: +(m[2] || 0) } : { x: 0, y: 0 };
   }
-  const outer = el => !el || el === document.body || el === document.documentElement || el.matches("main, header, footer, .ed-ui");
+  const outer = el => !el || el === document.body || el === document.documentElement || el.matches("main, header, footer, dialog, .casa, .ed-ui");
   let linkTarget = null;
   function showLinkBox(a) {
     const box = bar.querySelector("#ed-linkbox"); if (!box) return;
@@ -652,11 +650,11 @@
   function mostrarFundo(el) {
     const b = bar.querySelector("#ed-fundo"); if (!b) return;
     const m = midiaDe(el);
-    b.hidden = !m || !m.parentElement || outer(m.parentElement) || m.parentElement.matches("main > section, .wrap");
+    b.hidden = !m || !m.parentElement || outer(m.parentElement) || m.parentElement.matches(FIXOS);
     if (!b.hidden) b.textContent = m.classList.contains("fundo") ? "Tirar do fundo" : "Usar como fundo";
   }
   /* opacidade e desfoque de qualquer elemento (ou só da imagem/vídeo de fundo do balão) */
-  const podeOpacidade = el => !!el && !outer(el) && !el.closest(".ed-ui") && !el.matches(".top, .wrap");
+  const podeOpacidade = el => !!el && !outer(el) && !el.closest(".ed-ui") && !el.matches(".top, .larg, .terra, .terra > *, .mina-corpo, .mina-corpo > *");
   const BLUR_MAX = 20; // 100% = 20px
   function alvoEfeito() {
     const el = hzEl; if (!podeOpacidade(el)) return null;
@@ -719,28 +717,33 @@
   const chaveLink = a => a.dataset.tab !== undefined ? "t:" + a.dataset.tab : a.classList.contains("wiki") ? "wiki" : "h:" + a.getAttribute("href");
   function espelharMenu(origem) {
     const ordem = [...origem.querySelectorAll(":scope > a")].map(chaveLink);
-    document.querySelectorAll(".top nav.nav").forEach(nav => {
+    document.querySelectorAll("nav.nav").forEach(nav => {
       if (nav === origem) return;
-      const links = new Map([...nav.querySelectorAll(":scope > a")].map(a => [chaveLink(a), a]));
-      for (const k of ordem) { const a = links.get(k); if (a) { nav.appendChild(a); a.setAttribute("data-ed-moved", "1"); } }
+      // só os links que existem nos dois trocam de lugar entre si; os outros ficam onde estão
+      const comuns = [...nav.querySelectorAll(":scope > a")].filter(a => ordem.includes(chaveLink(a)));
+      const certos = [...comuns].sort((a, b) => ordem.indexOf(chaveLink(a)) - ordem.indexOf(chaveLink(b)));
+      if (certos.every((a, i) => a === comuns[i])) return;
+      const marcas = comuns.map(a => { const m = document.createComment(""); a.replaceWith(m); return m; });
+      marcas.forEach((m, i) => { m.replaceWith(certos[i]); certos[i].setAttribute("data-ed-moved", "1"); });
     });
   }
 
   /* ---------- inserir imagem, vídeo, texto, título / apagar ---------- */
   const apagados = [];
   const podeApagar = el => !!el && !outer(el) && !el.closest(".ed-ui") &&
-    (el.matches("main > section.aba-extra") || !el.matches("main > section, .hero, .top, .top *, .wrap"));
+    (el.matches("main > section.aba-extra") || !el.matches(FIXOS));
   // é uma "caixa" (algo que guarda outras coisas) e não um texto, imagem ou vídeo?
   const ehCaixa = el => !el.hasAttribute("data-ed") && !el.matches("img, video, iframe, figure, .site-media, .site-yt, [data-ed-list], p, h1, h2, h3, h4, h5, h6, li, summary, button, input")
     && [...el.children].some(c => !c.classList.contains("ed-ui"));
+  const caixaDe = sec => sec.querySelector(":scope > .folha") || [...sec.querySelectorAll(":scope > .larg")].pop() || sec.querySelector(".larg") || sec;
   function alvoInsercao() {
     let el = hzEl && hzEl.isConnected && !outer(hzEl) && !hzEl.closest(".ed-ui") ? hzEl : null;
     const modoSel = document.getElementById("ed-onde"); let modo = modoSel ? modoSel.value : "auto";
     if (el) {
       const ed = el.closest("[data-ed]"); if (ed) el = ed;
       while (el && el.parentElement && !outer(el.parentElement) && getComputedStyle(el).display === "inline") el = el.parentElement;
-      if (el.matches("main > section")) { const w = el.querySelector(":scope > .wrap") || el; return { parent: w, before: null, onde: "no fim da aba" }; }
-      if (el.closest(".top")) el = null;
+      if (el.matches("main > section, .casa > section, .terra > section, .larg, .folha")) { const w = el.matches(".larg") ? el : caixaDe(el); return { parent: w, before: null, onde: "no fim desta parte" }; }
+      if (el.closest(".top, .menu-jogo, .cena")) el = null;
     }
     if (el) {
       if (modo === "auto") modo = ehCaixa(el) ? "dentro-fim" : "depois";
@@ -753,8 +756,9 @@
       if (modo === "antes") return { parent: el.parentElement, before: el, onde: "antes" };
       return { parent: el.parentElement, before: el.nextSibling, onde: "depois" };
     }
-    const sec = [...document.querySelectorAll("main > section")].find(x => !x.hidden && x.offsetParent !== null);
-    return { parent: sec ? (sec.querySelector(":scope > .wrap") || sec) : null, before: null };
+    const meio = innerHeight / 2, dentro = x => { const r = x.getBoundingClientRect(); return r.top <= meio && r.bottom >= meio; };
+    const sec = [...document.querySelectorAll("main > section, .casa > section, .terra > section")].filter(x => !x.hidden && x.offsetParent !== null).sort((a, b) => dentro(b) - dentro(a))[0];
+    return { parent: sec ? caixaDe(sec) : null, before: null, onde: "no fim desta parte" };
   }
   function inserir(node, msgTxt) {
     const a = alvoInsercao();
@@ -821,18 +825,20 @@
       const main = document.querySelector("main"); if (!main) return;
       const sec = document.createElement("section");
       sec.className = "block aba-extra"; sec.id = id;
-      sec.innerHTML = `<div class="wrap"><div class="block-head"><p class="eyebrow" data-ed="1"></p><h2 data-ed="1"></h2><p class="lead" data-ed="0">Escreva aqui o texto desta aba. Use + Inserir para colocar imagens, vídeos e mais textos.</p></div></div>`;
-      sec.querySelector(".eyebrow").textContent = nome; sec.querySelector("h2").textContent = nome;
+      sec.innerHTML = `<div class="capa sec"><div class="cena" data-mapa="img/cenas/praca-m.webp"><picture><source type="image/avif" srcset="img/cenas/praca-1000.avif 1000w, img/cenas/praca-2000.avif 2000w" sizes="100vw"><img src="img/cenas/praca-1000.webp" alt="" width="2000" height="1000" loading="lazy" decoding="async"></picture></div><div class="larg"><h2 class="t2" data-ed="1"></h2><p class="lead" data-ed="0">Uma frase sobre esta página.</p></div></div><div class="larg folha"><p class="site-texto" data-ed="0">Escreva aqui o texto desta página. Use + Inserir para colocar imagens, vídeos e mais textos.</p></div>`;
+      sec.querySelector("h2").textContent = nome;
       const novosAba = [sec];
       main.appendChild(sec);
       for (const el of [sec]) { el.setAttribute("data-ed-new", "1"); el.setAttribute("data-ed-moved", "1"); }
       sec.querySelectorAll("[data-ed]").forEach(x => makeEditable(x, x.getAttribute("data-ed") === "1"));
-      document.querySelectorAll(".top nav.nav").forEach(nav => {
-        const a = document.createElement("a");
-        a.href = "#" + id; a.dataset.tab = id; a.textContent = nome; a.setAttribute("data-ed", "1");
+      document.querySelectorAll("nav.nav").forEach(nav => {
+        const a = document.createElement("a"), janela = nav.classList.contains("mj-grade");
+        a.href = "#" + id; a.dataset.tab = id;
+        if (janela) a.innerHTML = `<img src="img/ic/estrela-p.webp" alt="" width="96" height="96" loading="lazy"><span></span>`;
+        const r = rotulo(a); r.textContent = nome; r.setAttribute("data-ed", "1");
         a.setAttribute("data-ed-new", "1"); a.setAttribute("data-ed-moved", "1");
         nav.insertBefore(a, nav.querySelector("a.wiki"));
-        makeEditable(a, true); novosAba.push(a);
+        makeEditable(r, true); novosAba.push(a);
       });
       histPush((() => { const dep = novosAba.map(posDe), ant = novosAba.map(n => ({ n, pai: null, prox: null }));
         return { nome: "nova aba", desfazer() { porPos(ant); if (location.hash === "#" + id) location.hash = ""; }, refazer() { porPos(dep); location.hash = id; } }; })());
@@ -870,7 +876,7 @@
       armado = 0; rm.classList.remove("armed"); rm.textContent = "Apagar";
       const nosRm = [el];
       if (el.matches("[data-ed-list]") && el.nextElementSibling && el.nextElementSibling.classList.contains("ed-add")) nosRm.push(el.nextElementSibling);
-      if (el.matches("main > section.aba-extra")) nosRm.push(...document.querySelectorAll(`.top .nav a[data-tab="${el.id}"]`));
+      if (el.matches("main > section.aba-extra")) nosRm.push(...document.querySelectorAll(`.nav a[data-tab="${el.id}"]`));
       const antesRm = histPosicoes(nosRm), lenAp = apagados.length;
       const naLista = el.parentElement && listOf(el.parentElement);
       if (!el.hasAttribute("data-ed-new") && !naLista) {
@@ -879,7 +885,7 @@
       }
       if (el.matches("[data-ed-list]") && el.nextElementSibling && el.nextElementSibling.classList.contains("ed-add")) el.nextElementSibling.remove();
       const ehAba = el.matches("main > section.aba-extra");
-      if (ehAba) document.querySelectorAll(`.top .nav a[data-tab="${el.id}"]`).forEach(a => {
+      if (ehAba) document.querySelectorAll(`.nav a[data-tab="${el.id}"]`).forEach(a => {
         if (!a.hasAttribute("data-ed-new")) { const id = a.getAttribute("data-ed-id"); if (id != null) apagados.push(id); }
         a.remove();
       });

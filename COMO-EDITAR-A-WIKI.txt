@@ -210,6 +210,21 @@ LÁPIS E "MOVER" NA PÁGINA INICIAL DA WIKI (cartões)
   - "Renomear / organizar" ao lado de cada categoria -> abre o "Organizar páginas".
   - "Editar título e texto" no topo -> abre o "Editar início da Wiki".
 
+ÍCONE DA PÁGINA (o desenho que aparece no menu do lado, na capa e no início da Wiki)
+  Cada página já tem um ícone. Para trocar, abra a página no editor e, no "Texto (avançado)",
+  escreva numa linha embaixo do resumo:
+      <!-- icone: torreta -->
+  Página nova sem essa linha usa o ícone do guia (o ponto de interrogação).
+  Os nomes que existem (ficam em img/ic/):
+  amigos, atributos, aura, banco, bandeira, bauzinho, boosts, br, cadeado, campanha,
+  classe, cofres, colecoes, convites, correio, corrida, cosmeticos, denunciar, desafio,
+  diario, empregos, estrela, eventos, forja, guia, guilda, habilidades, kits, leilao,
+  lixeira, loja, menu_tp, misterio, mn_biscoito, mn_bola, mn_comer, mn_decorar, mn_lista,
+  mn_login, mn_matar, mn_neve, mn_pesca, mn_tempo, mn_trocas, moveis, natal, natal_aberto,
+  negro, pacote, passe, perfil, pets, protecao, quests, raca, rank, rankings, receitas,
+  skywars, torreta, viajar, visto, voz, waifus, warps, wumpus, xis
+  No site público os cartões da Wiki mostram o ícone. A capa (foto) aparece só para você, no modo editor.
+
 INÍCIO DA WIKI (título e texto do topo)
   Barra roxa -> "Editar início da Wiki". O título é a linha com # e o resto é o texto
   que aparece embaixo dele. Aceita negrito, link, imagem, vídeo e cartões, igual às páginas.
@@ -242,14 +257,14 @@ EDITAR A PÁGINA INICIAL (início do site)
   Com o modo editor ligado, a página inicial mostra uma barra roxa embaixo.
   1. Clique em "Editar esta página".
   2. Tudo que pode mudar fica com um contorno tracejado: clique e escreva ali mesmo.
-     Títulos, textos, regras, punições, VIPs, perguntas, passos de "Como entrar", o rodapé,
-     os textos dos BOTÕES e os nomes do MENU do topo e das abas.
-     (o nome do menu muda junto no computador e no celular)
+     Títulos, textos, minigames, cartões, minérios, regiões, chefes, regras, punições, VIPs,
+     perguntas, passos de "Como entrar", o rodapé, os textos dos BOTÕES e os nomes do MENU.
+     (o nome muda junto na barra do topo e na janela que abre no botão "Menu")
+     Editando, clicar num nome da barra do topo já abre aquela página. Na janela "Menu",
+     o ícone abre a página e o nome é para escrever.
   3. Listas têm "+ Adicionar ..." no fim e um X vermelho em cada item para remover.
-     Os cartões de sistemas mostram uma caixinha "Link:" para escolher qual página da Wiki abrem
-     (ex.: wiki.html#mochilas).
-     Ao clicar num botão, aparece na barra "Link do botão:": escreva para onde ele leva
-     (#regras, #como-entrar, wiki.html#captura ou https://...).
+     Ao clicar num cartão, num sistema ou num botão, aparece na barra de baixo "Link:":
+     escreva para onde ele leva (#regras, #como-entrar, wiki.html#captura ou https://...).
      Botões do Discord e da loja pegam o link de "Links do site" (na Wiki); enquanto
      não tiver link, eles mostram "(em breve)" sozinhos.
   4. Negrito: selecione o texto e clique em Negrito.
@@ -282,8 +297,9 @@ INSERIR IMAGEM, VÍDEO, TEXTO, TÍTULO E ABAS NOVAS (página inicial, qualquer a
     Caixa                                  -> um balão novo com título e texto. Selecione a caixa
                                               e insira imagem/vídeo: entra dentro dela. Com
                                               "Usar como fundo" vira o fundo da caixa.
-    Nova aba                               -> nome e Enter: a aba entra no menu do topo (computador
-                                              e celular) com título e texto para editar
+    Nova aba                               -> nome e Enter: a página entra na barra do topo e na
+                                              janela "Menu", com uma foto do lobby, título e texto
+                                              para editar
   Depois dá para arrastar com "✥ Mover" e mudar o tamanho com a bolinha. Clique em Salvar.
   FUNDO: com uma imagem ou vídeo selecionado (ou o balão que tem a imagem/vídeo), clique em
   "Usar como fundo": ela cobre o balão inteiro, com uma camada escura para o texto aparecer.
@@ -296,9 +312,9 @@ INSERIR IMAGEM, VÍDEO, TEXTO, TÍTULO E ABAS NOVAS (página inicial, qualquer a
     (ex.: fundo desfocado e mais transparente, com o texto nítido por cima).
   APAGAR: selecione e clique em "Apagar" e depois em "Confirmar apagar". As abas que você criou
   também podem ser apagadas (selecione a aba inteira com "Selecionar o bloco de fora").
-  As abas que já vinham no site não podem ser apagadas, só o que está dentro delas.
-  MENU: mover um item do menu do topo muda a ordem nos dois menus (computador e celular).
-  Se as abas não cabem no topo, o site mostra o botão "Menu" sozinho.
+  As partes que já vinham no site não podem ser apagadas, só o que está dentro delas.
+  MENU: mover um item da barra do topo muda a ordem também na janela "Menu".
+  Se os nomes não cabem no topo, fica só o botão "Menu".
   VOLTAR E AVANÇAR: botões ↶ e ↷ na barra roxa, ou Ctrl+Z (voltar) e Ctrl+Y ou Ctrl+Shift+Z
   (avançar). Voltam mover, inserir, apagar, efeitos, tamanho, fundo, links e o que você escreveu.
   Escrevendo dentro de um texto, Ctrl+Z desfaz primeiro as letras; clique fora e o ↶ volta
@@ -395,20 +411,29 @@ SE ALGO DER ERRADO
   Errou feio?                      -> no GitHub, abra o arquivo -> History -> volte uma versão.
 
 
-ANÚNCIOS (carrossel no Início)
-==============================
-As imagens que passam no Início ficam no arquivo anuncios.json (na raiz do site).
-  - Imagem nova: envie para a pasta midia/anuncios/. São 2 tamanhos:
-      PC: larga, 1920x600 (16:5).  Celular: 1600x900 (16:9) - opcional, sem ela o celular usa a do PC.
+NOVIDADES (os quadros que passam no Início)
+===========================================
+Eles ficam no arquivo anuncios.json (na raiz do site).
+  - Imagem nova: envie para a pasta midia/novidades/. São 2 tamanhos:
+      PC: 1600x820.  Celular: 900x920 (opcional; sem ela o celular usa a do PC).
   - Abra anuncios.json e copie um bloco { ... } dentro de "slides", trocando:
-      "imagem": "midia/anuncios/NOME-largo.webp"          (a do PC)
-      "imagem_celular": "midia/anuncios/NOME.webp"        (a do celular)
-      "titulo": "texto que descreve a imagem"
-      "video": "midia/anuncios/NOME-largo.mp4"            (opcional: vídeo em loop, sem som, no lugar da imagem)
-      "video_celular": "midia/anuncios/NOME.mp4"          (opcional: o vídeo do celular)
+      "imagem": "midia/novidades/NOME.webp"               (a do PC)
+      "imagem_celular": "midia/novidades/NOME-celular.webp"
+      "titulo": "o título"                                 (aparece grande em cima da imagem)
+      "texto": "uma frase"                                 (aparece embaixo do título)
+        Sem "texto", aparece só a imagem: use assim quando o banner já tem as letras nele.
+      "video" e "video_celular"                            (opcional: .mp4 em loop, sem som)
         Com vídeo, a "imagem" vira a capa (aparece enquanto carrega e para quem desligou as animações).
       "link":   "wiki.html#pagina"   (opcional: para onde vai ao clicar; pode ser o Discord também)
       "ativo":  true                 (false esconde sem apagar)
       "ate":    "2026-12-31"         (opcional: some sozinho depois dessa data)
-  - A ordem dos blocos é a ordem dos slides. "segundos" = tempo de cada slide.
-  - Sem nenhum slide ativo, o carrossel não aparece.
+  - A ordem dos blocos é a ordem dos quadros. "segundos" = tempo de cada um.
+  - Sem nenhum quadro ativo, eles não aparecem.
+  - Os anúncios antigos continuam no arquivo, com "ativo": false. Para mostrar de novo, troque para true.
+
+ÚLTIMAS ATUALIZAÇÕES (ao lado das novidades)
+============================================
+  Vêm sozinhas da página "Atualizações" da Wiki: as 4 de cima. Para uma nova, escreva no começo dela:
+      ## v1.26.0 — Nome da atualização
+      *31/12/2026*
+      - o que mudou

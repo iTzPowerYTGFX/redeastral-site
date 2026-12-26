@@ -2,8 +2,11 @@
 
 79 comidas com efeitos, 11 cultivos novos e a habilidade Culinária.
 
-<!-- busca: astralfoods, comida, culinaria, receitas, cozinha, cultivos, plantacao -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
+<!-- busca: astralfoods, comida, culinaria, receitas, cozinha, cultivos, plantacao, comidas, culinária, sementes, cozinheira, banquete -->
+
+**No jogo:** `/comidas` · `/comidas cultivos` · `/skills` · `/quests`
+
+![O Livro de Receitas](midia/menus/receitas.webp)
 
 ## Como funciona
 
@@ -13,7 +16,7 @@ Tudo é feito na **bancada** (receitas sem forma: os ingredientes podem ficar em
 
 As comidas enchem mais que as normais e muitas dão **efeitos** (Força, Pressa, Resistência, Respiração Aquática...).
 
-- `/comidas`: abre o Livro de Receitas: cada item mostra a receita, de onde vem e onde é usado (atalhos: `/receitas`, `/cozinha`).
+`/comidas` abre o Livro de Receitas: cada item mostra a receita, de onde vem e onde é usado (atalhos: `/receitas`, `/cozinha`).
 
 ## Cultivos novos
 
@@ -26,15 +29,31 @@ São **11 plantas**: Tomate, Alface, Morango, Uva, Pimenta, Cebola, Alho, Arroz,
 
 Colher verde só devolve a semente. Colher madura dá **XP de Agricultura** e conta nas quests de colher.
 
-Tempo médio até madura: Alface 15 min, Cebola e Alho 18, Tomate, Morango, Arroz e Feijão 20, Pimenta 22, Milho 24, Uva 28, Café 30.
+| Planta | Tempo médio até madura |
+|---|---|
+| Alface | 15 min |
+| Cebola e Alho | 18 min |
+| Tomate, Morango, Arroz e Feijão | 20 min |
+| Pimenta | 22 min |
+| Milho | 24 min |
+| Uva | 28 min |
+| Café | 30 min |
+
+**Encantamentos de enxada** também valem nestas plantas: **Colheita Farta** (chance de colher o dobro), **Foice** (colhe as maduras em volta), **Replantar** (replanta com a semente do inventário; clique direito na terra arada também planta), **Telecinese** e **Ímã**.
 
 ## Cozinheira (NPC)
 
 Fale com a **Cozinheira** no lobby:
 
-- **Comprar sementes**: sementes e mudas dos 11 cultivos (clique: 1, shift: 16, direito: 64; no Bedrock você escolhe a quantidade).
+- **Comprar sementes**: sementes e mudas dos 11 cultivos. Toque na semente e escolha a quantidade; o total aparece antes de confirmar.
 - **Vender colheita**: ela compra o que você **plantou e colheu** (Tomate, Alface, Morango, Uva, Pimenta, Cebola, Alho, Arroz, Feijão, Milho e Grão de Café).
-- **Vender tudo**: vende de uma vez toda a colheita do inventário.
+- **Vender comidas**: ela também compra as comidas prontas (Lanches, Pratos, Doces, Bebidas e Banquetes), cada uma com o seu ícone.
+
+Escolha a categoria, toque no item e diga quantos vender. Também tem **Vender tudo** daquele item e da categoria inteira.
+
+Comida pronta paga mais do que vender os ingredientes separados: cozinhar vale a pena.
+
+- **Vender tudo**: vende de uma vez toda a colheita do inventário (as comidas prontas ficam com você).
 
 ## Ingredientes básicos
 
@@ -55,19 +74,21 @@ As receitas de todos os pratos estão no `/comidas`.
 
 Coloque na fornalha (no defumador é 2x mais rápido):
 
-**Arroz** → Arroz Cozido · **Feijão** → Feijão Cozido
-
-**Grão de Café** → Café Torrado · **Alho** → Alho Assado
-
-**Milho** → Milho Assado · **Tomate** → Tomate Assado
-
-**Uva** → Uva-passa · **Queijo** → Queijo Coalho Assado
-
-**Massa** → Pão Francês · **Massa de Pão de Queijo** → Pão de Queijo
-
-**Pizza Crua** → Pizza · **Lasanha Crua** → Lasanha
-
-**Cana-de-açúcar** → Rapadura
+| Coloque | Sai |
+|---|---|
+| Arroz | Arroz Cozido |
+| Feijão | Feijão Cozido |
+| Grão de Café | Café Torrado |
+| Alho | Alho Assado |
+| Milho | Milho Assado |
+| Tomate | Tomate Assado |
+| Uva | Uva-passa |
+| Queijo | Queijo Coalho Assado |
+| Massa | Pão Francês |
+| Massa de Pão de Queijo | Pão de Queijo |
+| Pizza Crua | Pizza |
+| Lasanha Crua | Lasanha |
+| Cana-de-açúcar | Rapadura |
 
 Tirar da fornalha também dá XP de Culinária.
 
@@ -76,10 +97,9 @@ Tirar da fornalha também dá XP de Culinária.
 - **Lanches**: Pão de Queijo, Coxinha, Pastel, Hambúrguer, Pizza, Lasanha...
 - **Pratos** (na tigela, a tigela volta): Arroz com Feijão, Feijoada, Risoto, Moqueca...
 - **Doces**: Brigadeiro, Pudim, Quindim, bolos e sorvetes.
+- **Bebidas** (a garrafa volta e ainda **curam veneno**): sucos, Café, Chocolate Quente...
 
-**Bebidas** (a garrafa volta e ainda **curam veneno**): sucos, Café, Chocolate Quente...
-
-O efeito de cada comida aparece no próprio item. Quanto mais rara (**Comum**, **Incomum**, **Raro**, **Épico**, **Lendário**), mais forte.
+O efeito de cada comida aparece no próprio item. Quanto mais rara (Comum, Incomum, Raro, Épico, Lendário), mais forte.
 
 Tigelas e bebidas empilham até 16.
 
@@ -113,11 +133,3 @@ Ela também conta para o Rank e para ascender (como as outras habilidades).
 - `/comidas <categoria>`: abre direto (cultivos, sementes, ingredientes, lanches, pratos, doces, bebidas, banquetes)
 - `/skills`: ver o nível de Culinária e os bônus
 - `/quests`: tem 34 quests de comida, da Comum à Divina
-- `/guia comidas`: este guia
-
-## Atalhos no jogo
-
-- Livro de Receitas: `/comidas`
-- Cultivos: `/comidas cultivos`
-- Minhas habilidades: `/skills`
-- Quests: `/quests`

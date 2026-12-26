@@ -1,13 +1,45 @@
 {
-  "_como_usar": "Cada item de 'slides' é um anúncio no carrossel da página Início. imagem: imagem do PC, larga (16:5, ex. 1920x600). imagem_celular: imagem do celular (16:9, ex. 1600x900; opcional, sem ela usa a do PC cortada). titulo: texto para leitores de tela. link: para onde vai ao clicar (opcional). ativo: false esconde sem apagar. ate: data AAAA-MM-DD em que o anúncio some sozinho (opcional). video / video_celular: vídeo .mp4 em loop no lugar da imagem (opcional; a imagem vira a capa enquanto carrega e aparece para quem desligou as animações).",
+  "_como_usar": "Cada item de 'slides' é um quadro das Novidades na página inicial. imagem: imagem do PC (1600x820). imagem_celular: imagem do celular (900x920; opcional). titulo e texto: aparecem escritos em cima da imagem, na letra do jogo (sem 'texto' aparece só a imagem, bom para banner pronto). link: para onde vai ao clicar (opcional). ativo: false esconde sem apagar. ate: data AAAA-MM-DD em que some sozinho (opcional). video / video_celular: vídeo .mp4 em loop no lugar da imagem (opcional).",
   "segundos": 7,
   "slides": [
+    {
+      "imagem": "midia/novidades/lobby.webp",
+      "imagem_celular": "midia/novidades/lobby-celular.webp",
+      "titulo": "O lobby foi refeito do zero",
+      "texto": "Castelo, rua das lojas, lago e praça dos minigames num mapa de 850 blocos.",
+      "link": "wiki.html#lobby",
+      "ativo": true
+    },
+    {
+      "imagem": "midia/novidades/pistas.webp",
+      "imagem_celular": "midia/novidades/pistas-celular.webp",
+      "titulo": "Três pistas novas na Corrida",
+      "texto": "Ilhas do Céu, Selva Suspensa e Vulcão, com canhão, tirolesa, vagonete e caixas de poder.",
+      "link": "wiki.html#corrida",
+      "ativo": true
+    },
+    {
+      "imagem": "midia/novidades/torretas.webp",
+      "imagem_celular": "midia/novidades/torretas-celular.webp",
+      "titulo": "Torretas em 3D",
+      "texto": "São sete tipos. Compre a planta, junte as peças e veja a torreta se montar no lugar.",
+      "link": "wiki.html#torretas",
+      "ativo": true
+    },
+    {
+      "imagem": "midia/novidades/abismo.webp",
+      "imagem_celular": "midia/novidades/abismo-celular.webp",
+      "titulo": "O Abismo é outro mundo agora",
+      "texto": "Dez regiões, seis templos com chefe e um submundo inteiro embaixo da terra.",
+      "link": "wiki.html#abismo",
+      "ativo": true
+    },
     {
       "imagem": "midia/anuncios/battleroyale-largo-anim-capa.webp",
       "imagem_celular": "midia/anuncios/battleroyale-anim-capa.webp",
       "titulo": "Novo minigame Battle Royale: salte do avião no Erangel, fuja da zona e seja o último vivo",
       "link": "wiki.html#battle-royale",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/battleroyale-largo-anim.mp4",
       "video_celular": "midia/anuncios/battleroyale-anim.mp4"
     },
@@ -16,7 +48,7 @@
       "imagem_celular": "midia/anuncios/reflexo-anim-capa.webp",
       "titulo": "Reflexo Divino: novo encantamento de escudo que devolve todo o golpe para quem bateu",
       "link": "wiki.html#encantamentos",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/reflexo-largo-anim.mp4",
       "video_celular": "midia/anuncios/reflexo-anim.mp4"
     },
@@ -25,7 +57,7 @@
       "imagem_celular": "midia/anuncios/lucky-anim-capa.webp",
       "titulo": "Lucky Blocks: 11 tipos, prêmios de todo o servidor, varinhas e Míticos falsos",
       "link": "wiki.html",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/lucky-largo-anim.mp4",
       "video_celular": "midia/anuncios/lucky-anim.mp4"
     },
@@ -34,7 +66,7 @@
       "imagem_celular": "midia/anuncios/armas-anim-capa.webp",
       "titulo": "Armas de Fogo: supply drops do céu, Planta Azul, peças e Bancada de Armeiro",
       "link": "wiki.html#armas",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/armas-largo-anim.mp4",
       "video_celular": "midia/anuncios/armas-anim.mp4"
     },
@@ -43,7 +75,7 @@
       "imagem_celular": "midia/anuncios/stellarity-anim-capa.webp",
       "titulo": "Stellarity: Imperatriz da Luz, livros mágicos e mais de 100 itens novos no End",
       "link": "wiki.html#stellarity",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/stellarity-largo-anim.mp4",
       "video_celular": "midia/anuncios/stellarity-anim.mp4"
     },
@@ -52,7 +84,7 @@
       "imagem_celular": "midia/anuncios/end-anim-capa.webp",
       "titulo": "A chegada do End: ilhas, biomas e estruturas novos com Stellarity e Nullscape",
       "link": "wiki.html#stellarity",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/end-largo-anim.mp4",
       "video_celular": "midia/anuncios/end-anim.mp4"
     },
@@ -63,14 +95,14 @@
       "video_celular": "midia/anuncios/protecao-v2.mp4",
       "titulo": "Nova Proteção de Terreno: Núcleo de Proteção 3D no Java e Bedrock",
       "link": "wiki.html#protecao",
-      "ativo": true
+      "ativo": false
     },
     {
       "imagem": "midia/anuncios/empregos-largo-anim-capa.webp",
       "imagem_celular": "midia/anuncios/empregos-anim-capa.webp",
       "titulo": "Empregos (CLT): 12 empregos, salário em dinheiro, Moedas WH e Pet Coins, e tokens grátis",
       "link": "wiki.html",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/empregos-largo-anim.mp4",
       "video_celular": "midia/anuncios/empregos-anim.mp4"
     },
@@ -79,7 +111,7 @@
       "imagem_celular": "midia/anuncios/waifus-anim-capa.webp",
       "titulo": "AstralWaifus: conquiste companheiras raríssimas com a Rosa Especial",
       "link": "wiki.html#waifus",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/waifus-largo-anim.mp4",
       "video_celular": "midia/anuncios/waifus-anim.mp4"
     },
@@ -88,7 +120,7 @@
       "imagem_celular": "midia/anuncios/captura-anim-capa.webp",
       "titulo": "AstralCapture: 6 orbes, raridades de Comum a Deus e até 3 pets ao seu lado",
       "link": "wiki.html#captura",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/captura-largo-anim.mp4",
       "video_celular": "midia/anuncios/captura-anim.mp4"
     },
@@ -97,7 +129,7 @@
       "imagem_celular": "midia/anuncios/fornalhas-anim-capa.webp",
       "titulo": "AstralFornalhas: 7 níveis de Cobre a Netherite, até 40x mais rápida, com sockets",
       "link": "wiki.html#fornalhas",
-      "ativo": true,
+      "ativo": false,
       "video": "midia/anuncios/fornalhas-largo-anim.mp4",
       "video_celular": "midia/anuncios/fornalhas-anim.mp4"
     }

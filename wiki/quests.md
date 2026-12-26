@@ -2,14 +2,17 @@
 
 648 quests em 7 raridades, com dinheiro, itens, XP de Rank e boosts de XP.
 
-<!-- busca: astralquests, quest, missoes, missao -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
+<!-- busca: astralquests, quest, missoes, missao, quests, missões, diárias, semanais, raridade, recompensa -->
+
+**No jogo:** `/quests` · `/boost`
+
+![As raridades das quests (os números são de exemplo)](midia/menus/quests.webp)
 
 ## Como funciona
 
-Abra com `/quests` (ou `/missoes`). No Bedrock abre um formulário.
+Abra com `/quests` (ou `/missoes`). Cada missão é um cartão com a barra de progresso; toque nela para ver o que falta e os prêmios.
 
-São **7 raridades**: **Comum**, **Incomum**, **Raro**, **Lendário**, **Mítico**, **Especial** e **Divino**.
+São **7 raridades**: **Comum**, **Incomum**, Raro, Lendário, Mítico, Especial e Divino.
 
 Todas as quests da raridade atual ficam abertas ao mesmo tempo. A **próxima raridade só abre** quando você terminar **todas** as da anterior.
 
@@ -17,13 +20,37 @@ Cada quest só pode ser feita uma vez. O progresso aparece na barra de ação.
 
 Se o inventário estiver cheio, o prêmio fica guardado: pegue com `/quests resgatar`.
 
+## Os quadros de missões
+
+Além das raridades, que se fazem uma vez só, existem quadros que renovam sempre:
+
+| Quadro | Quantas | Renova | Prêmio |
+|---|---|---|---|
+| **Diárias** | 5 | todo dia | dinheiro, itens e XP de Rank |
+| **Semanais** | 3 maiores | toda segunda | prêmio extra ao fazer as 3 |
+| **Missões WH** | 15 | todo dia | [Moedas WH](moedas.md) |
+| **Missões Pets** | 15 | todo dia | [Pet Coins](moedas.md) |
+
+![O quadro de missões (valores de exemplo)](midia/menus/missoes.webp)
+
+- Tudo renova à **meia-noite** (horário de Brasília). O que você não fez some.
+- Fazer **todas as Diárias** do dia dá um prêmio extra, e completar vários dias dá prêmios maiores.
+- Nas Semanais, a cada 4, 12, 26 e 52 semanas completas tem um prêmio especial.
+- Nos quadros WH e Pets, de vez em quando aparece uma **Missão Especial**, bem difícil e com prêmio bem maior.
+
 ## Prêmios
 
 Toda quest dá **dinheiro**, quase todas dão **itens** e todas dão **XP de Rank**:
 
-**Comum** +800 | **Incomum** +2.000 | **Raro** +5.000 | **Lendário** +12.000
-
-**Mítico** +25.000 | **Especial** +50.000 | **Divino** +100.000
+| Raridade | XP de Rank por quest |
+|---|---|
+| **Comum** | +800 |
+| **Incomum** | +2.000 |
+| **Raro** | +5.000 |
+| **Lendário** | +12.000 |
+| **Mítico** | +25.000 |
+| **Especial** | +50.000 |
+| **Divino** | +100.000 |
 
 Algumas quests também dão um **⚡ Boost de XP** (de +25% até XP x10).
 
@@ -40,8 +67,3 @@ Bloco colocado por jogador **não** conta para minerar. As quests de nível alto
 - `/quests`: abre o menu
 - `/quests resgatar`: pega prêmios guardados
 - `/boost`: vê os boosts de XP que você ganhou
-
-## Atalhos no jogo
-
-- Abrir /quests: `/quests`
-- ⚡ Meus boosts: `/boost`

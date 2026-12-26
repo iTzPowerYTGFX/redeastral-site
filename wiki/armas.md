@@ -1,17 +1,19 @@
 # Armas de Fogo
 
-28 armas com **modelo 3D** (no Java e no Bedrock): pistolas, submetralhadoras, fuzis, metralhadoras, escopetas e snipers. Cada uma usa um tipo de munição e pode ganhar encantamentos próprios.
+28 armas com **modelo 3D** no Java e no Bedrock. São pistolas, submetralhadoras, fuzis, metralhadoras, escopetas e snipers.
 
 <!-- capa: midia/armas/capa.png -->
-<!-- busca: armas, arma, supply drop, drop, paraquedas, bancada de armeiro, armeiro, planta azul, peças, pecas, traje militar, trajes, mercenario, batedor, choque, sas, insurgente, operacoes especiais, granada, galao, barril, caixa militar, kevlar, guns, tiro, atirar, munição, municao, bala, pistola, fuzil, sniper, escopeta, metralhadora, minigun, railgun, ak, awp, municao maxima, tiro preciso, recarregar, mira -->
+<!-- busca: armas, arma, armas de fogo, supply drop, drop, paraquedas, bancada de armeiro, armeiro, planta azul, peças, pecas, tiro, atirar, mirar, munição, municao, bala, pistola, submetralhadora, fuzil, sniper, escopeta, metralhadora, minigun, railgun, ak, awp, munição máxima, tiro preciso, recarregar, mira -->
 
 > Para ter uma arma: monte na **Bancada de Armeiro** com a **Planta Azul** e as peças, ou tenha muita sorte num **Supply Drop**.
+
+Cada arma mostra no item o **dano**, o **pente**, o **alcance** e se é automática, rajada ou semiautomática. Segurando a arma, o personagem aponta com os dois braços para a frente, no Java e no Bedrock.
 
 ## Supply Drop
 
 De tempo em tempo (30 a 60 min) uma caixa militar **cai do céu de paraquedas** perto de um jogador, e o chat avisa as coordenadas. A caixa solta fumaça para ser achada e **quem abrir primeiro leva**.
 
-Dentro vem munição, comida, materiais, **peças de arma**, às vezes **Plantas Azuis** e peças dos **Trajes Militares**. Muito raramente vem uma **arma pronta**. A caixa some depois de 10 minutos ou quando esvazia.
+Dentro vem munição, comida, materiais, **peças de arma**, às vezes **Plantas Azuis** e peças dos [Trajes Militares](trajes-militares.md). Muito raramente vem uma **arma pronta**. A caixa some depois de 10 minutos ou quando esvazia.
 
 ## Bancada de Armeiro
 
@@ -36,43 +38,18 @@ Coloque no chão. Para montar uma arma, clique na bancada **segurando a Planta A
 
 Algumas armas fortes (Desert Eagle, SCAR, Minigun, M107, Railgun, AA-12) pedem peças a mais. A bancada mostra o que falta em cada uma.
 
-Peças e plantas vêm do **Supply Drop** e dos **baús de estrutura**.
-
-## Trajes Militares
-
-São **7 trajes** com modelo 3D (capacete ou óculos, colete, farda e botas). Do mais fraco ao mais forte:
-
-| Nível | Traje | Armadura (capacete / colete / farda / botas) |
-|---|---|---|
-| 1 | Mercenário | 3 / 8 / 6 / 3 (igual ao diamante) |
-| 2 | Batedor | 3 / 8 / 6 / 3, mais resistência |
-| 3 | Tropa de Choque | 3 / 8 / 7 / 3 |
-| 4 | Militar | 4 / 9 / 7 / 4 |
-| 5 | SAS | 4 / 9 / 8 / 4 |
-| 6 | Insurgente | 5 / 9 / 8 / 4 |
-| 7 | Operações Especiais | 5 / 10 / 8 / 5 |
-
-- Vestindo as **4 peças do mesmo traje** você ganha **+2 de armadura e +1 de resistência**.
-- Monte na **Bancada de Armeiro** com **Placas de Kevlar** e **Tecido Militar**: clique num traje da bancada e escolha entre os 7 (os mais fortes custam mais). Também vem no Supply Drop (raro).
-- O traje militar antigo virou o **Militar** novo sozinho, com a mesma força.
-
-## Granada, galões e barris
-
-- **Granada**: clique direito para arremessar. Explode ao bater com a força de um **TNT**, sem quebrar blocos. Receita: gancho de armadilha em cima, ferro dos lados e embaixo, TNT no meio (dá 2).
-- **Galão** e **Barril de Combustível**: **explodem se levarem tiro** (galão 1,5x e barril 3x o TNT), sem quebrar blocos, e deixam fogo em volta por alguns segundos.
-
-## Blocos de guerra
-
-Caixas militares (Munição, Médica, Armas e Suprimentos), galão, barril e placas (minas, radiação, campo de tiro e bandeira de perigo). Têm modelo 3D no Java e no Bedrock. Nos minigames de guerra as caixas guardam o loot.
+Peças e plantas vêm do **Supply Drop** e dos [baús de estrutura](saque.md).
 
 ## Como atirar
 
 | | Java | Bedrock |
 |---|---|---|
 | Atirar | Clique **direito** (segure nas automáticas) | **Toque** / clique (nas automáticas cada toque solta uma rajada) |
-| Mirar | **Agachar** (mais precisão; snipers dão zoom) | **Agachar** (a arma vai para o centro da tela) |
+| Mirar | **Agachar** (mais precisão; snipers dão zoom) | **Agachar** (a arma vai para o centro da tela e a câmera dá zoom) |
 | Recarregar | **Q** ou **F** | **Agachar 2x rápido** |
 | Largar a arma | Agachado + **Q** | Normal |
+
+O zoom do Bedrock precisa do Minecraft **1.21.100** ou mais novo.
 
 A arma também **recarrega sozinha** quando o pente acaba. A barra em cima da hotbar mostra as balas no pente, o máximo e a reserva que você tem no inventário.
 
@@ -102,7 +79,6 @@ A arma também **recarrega sozinha** quando o pente acaba. A barra em cima da ho
 Arraste o livro em cima da arma no inventário. Para subir de nível, use um livro do **mesmo nível** (II + II = III). Esses livros só funcionam em arma de fogo.
 
 ## As armas
-
 
 ### Pistolas
 
@@ -173,3 +149,9 @@ Arraste o livro em cima da arma no inventário. Para subir de nível, use um liv
 | **L96** | 25 | 5 | 0,8 | 140 blocos | Semiautomática |
 | **M107** | 35 | 8 | 0,5 | 160 blocos | Semiautomática |
 | **Railgun** | 40 | 3 | 0,4 | 120 blocos | Semiautomática (atravessa 5) |
+
+## Veja também
+
+- [Trajes Militares](trajes-militares.md): as 7 armaduras de guerra
+- [Itens e veículos de guerra](guerra.md): granadas, barris, caixas militares e tanques
+- [Battle Royale](battle-royale.md) e [Capture a Bandeira](bandeira.md): os minigames com armas

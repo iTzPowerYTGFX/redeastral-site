@@ -1,43 +1,56 @@
-# Mini Games
+# Minigames
 
 Partidas rápidas contra outros jogadores. Clique no minigame para ver como funciona.
 
-<!-- capa: midia/minigames/botao-battle-royale.webp -->
-<!-- busca: minigames, minigame, mini games, mini game, jogos, partida, partidas, battle royale, br, pvp, skywars, duelo, corrida, parkour, capture a bandeira, bandeira, ctf, arena pvp -->
+<!-- capa: midia/minigames/battle-royale.webp -->
+<!-- busca: minigames, minigame, mini games, mini game, jogos, partida, partidas, battle royale, br, pvp, skywars, duelo, corrida, parkour, capture a bandeira, bandeira, ctf, gloria, glória, pontos -->
 
-> Nos minigames você entra com o **inventário vazio** e, quando a partida acaba, **recebe tudo de volta**.
+> Nos minigames você entra com o **inventário vazio** e, quando a partida acaba, **recebe tudo de volta**. PvP com os seus itens é na [Arena PvP Livre](pvp-livre.md).
 
-> **Prêmio de quem vence** (Battle Royale, SkyWars, Duelo, Corrida Parkour e Capture a Bandeira): **$2.500 a $8.500** (quanto mais jogadores, mais), **50 a 100 de XP de Rank** e **1 a 5 Glória ✦**, a moeda dos minigames. Veja a sua com `/pontos` e o top com `/pontos top`. Raças e classes ficam desligadas lá dentro (vampiro não queima no sol).
+::: lado
+[![Battle Royale](midia/minigames/battle-royale.webp)](battle-royale.md)
 
-## Battle Royale
+**[Battle Royale](battle-royale.md)**: até 30 jogadores saltam do avião, acham armas e fogem da zona. `/br`
++++
+[![SkyWars](midia/minigames/skywars.webp)](skywars.md)
 
-[![Battle Royale](midia/minigames/botao-battle-royale.webp)](battle-royale.md)
+**[SkyWars](skywars.md)**: cada time numa ilha flutuante. Pegue os baús e derrube todo mundo no void. `/sw`
++++
+[![Duelo](midia/minigames/duelo.webp)](duelo.md)
 
-Até **30 jogadores** saltam do avião no mapa **Erangel**. Ache armas, fuja da zona e seja o último vivo. Entrar: `/br entrar` → [Ver como funciona](battle-royale.md)
+**[Duelo](duelo.md)**: 1v1 ou 2v2 numa arena, com 5 kits equilibrados. `/duelo`
+:::
 
-## Capture a Bandeira
+::: lado
+[![Corrida Parkour](midia/minigames/corrida.webp)](corrida.md)
 
-Com armas! **Nenhuma base começa com bandeira**: pegue a do **centro** (em cima da torre do meio) e guarde na sua base. Bases com bandeira podem ser **roubadas**. Modos Times (1v1 a 5v5), Alianças, Todos contra todos (até 8 equipes), Esquadrões de 4 e **Treino contra bots**. Mapa de 900 x 900 com tanques, baús e supply drops. Vence quem juntar **5 bandeiras** na base ou tiver mais em **15 minutos**. Entrar: `/bandeira`
+**[Corrida Parkour](corrida.md)**: 3 pistas com armadilhas, passeios e caixas de poder. `/corrida`
++++
+[![Capture a Bandeira](midia/minigames/bandeira.webp)](bandeira.md)
 
-- **Economia da partida**: todos começam com **$2.500**. Guardar bandeira **+$1.500**, seu time guardou **+$750**, abate **+$450**, assistência **+$200**, guardião **+$150**, torreta inimiga **+$300**. O dinheiro some no fim da partida.
-- **Aldeão-loja** em cada base: pistolas a partir de **$1.200**, pacotes de munição por **$650** e a **Torreta de Campo**.
-- **Torretas**: só na sua base ou no caminho até ela, com limite por time. Sobem do **nível 1 ao 10** (clique nela). Inimigos destroem com tiros, golpes e explosões.
-- **Guardiões da Bandeira** protegem cada base e sempre voltam. O mapa tem **mais caixas**, e os bots pilotam **veículos militares**.
-- **Treinos novos**: **Hardcore 20v20** (você + 19 aliados contra 20 bots) e **Customizado** (no lobby você escolhe quantos times, quantos contra quantos, quais cores são aliadas e a dificuldade; reabrir: `/bandeira customizado`).
-- O placar lateral mostra o seu dinheiro e o herói escolhido.
+**[Capture a Bandeira](bandeira.md)**: armas, tanques e torretas num mapa de 900 x 900. `/bandeira`
+:::
 
-## Corrida Parkour
+## Regras de todos
 
-Todos contra todos numa pista de **mais de 1000 blocos** (3 mapas), com jump pads, faixas de Velocidade, checkpoints e arco que **só empurra**. 5 dificuldades, do **Fácil** ao **Hardcore**. Entrar: `/corrida`
+- **Partida justa**: skills, atributos, classe, raça, auras, pets, waifus e encantamentos novos ficam desligados lá dentro (vampiro não queima no sol).
+- **Morreu?** No Battle Royale, no SkyWars e no Duelo 2v2 você fica assistindo: a **bússola** leva até quem está vivo e a **barreira** volta ao lobby.
+- Na partida **nenhum comando funciona** (fly, home, tpa, cofre...), só o do próprio minigame.
 
-## SkyWars
+## Prêmio de quem vence
 
-Cada um nasce numa **ilha flutuante** presa numa jaula. Pegue os baús, construa pontes e derrube todo mundo no void. Solo, Duplas, Trios, Squad e Times 10v10, com **modo espectador**. Entrar: `/sw`
+| Prêmio | Quanto |
+|---|---|
+| Dinheiro | $250 a $850 |
+| XP de Rank | 50 a 100 |
+| Glória ✦ | 1 a 5 |
 
-## Duelo 1v1 e 2v2
+Quanto mais jogadores na partida, maior o prêmio. Os treinos não dão prêmio. Os melhores do mês também ganham nos [Rankings](rankings.md).
 
-Arena com **5 kits equilibrados**. Sozinho: `/duelo`. Em dupla: `/duelo 2v2` ou `/duelo dupla <nick>` (com **modo espectador** para quem cai primeiro).
+## Glória ✦
 
-## Arena PvP Livre
+A **Glória** é a moeda dos minigames: só quem vence ganha.
 
-PvP **com os seus itens**: morreu, perdeu tudo e volta para o lobby. Sair no meio do combate conta como morte. Entrar: `/pvp` ou pelo Globo.
+- `/pontos`: mostra a sua Glória
+- `/pontos <jogador>`: mostra a de outro jogador
+- `/pontos top`: o ranking

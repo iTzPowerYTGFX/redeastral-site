@@ -1,3 +1,3 @@
-# Wiki (Como funciona)
+# Wiki da Rede Astral
 
 Como cada sistema do servidor funciona, com imagens e vídeos. Escolha um assunto ou pesquise acima.

@@ -2,8 +2,9 @@
 
 Fornalhas de Cobre a Netherite: mais rápidas, gastam menos e aceitam sockets.
 
-<!-- busca: astralfornalhas, fornalha, sockets, socket -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
+<!-- busca: astralfornalhas, fornalha, sockets, socket, fornalhas, fornalha de netherite, duplicador, velocidade, beneficiador -->
+
+**No jogo:** `/fornalha info` · `/fornalha sockets`
 
 ## Como funciona
 
@@ -21,15 +22,15 @@ Detrito ancestral nunca sai dobrado.
 
 ## Os 7 níveis
 
-Velocidade · combustível · chance de dobrar · encaixes de socket
-
-- **Cobre**: 1,11x · 1x · 0% · 1 encaixe
-- **Ferro**: 1,25x · 1,1x · 2% · 1 encaixe
-- **Ouro**: 1,67x · 1,25x · 5% · 2 encaixes
-- **Diamante**: 2,5x · 1,5x · 8% · 2 encaixes
-- **Esmeralda**: 5x · 1,75x · 12% · 3 encaixes
-- **Obsidiana**: 10x · 2x · 15% · 3 encaixes
-- **Netherite**: 40x · 2,5x · 20% · 4 encaixes
+| Fornalha | Velocidade | Combustível rende | Chance de dobrar | Encaixes |
+|---|---|---|---|---|
+| **Cobre** | 1,11x | 1x | 0% | 1 |
+| **Ferro** | 1,25x | 1,1x | 2% | 1 |
+| **Ouro** | 1,67x | 1,25x | 5% | 2 |
+| **Diamante** | 2,5x | 1,5x | 8% | 2 |
+| **Esmeralda** | 5x | 1,75x | 12% | 3 |
+| **Obsidiana** | 10x | 2x | 15% | 3 |
+| **Netherite** | 40x | 2,5x | 20% | 4 |
 
 Passe o mouse (ou toque) na fornalha para ver os números dela. Olhando para uma fornalha colocada: `/fornalha info`.
 
@@ -65,16 +66,15 @@ Beneficiador e Automático só podem ter **1 por fornalha**. Os outros podem rep
 
 Encaixes: Cobre e Ferro têm 1, Ouro e Diamante 2, Esmeralda e Obsidiana 3, Netherite 4. A fornalha comum não aceita sockets.
 
-Sockets não têm receita: vêm dos **baús de estruturas** (veja `/guia saque`; quanto maior a sua patente, melhores), do **Mercador de Boosts** (NPC), de eventos e de prêmios.
+Sockets não têm receita: vêm dos **baús de estruturas** (veja [Baús do Mundo](saque.md); quanto maior a sua patente, melhores), do **Mercador de Boosts** (NPC), de eventos e de prêmios.
 
 ## Colocar e tirar sockets
 
-Abra o menu de sockets: **agache e clique na fornalha com a mão vazia**, ou olhe para ela e use `/fornalha sockets`.
+Abra o menu de sockets: agache e clique na fornalha com a mão vazia, ou olhe para ela e use `/fornalha sockets`.
 
 - **Colocar**: pegue o socket e clique num encaixe vazio. No Java, Shift + clique no socket do seu inventário também coloca.
 - **Tirar**: clique no socket encaixado e ele volta para você.
-
-Encaixe com cadeado: só libera numa fornalha de nível maior.
+- **Encaixe com cadeado**: só libera numa fornalha de nível maior.
 
 No topo do menu aparecem a velocidade, o combustível e a chance de dobrar já com os sockets.
 
@@ -84,8 +84,3 @@ No topo do menu aparecem a velocidade, o combustível e a chance de dobrar já c
 - `/fornalha sockets`: abre o menu de sockets da fornalha que você está olhando
 
 Atalhos: `/fornalhas`, `/astralfornalhas`
-
-## Atalhos no jogo
-
-- Info da fornalha: `/fornalha info`
-- Menu de sockets: `/fornalha sockets`

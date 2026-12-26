@@ -2,23 +2,25 @@
 
 Partículas em volta de você. Umas só enfeitam, outras dão benefícios.
 
-<!-- busca: auras, astralaura -->
-<!-- Texto vindo do /guia do servidor. Imagem: ![Legenda](midia/arquivo.png) · Vídeo: link do YouTube sozinho numa linha -->
+<!-- busca: auras, astralaura, aura, partículas, asas, vip -->
+
+**No jogo:** `/aura`
+
+![O menu do /aura (os números são de exemplo)](midia/menus/aura.webp)
 
 ## Como funciona
 
 Abra com `/aura`. Clique numa aura que você tem para **equipar** (clique de novo para tirar). Só **uma** fica equipada por vez.
 
-São 41 auras: anéis, auréolas, coroas, espirais, asas, estrelas no chão, rastros por onde você anda...
+São 42 auras (com a **Aura Natalina** do Login de Natal): anéis, auréolas, coroas, espirais, asas, estrelas no chão, rastros por onde você anda...
 
-Raridades: **Comum**, **Incomum**, **Rara**, **Épica**, **Lendária**, **Mítica** e **VIP**.
+Raridades: **Comum**, **Incomum**, **Rara**, Épica, Lendária, Mítica e VIP.
 
 A aura some sozinha quando você está invisível ou no modo espectador.
 
 ## Benefícios
 
-Comum até Épica: **só visual**.
-
+- **Comum até Épica**: só visual.
 - **Lendárias**: um benefício pequeno (Resistência ao Fogo, Velocidade I, +2 corações, Sorte, Visão Noturna ou Salto I).
 - **Míticas**: um benefício forte (Força I, Regeneração I, Resistência I ou +2 de dano).
 - **VIP**: Supremo dá Velocidade I e Astral dá Pressa I.
@@ -46,7 +48,3 @@ No `/aura` dá para **esconder as auras dos outros** (só para você) e também 
 - `/aura outras`: esconde/mostra as auras dos outros
 - `/aura minha`: esconde/mostra a sua para você
 - `/aura lista`: lista todas no chat
-
-## Atalhos no jogo
-
-- Abrir /aura: `/aura`

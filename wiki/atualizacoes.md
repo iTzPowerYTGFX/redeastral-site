@@ -6,6 +6,112 @@ Tudo o que muda no servidor fica aqui, da atualização **mais nova** para a mai
 
 > Os avisos de cada update também saem no **Discord**. Dentro do jogo, o **/guia** sempre explica como cada sistema funciona.
 
+## v1.25.0 — Corrida Parkour com 3 pistas novas
+
+*26/12/2026*
+
+**Corrida Parkour**
+- As 3 pistas foram refeitas do zero: **Ilhas do Céu**, **Selva Suspensa** e **Vulcão**.
+- **Armadilhas**: barras que giram, martelos, bola gigante, pedras rolando, pisos que somem, jatos de fogo, raios e lava subindo.
+- **Passeios**: canhão, tirolesa, cipó, escorrega, vagonete e uma erupção que te cospe até a chegada.
+- **Caixas de poder**: 8 poderes, do Turbo ao Troca-Troca. Quem está atrás ganha os mais fortes.
+- **Checkpoints** novos e treino solo escolhendo o mapa. Os recordes recomeçam, porque as pistas são outras.
+
+**Minigames no lobby**
+- Cada minigame ganhou uma **cena animada** e uma **placa** no lugar do boneco parado.
+
+**Natal**
+- O Login de Natal, as Missões e as Trocas do Papai Noel ficam **abertos até o servidor fechar para a manutenção**.
+
+**Site**
+- O site foi **refeito do zero**, com as cenas e os ícones do servidor. Funciona melhor no celular.
+- A **Wiki** foi reorganizada: assuntos novos, cada coisa na sua página e um índice com ícones.
+- Páginas novas: [Moedas](moedas.md), [Central dos Pets](central-pets.md), [O que aparece na tela](tela.md), [Radiação](radiacao.md), [Classes](classes.md), [Raças](racas.md) e várias outras.
+
+## v1.24.0 — Lobby novo, Abismo 3.0, torretas 3D e Lucky Blocks
+
+*26/12/2026*
+
+**Lobby**
+- Lobby novo e original, de **850 x 850 blocos**, com castelo, rua das lojas, minigames, lago e ilhas em volta.
+- **Mapa do lobby** com um ponteiro que mostra onde você está.
+- **Globo**: lugares podem ter **cadeado**, que mostra o que falta para destrancar.
+- Placas e NPCs novos: Pet Shop, Waifu e Husbando Shop, Banco, Poções, Minerador, Arena e outros.
+- **Correio**: agora só a equipe manda cartas. Jogador recebe.
+
+**Abismo 3.0**
+- O mundo nasceu de novo: **10 regiões**, vulcões com rios de lava, ilhas no céu, árvores gigantes e o **Submundo** embaixo da terra.
+- Os **6 templos**, as masmorras, as criptas, os santuários, as torres e as ruínas foram refeitos.
+
+**Torretas**
+- As torretas deixaram de ser blocos e viraram **modelos 3D**. Elas miram, atiram e mostram o nível com estrelas.
+- Agora você monta: compre a **planta**, junte as **6 peças** e aperte Montar. Cada torreta pede **1 peça rara** que só se acha explorando.
+- Cada uma tem a sua **munição**, que dá para fabricar, e um painel próprio.
+
+**Itens**
+- **Lucky Blocks**: os 11 tipos com visual e animação novos, e varinhas de Gelo, Ímã e Vento.
+- **Traje Carmesim** e **Cajado de Fogo Carmesim**, que evolui até o nível 50. Como conseguir ainda vai ser anunciado.
+
+**Natal**
+- **Trocas do Papai Noel**, com as **Asas Natalinas**.
+- **Caixa Natalina** para todos os jogadores, com as **Reninhas Natalinas**.
+- Menu dos cosméticos com categorias.
+
+## v1.23.0 — Menus novos no Java e no Bedrock
+
+*23/12/2026*
+
+**Menus**
+- O `/menu` e todos os menus que ele abre foram redesenhados: cartões com desenho próprio, animação ao passar o mouse e etiqueta explicando cada botão.
+- Os menus dos NPCs também. A **seta** volta uma tela.
+- O Java e o Bedrock ficaram com a mesma tela, os mesmos botões e as mesmas informações.
+
+**Minérios**
+- Ícones novos para os minérios, armaduras, armas e ferramentas, e blocos novos de 9 minérios.
+- Crafts novos: a **armadura de Urânio** virou um uniforme antirradiação, e o **Netherite Vermelho** é feito em volta da mesma peça de Urânio.
+
+**Lobby e combate**
+- **Base de Treinamento**: três bonecos novos. O alvo agora leva dano de flecha.
+- **Barra de vida** nova em cima da cabeça, com efeitos e números de dano flutuando.
+- Letreiro **Viajar** novo e ícones novos para a Moeda WH e a Pet Coin.
+
+## v1.22.0 — Natal na Rede Astral
+
+*21/12/2026*
+
+- **Login de Natal** no `/natal`: 6 presentes, de 21 a 26/12, com a **Armadura e Espada Natalina**.
+- **Cosméticos**: roupas que ficam por cima da sua armadura, no `/cosmeticos`. Cada dia do Natal dá um.
+- **Aura Natalina** e o pet **Caixa de Presente**, que fica fora do limite de pets.
+- **Papai Noel** no lobby, com **Missões de Natal** e **Biscoitos Natalinos**.
+- O que você ganhar no Natal **volta para você** depois do reset de março.
+
+## v1.21.0 — Economia nova, banco, leilão e Passe da Temporada
+
+**Economia**
+- A moeda foi valorizada: tudo ficou **4x mais barato** para comprar, e o servidor paga **10x menos**. A ascensão e os outros preços acompanharam.
+- **Banco Astral**: guarde, transfira e ganhe rendimento toda semana. `/banco`
+- **Leilão** entre jogadores. `/leilao`
+- **Troca** segura de itens, dinheiro e XP, cara a cara. `/troca`
+- **Mercado Negro**: um mercador misterioso por 1 hora, todo dia. `/mercadonegro`
+- **Tesouro do Servidor**: para onde vão as taxas. `/tesouraria`
+- As **Moedas WH** viraram saldo na conta, sem item.
+- **Loja** nova: categorias em cartões, busca e tela de quantidade.
+
+**Progresso**
+- **Passe da Temporada** com 50 níveis. `/passe`
+- **Coleções**: bestiário, biomas e segredos do lobby. `/colecoes`
+- **Missões Semanais** nas quests.
+- **Reencarnação**: a 1ª agora pede Rank 1000; da 2ª em diante, Rank 800. Os pontos de atributo ficam com você.
+- Barra de **XP do Rank** em cima da fome.
+
+**Social e eventos**
+- **Amigos**, **Perfil** e **Rankings** dentro do jogo.
+- **Eventos**: Hora Feliz todo dia às 20:00, desafio global, Drop Party, Pesca Premiada e Mobs de Elite. `/eventos`
+
+**Itens**
+- Toda shulker virou uma **Shulker Astral**, que cresce com o seu Rank. Ela não tem mais receita.
+- Níveis de encantamento com selo colorido, de I a XV.
+
 ## v1.20.0 — Treinos em times, economia e torretas na Bandeira
 
 *05/12/2026*
@@ -531,7 +637,7 @@ Os diamantes estão na **Loja do Espelho Mágico** (já disponível porém sem v
 🪙 **Coins WH (moeda nova!)**
 Você ganha completando **quests**, **missões dos NPCs** e abrindo **baús pelo mundo**. Clique com o botão direito na moeda e ela vai direto pra sua conta!
 
-**⚔️ **O que elas fazem****
+**⚔️ O que elas fazem**
 - Lutam contra monstros e defendem você
 - **Picareta** ⛏️ minera os minérios perto de você
 - **Machado** 🪓 corta árvores
@@ -543,7 +649,7 @@ Você ganha completando **quests**, **missões dos NPCs** e abrindo **baús pelo
 🎖️ **Patente 1 a 1000**
 Elas ganham XP ajudando você e sobem de patente no Espelho Mágico. Quanto maior, mais forte! (a patente acompanha o seu Rank)
 
-**🪞 **Espelho Mágico (no lobby)****
+**🪞 Espelho Mágico (no lobby)**
 - Reanimar quem caiu (**grátis 1x por hora**)
 - Subir patente
 - **Mercado**: compre e venda personagens
@@ -635,7 +741,7 @@ Meteoros radioativos caem perto dos jogadores trazendo mobs. Quebre os restos do
 Está com **Mau Presságio** quando um meteoro cai perto? Começa uma invasão: 6 ondas saindo da cratera, terminando no Warp e na Abominação!
 Vença pra ganhar dinheiro, XP de Rank e itens raros 🏆
 
-**🦺 **ITENS NOVOS****
+**🦺 ITENS NOVOS**
 - **Roupa Hazmat**: proteção de diamante e, completa, deixa você imune à radiação
 - **Contador Geiger**: mostra o nível de radiação ao seu redor
 - **Controle Cósmico**: chama uma chuva de meteoros perto de você
@@ -1194,14 +1300,14 @@ Dia 30: 🔥 2 LINGOTES DE NETHERITA! 👑
 
 É oficial! O **Mundo das Cidades** da Rede Astral está aberto! 🎉
 
-**🏗️ **O QUE É O MUNDO DAS CIDADES?****
+**🏗️ O QUE É O MUNDO DAS CIDADES?**
 - Um mundo dedicado à construção e desenvolvimento de cidades.
 - Construa casas, prédios, lojas e outros projetos.
 - Junte-se a outros jogadores e ajude a criar cidades cada vez maiores!
 
 🌆 Crie sua própria cidade ou participe de uma já existente e deixe sua marca no servidor!
 
-**🧭 **COMO ACESSAR****
+**🧭 COMO ACESSAR**
 - Abra o menu principal.
 - Entre em **Selecionar Mundo**.
 - Escolha **Mundo das Cidades**.
@@ -1246,7 +1352,7 @@ Pro seu amigo que curte jogar um survival e interesse em ter diversas coisas par
 
 - x1 Chave Rara
 - x1 KIT ALPHA (Set completo de ferro com encantamento proteção 3, Espada de ferro com afiação 3, e Picareta com Fortuna e eficiência 3)
-- $ 25,000
+- $25,000
 
 ## Grande atualização — Estruturas, biomas e novas dimensões
 

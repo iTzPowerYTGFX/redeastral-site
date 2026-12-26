@@ -1,12 +1,15 @@
 # Proteção de Terreno
 
-Proteja sua casa com o **Núcleo de Proteção**: um escudo com cadeado que gira em cima de um pedestal. Dentro da área, só você e seus membros mexem em tudo.
+Dentro da área do **Núcleo de Proteção**, só você e seus membros mexem em tudo. Ele é um escudo com cadeado que gira em cima de um pedestal.
 
-<!-- oculta -->
 <!-- capa: midia/protecao/nucleo-girando.png -->
-<!-- busca: protecao, proteção, terreno, claim, nucleo, núcleo, beacon, bloco de protecao, membros, confiar, bloquear, regras, flags, pvp, nivel, spawn, renascer, cp, prot, qg, efeitos, voo, xp, expansao, expansão, beaconplus, matança, spawner -->
+<!-- busca: proteger, proteger base, protecao, proteção, terreno, claim, nucleo, núcleo, beacon, bloco de protecao, membros, confiar, bloquear, regras, flags, pvp, nivel, spawn, renascer, cp, prot, qg, efeitos, voo, xp, expansao, expansão, matança, manutenção, spawner -->
 
+::: lado
 ![O Núcleo de Proteção girando](midia/protecao/nucleo-girando.gif)
++++
+![O menu da proteção (valores de exemplo)](midia/menus/protecao.webp)
+:::
 
 ## Como proteger
 
@@ -14,15 +17,11 @@ Proteja sua casa com o **Núcleo de Proteção**: um escudo com cadeado que gira
 
 - Todo jogador ganha um **Bloco de Proteção** na primeira vez que entra no servidor.
 - Coloque no chão, no mundo principal. No lugar dele aparece o **Núcleo de Proteção**.
-- A área é um quadrado em volta do Núcleo, **do fundo do mundo até o céu**.
+- A área é um quadrado em volta do Núcleo, **do fundo do mundo até o céu**. No nível 1 ela tem **31x31**.
 - Cada jogador tem **1 proteção**, e ela não pode encostar na de outro jogador.
 - O Núcleo não quebra. Clique com o **botão direito** nele (ou use `/protecao`) para abrir o menu.
-- Para tirar: menu → **Remover proteção**. O bloco volta para você no mesmo nível. Precisa ter **um espaço livre no inventário**; com o inventário cheio, não deixa recolher.
+- Para tirar: menu → **Remover proteção**. O bloco volta para você no mesmo nível. Deixe **um espaço livre no inventário**; com ele cheio, não dá para recolher.
 - O Bloco de Proteção **fica sempre com você**: não pode ser largado, não cai ao morrer e não entra em baú, shulker, cofre, mochila, pacote nem moldura.
-
-![O escudo com cadeado gira e flutua, o anel gira ao contrário e as runas ficam em volta](midia/protecao/nucleo-quadros.png)
-
-> Dica: as imagens são uma prévia do modelo, fora do jogo.
 
 ## Membros e bloqueados
 
@@ -53,10 +52,22 @@ As regras de visitante não valem para você nem para os seus membros.
 
 O Núcleo tem um **nível de QG** (do 1 ao 50). É o nível principal: ele libera os tamanhos da expansão e os níveis dos efeitos.
 
-- O Núcleo junta **XP** de tudo que você e seus membros fazem dentro da área: minerar, construir, colher, matar mobs (até os de spawner), encantar, craftar, tirar itens da fornalha, cruzar animais e pescar.
-- Menu → **QG**: gaste a XP para **subir o QG** ou **saque** como XP de verdade para você (2 pontos do Núcleo = 1 de XP).
-- Bloco que você mesmo colocou há pouco não dá XP de novo ao quebrar.
-- O QG também decide **quantos spawners** você junta numa pilha (veja a página **Spawners**).
+![Os objetivos de um nível do QG (exemplo)](midia/menus/protecao-qg.webp)
+
+- O QG sobe com **dinheiro** (cada nível mais caro), mas só depois de cumprir os **objetivos** daquele nível.
+- **Objetivos:** o que você e os membros fazem **dentro da área** (colocar e quebrar blocos, colher, matar mobs, pescar, craftar, encantar...), dias de proteção e número de membros. Mob de spawner não conta.
+- Menu → **QG** → **Objetivos** mostra o que já foi feito e o que falta.
+- O Núcleo ainda junta **XP** do que acontece na área. Ela pode ser **sacada** como XP de verdade para você (2 pontos = 1 de XP).
+- O QG também decide **quantos spawners** você junta numa pilha (veja [Spawners](spawners.md)).
+
+## Manutenção
+
+Do **QG 5** para cima, o Núcleo tem manutenção a cada **7 dias**: **$625 x QG** (no QG 10 são $6.250).
+
+- É cobrada sozinha do seu saldo, mesmo com você offline.
+- Também dá para pagar adiantado: menu → QG → **Manutenção**.
+
+> Atenção: atrasou mais de **2 dias**? Os efeitos do Núcleo desligam e o QG não sobe até você pagar. A proteção continua protegendo.
 
 ## Expansão
 
@@ -77,7 +88,9 @@ Diminuir a área não devolve nada; para crescer de novo é só ter o QG.
 
 ## Efeitos do Núcleo
 
-Menu → **Efeitos**. O menu tem abas: **Jogador**, **Monstros**, **Área** e **Produção**. Cada efeito mostra uma barra de nível, e os que estão ligados brilham. O dono compra cada nível com dinheiro, e cada nível pede um QG mínimo. Todo efeito liga e desliga sem perder o nível, e ao tirar o Núcleo o bloco guarda o QG, a XP e os efeitos.
+Menu → **Efeitos**. O dono compra cada nível com dinheiro, e cada nível pede um QG mínimo. Todo efeito liga e desliga sem perder o nível, e ao tirar o Núcleo o bloco guarda o QG, a XP e os efeitos.
+
+![Os efeitos do Núcleo (valores de exemplo)](midia/menus/protecao-efeitos.webp)
 
 **Para você e os membros, dentro da área:**
 
@@ -95,7 +108,7 @@ Menu → **Efeitos**. O menu tem abas: **Jogador**, **Monstros**, **Área** e **
 
 **Na área:** Gravidade (puxa monstros, itens ou animais para o Núcleo), Área Pacífica (monstros não atacam; no II nem nascem) e Alcance Extra (os efeitos vão até 20 blocos além da borda).
 
-**Produção:** Plantações Rápidas (I a VI), Fornalha Rápida (até 75%), Spawner Rápido (até 50%) e **Modo Matança**: mob que sai de spawner na área toma dano até morrer e dá XP para o Núcleo.
+**Produção:** Plantações Rápidas (I a VI), Fornalha Rápida (até 75%), Spawner Rápido (até 50%) e **Modo Matança**: mob que sai de spawner na área morre sozinho e dá XP para o Núcleo.
 
 ## Spawn e renascer
 

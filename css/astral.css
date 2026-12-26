@@ -1,0 +1,118 @@
+/* =====================================================================
+   REDE ASTRAL: visual do site (vale para a página inicial e para a Wiki)
+   As molduras e os botões são os mesmos do /menu do jogo (img/ui).
+   ===================================================================== */
+@font-face { font-family: "Jersey 15"; src: url(../fontes/jersey15.woff2) format("woff2"); font-display: swap; }
+/* na letra do jogo o º e o ª são do tamanho de um "o" (1º parece 1o): estes dois vêm da outra letra */
+@font-face { font-family: "Jersey 15"; src: url(../fontes/nunito.woff2) format("woff2"); font-variation-settings: "wght" 800; font-display: swap; unicode-range: U+AA, U+BA; }
+@font-face { font-family: "Jersey 10"; src: url(../fontes/jersey10.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Nunito"; src: url(../fontes/nunito.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Nunito"; font-style: italic; src: url(../fontes/nunito-i.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
+:root {
+  --noite: #070a22; --noite-2: #0c1036; --painel: #170b3d; --painel-2: #23124f; --cova: #0b0524;
+  --linha: #45308c; --lilas: #bca4ff; --texto: #f5f0ff; --texto-2: #bdb5e3;
+  --ouro: #ffc94a; --ouro-2: #ffe9a8; --agua: #63d6cb; --verde: #6fe09a; --vermelho: #ff8189; --ambar: #ffb547;
+  --f-t: "Jersey 15", "Trebuchet MS", system-ui, sans-serif; --f-c: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; --f-m: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+  --u: 2px; --larg: 74rem; --lado: max(16px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)); --topo-h: 4rem;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topo-h) + 1rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--noite); color: var(--texto); font: 500 1.0625rem/1.6 var(--f-c); overflow-x: clip; }
+:root[data-texto="grande"] { font-size: 112.5%; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--f-t); font-weight: 400; line-height: 1; text-wrap: balance; }
+p { margin: 0; }
+a { color: var(--ouro); text-underline-offset: 3px; }
+img, video { max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+:focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
+.larg { width: 100%; max-width: calc(var(--larg) + 2 * var(--lado)); margin-inline: auto; padding-inline: var(--lado); }
+.t2 { font-size: clamp(2.25rem, 1.5rem + 3.2vw, 3.75rem); color: var(--ouro); text-shadow: 0 3px 0 rgba(20, 6, 40, .75); }
+.lead { font-size: clamp(1.0625rem, .98rem + .4vw, 1.25rem); line-height: 1.55; color: var(--texto-2); max-width: 36em; text-wrap: pretty; }
+.cmd { font: 400 1.15em/1 var(--f-t); color: var(--ouro-2); background: var(--cova); padding: .1em .4em .14em; white-space: nowrap; }
+
+/* ---------- placas e botões do jogo ---------- */
+.bt { --im: url(../img/ui/placa.png); display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: 2px 14px 4px; border: 6px solid transparent; border-image: var(--im) 18 fill / 6px stretch;
+  image-rendering: pixelated; background: none; color: #efe4ff; font: 400 1.4375rem/1 var(--f-t); text-decoration: none; text-align: center; cursor: pointer; transition: transform .12s ease-out; -webkit-tap-highlight-color: transparent; }
+.bt:hover { --im: url(../img/ui/placa_mouse.png); transform: translateY(-2px); }
+.bt:active { transform: translateY(1px); }
+.bt.ouro { --im: url(../img/ui/ouro.png); color: #381203; }
+.bt.ouro:hover { --im: url(../img/ui/ouro_mouse.png); }
+.bt.verde { --im: url(../img/ui/verde.png); color: #eafff0; } .bt.verde:hover { --im: url(../img/ui/verde_mouse.png); }
+.bt[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+.painel { position: relative; isolation: isolate; padding: clamp(1.25rem, 3vw, 2.25rem); }
+.painel::before { content: ""; position: absolute; inset: 0; z-index: -1; border: calc(var(--u) * 10) solid transparent; border-image: url(../img/ui/painel.png) 60 fill / calc(var(--u) * 10) stretch; image-rendering: pixelated; }
+
+/* ---------- barra do topo ---------- */
+.top { position: fixed; inset: 0 0 auto; z-index: 30; padding-top: env(safe-area-inset-top, 0px); transition: background .25s; }
+.top::before { content: ""; position: absolute; inset: 0 0 -2.5rem; z-index: -1; background: linear-gradient(rgba(5, 7, 28, .82), rgba(5, 7, 28, 0)); pointer-events: none; transition: opacity .25s; }
+.top.cheio { background: rgba(9, 11, 40, .94); box-shadow: 0 2px 0 #2c1b66; } .top.cheio::before { opacity: 0; }
+.top .barra { display: flex; align-items: center; gap: .75rem; height: var(--topo-h); max-width: 88rem; margin-inline: auto; padding-inline: var(--lado); }
+.brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; color: var(--texto); text-decoration: none; font: 400 1.75rem/1 var(--f-t); white-space: nowrap; }
+.brand img { height: 34px; width: auto; }
+
+.sec { position: relative; isolation: isolate; }
+
+/* ---------- topo: o lobby de verdade ---------- */
+.topo { position: relative; min-height: clamp(33rem, 100svh, 62rem); display: grid; overflow: hidden; isolation: isolate; background: #0b1a45; }
+.cena { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.cena picture, .cena img, .cena canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cena img { object-fit: cover; object-position: var(--px, 50%) var(--py, 100%); }
+.cena canvas { opacity: 0; transition: opacity .6s; } .cena.viva canvas { opacity: 1; }
+.cena .part { opacity: 1; pointer-events: none; }
+.topo .cena { inset: -2% 0 0; }
+.topo .cena::after { content: ""; position: absolute; inset: auto 0 0; height: 26%; background: linear-gradient(rgba(7, 10, 34, 0), rgba(7, 10, 34, .78) 72%, var(--noite)); }
+.topo-txt { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; text-align: center; gap: 1rem; padding-top: calc(var(--topo-h) + clamp(1rem, 4.5vh, 3.25rem)); padding-bottom: clamp(1.25rem, 3.5vh, 2.25rem); }
+.topo-oi { display: grid; gap: 1rem; justify-items: center; }
+.topo h1 { font-size: clamp(2.9rem, 1.6rem + 5.4vw, 5.6rem); line-height: .92; color: #fff; text-shadow: 0 4px 0 rgba(9, 14, 60, .65), 0 0 44px rgba(9, 14, 60, .55); max-width: 14ch; }
+.topo .lead { color: #e6ecff; font-weight: 600; text-shadow: 0 1px 10px rgba(6, 12, 50, .8); max-width: 33em; }
+
+/* lista de servidores do Minecraft */
+.srvs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .625rem; width: min(100%, 60rem); grid-row: 3; text-align: left; }
+.srv { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; gap: .25rem .85rem; padding: .6rem .7rem; background: rgba(4, 5, 20, .72); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .10); transition: box-shadow .15s, background .15s; }
+.srv:hover, .srv:focus-within { box-shadow: inset 0 0 0 2px #fff; background: rgba(4, 5, 20, .84); }
+.srv-ic { width: 56px; height: 56px; image-rendering: auto; background: #120a33; }
+.srv-tx { min-width: 0; display: grid; gap: .15rem; }
+.srv-nm { display: flex; align-items: baseline; gap: .5rem; font: 400 1.5rem/1 var(--f-t); color: #fff; white-space: nowrap; } .srv-nm small { font-size: 1.125rem; color: var(--agua); }
+.srv code { font: 600 .8125rem/1.35 var(--f-m); color: #c9cbe6; overflow-wrap: anywhere; user-select: all; }
+.srv-bt { display: grid; gap: .35rem; }
+.srv .bt { min-height: 40px; font-size: 1.25rem; padding-inline: 10px; }
+.status { display: inline-flex; align-items: center; gap: .4rem; font: 700 .8125rem/1.2 var(--f-c); color: #a9a7cc; }
+.sinal { display: inline-grid; grid-template-columns: repeat(5, 3px); gap: 1px; align-items: end; height: 11px; } .sinal i { background: #5b5a78; height: calc(3px + var(--i) * 2px); }
+.status[data-state="on"] .sinal i { background: #5bf06a; } .status[data-state="on"] { color: #d3f7d8; }
+.status[data-state="off"] { color: var(--vermelho); } .status[data-state="off"] .sinal i:first-child { background: #ff4d55; }
+.status[data-state="maint"] { color: var(--ambar); } .status[data-state="maint"] .sinal i:nth-child(-n+3) { background: var(--ambar); }
+@media (max-width: 47.99rem) {
+  :root { --topo-h: 3.5rem; }
+  .brand { font-size: 1.5rem; min-width: 0; overflow: hidden; } .brand img { height: 28px; }
+  .topo { min-height: max(100svh, 46rem); }
+  .topo-txt { padding-top: calc(var(--topo-h) + 1.25rem + env(safe-area-inset-top, 0px)); padding-bottom: 1rem; } .topo-oi { gap: .75rem; }
+  .srvs { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .srv { grid-template-columns: 44px minmax(0, 1fr) auto; gap: .15rem .65rem; padding: .55rem .6rem .6rem; } .srv-ic { width: 44px; height: 44px; grid-row: 1 / span 2; } .srv-tx { display: contents; } .srv-nm { font-size: 1.375rem; align-self: end; } .srv .status { grid-column: 2; align-self: start; } .srv > .bt { grid-column: 3; grid-row: 1 / span 2; }
+  .srv code { grid-column: 1 / -1; grid-row: 3; font-size: .8125rem; margin-top: .3rem; } .srv .bt { font-size: 1.1875rem; padding-inline: 8px; min-height: 42px; }
+}
+
+/* ---------- menu do jogo (botão Menu) e navegação ---------- */
+.top .barra > .nav { display: none; gap: .25rem; } .top .barra > .nav a { position: relative; padding: .5rem .7rem; font: 400 1.375rem/1 var(--f-t); color: #ded5ff; text-decoration: none; white-space: nowrap; }
+.top .barra > .nav a:hover { color: #fff; } .top .barra > .nav a[aria-current="page"] { color: var(--ouro); } .top .barra > .nav a[aria-current="page"]::after { content: ""; position: absolute; left: .7rem; right: .7rem; bottom: .05rem; height: 3px; background: var(--ouro); }
+@media (min-width: 64rem) { .top .barra > .nav { display: flex; } } .nav-cheia .top .barra > .nav { display: none; }
+dialog { color: var(--texto); } dialog::backdrop { background: rgba(5, 4, 20, .72); }
+.menu-jogo { width: min(100% - 24px, 41rem); max-height: calc(100dvh - 24px); margin: auto; padding: 1.35rem 1.35rem 1.5rem; border: 20px solid transparent; border-image: url(../img/ui/painel.png) 60 fill / 20px stretch; image-rendering: pixelated; background: none; overflow: auto; overscroll-behavior: contain; }
+.menu-jogo[open] { display: grid; gap: 1rem; animation: abre .16s ease-out; } @keyframes abre { from { opacity: 0; scale: .96; } }
+.mj-topo { display: flex; align-items: center; justify-content: space-between; } .mj-topo h2 { font-size: 2.125rem; color: var(--ouro); }
+.mj-x { width: 44px; height: 44px; border: 6px solid transparent; border-image: url(../img/ui/vermelho.png) 18 fill / 6px stretch; image-rendering: pixelated; background: none; color: #fff; font: 700 1rem/1 var(--f-c); cursor: pointer; padding: 0 0 2px; } .mj-x:hover { border-image-source: url(../img/ui/vermelho_mouse.png); }
+.mj-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.25rem, 1fr)); gap: .625rem; }
+.mj-grade a { position: relative; isolation: isolate; display: grid; justify-items: center; align-content: center; gap: .35rem; min-height: 7.4rem; padding: .85rem .4rem .8rem; color: #fff; font: 400 1.3125rem/1 var(--f-t); text-align: center; text-decoration: none; text-shadow: 0 2px 0 rgba(12, 5, 40, .85); }
+.mj-grade a::before { content: ""; position: absolute; inset: 4px; z-index: -1; background: linear-gradient(rgba(13, 6, 44, .12), rgba(13, 6, 44, .58)), url(../img/ui/f_roxo.png) 50% 40% / cover; image-rendering: pixelated; } .mj-grade a:nth-child(4n+2)::before { background-image: linear-gradient(rgba(13, 6, 44, .12), rgba(13, 6, 44, .58)), url(../img/ui/f_azul.png); } .mj-grade a:nth-child(4n+3)::before { background-image: linear-gradient(rgba(13, 6, 44, .12), rgba(13, 6, 44, .58)), url(../img/ui/f_rosa.png); } .mj-grade a:nth-child(4n)::before { background-image: linear-gradient(rgba(13, 6, 44, .12), rgba(13, 6, 44, .58)), url(../img/ui/f_verde.png); }
+.mj-grade a::after { content: ""; position: absolute; inset: 0; border: 8px solid transparent; border-image: url(../img/ui/moldura.png) 24 / 8px stretch; image-rendering: pixelated; pointer-events: none; } .mj-grade a:hover::after, .mj-grade a[aria-current="page"]::after { border-image-source: url(../img/ui/moldura_on.png); }
+.mj-grade img { width: 58px; height: 58px; image-rendering: auto; transition: scale .16s cubic-bezier(.3, 1.6, .5, 1); } .mj-grade a:hover img { scale: 1.12; }
+.toast { position: fixed; z-index: 90; left: 50%; bottom: max(1.25rem, env(safe-area-inset-bottom, 0px)); translate: -50% 0; padding: .5rem 1.25rem .7rem; border: 8px solid transparent; border-image: url(../img/ui/conquista.png) 24 fill / 8px stretch; image-rendering: pixelated; font: 400 1.375rem/1 var(--f-t); color: #fff; animation: toast .2s ease-out; } @keyframes toast { from { translate: -50% 20px; opacity: 0; } }
+@media (max-width: 47.99rem) { .menu-jogo { padding: .5rem .35rem .6rem; border-width: 16px; border-image-width: 16px; } .mj-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; } .mj-grade a { min-height: 6.6rem; font-size: clamp(.8125rem, 4.2vw, 1.1875rem); } .mj-grade img { width: 48px; height: 48px; } .top .barra { gap: .5rem; } .top .bt { padding-inline: 8px; font-size: 1.25rem; min-height: 42px; } }
+@media (max-width: 21.5rem) { .brand span { display: none; } }
+@media (min-width: 48rem) and (max-width: 63.99rem) { /* tablet: o endereço ocupa a linha de baixo inteira */
+  .srv { grid-template-columns: 44px minmax(0, 1fr) auto; gap: .15rem .65rem; } .srv-ic { width: 44px; height: 44px; grid-row: 1 / span 2; } .srv-tx { display: contents; } .srv-nm { align-self: end; } .srv .status { grid-column: 2; align-self: start; } .srv > .bt { grid-column: 3; grid-row: 1 / span 2; } .srv code { grid-column: 1 / -1; grid-row: 3; margin-top: .3rem; }
+}
+@media (min-width: 48rem) and (max-height: 51rem) { /* janela baixa (notebook, celular deitado): o título numa linha só, para o texto não passar por cima da logo */
+  .topo-txt { padding-top: calc(var(--topo-h) + clamp(.5rem, 2.4vh, 1.25rem)); } .topo-oi { gap: .6rem; } .topo h1 { max-width: none; font-size: clamp(2.6rem, 5vw, 4.5rem); }
+}
