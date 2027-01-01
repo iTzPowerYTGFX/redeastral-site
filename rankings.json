@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T11:42:57Z",
+  "atualizado": "2027-01-01T12:12:57Z",
   "mes": {"id": "2027-01", "nome": "Janeiro de 2027", "inicio": "2027-01-01T03:00:00Z", "fim": "2027-02-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-12", "nome": "Dezembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 7671, "premio": "VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH"}, {"nome": "TagaYato_", "valor": 5331, "premio": "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH"}, {"nome": "_Flos7304", "valor": 3298, "premio": "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH"}, {"nome": "_MitKan22", "valor": 2821, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "iTsuki_Reality", "valor": 1860, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_Maya06908", "valor": 1052, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_TagaYato5234", "valor": 606, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_Jpzin001", "valor": 569, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_HICO2006", "valor": 316, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_Kroven_1611", "valor": 158, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}]},
@@ -44,7 +44,7 @@
       {"nome": "Shen_Kaizhang", "valor": 3974}
      ],
      "mes": [
-      {"nome": "iTsuki_Reality", "valor": 64},
+      {"nome": "iTsuki_Reality", "valor": 86},
       {"nome": "DullLucasdeolro", "valor": 12}
      ],
      "premios": ["VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH", "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH", "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -256,11 +256,11 @@
       {"nome": "_Jpzin001", "valor": 280},
       {"nome": "_MitKan22", "valor": 200},
       {"nome": "_Flos7304", "valor": 176},
+      {"nome": "iTsuki_Reality", "valor": 100},
       {"nome": "_Heisenberg22194", "valor": 34},
       {"nome": "TagaYato_", "valor": 29},
       {"nome": "_Kroven_1611", "valor": 28},
       {"nome": "_Foxyismyname553", "valor": 15},
-      {"nome": "iTsuki_Reality", "valor": 15},
       {"nome": "_Sayko_ax", "valor": 4}
      ],
      "mes": [
