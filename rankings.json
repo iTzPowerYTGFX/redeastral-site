@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-02T03:53:06Z",
+  "atualizado": "2027-01-02T04:23:07Z",
   "mes": {"id": "2027-01", "nome": "Janeiro de 2027", "inicio": "2027-01-01T03:00:00Z", "fim": "2027-02-01T03:00:00Z", "premios": true},
   "anterior": {"id": "2026-12", "nome": "Dezembro de 2026", "rankings": [
     {"id": "tempo", "titulo": "Tempo jogado", "jogadores": [{"nome": "DullLucasdeolro", "valor": 7671, "premio": "VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH"}, {"nome": "TagaYato_", "valor": 5331, "premio": "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH"}, {"nome": "_Flos7304", "valor": 3298, "premio": "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH"}, {"nome": "_MitKan22", "valor": 2821, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "iTsuki_Reality", "valor": 1860, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_Maya06908", "valor": 1052, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_TagaYato5234", "valor": 606, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_Jpzin001", "valor": 569, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_HICO2006", "valor": 316, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}, {"nome": "_Kroven_1611", "valor": 158, "premio": "$ 50.000 | Chave Normal x1 | 5 Moedas WH"}]},
@@ -33,7 +33,7 @@
     {"id": "tempo", "titulo": "Tempo jogado", "formato": "tempo",
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 38405},
-      {"nome": "TagaYato_", "valor": 29411},
+      {"nome": "TagaYato_", "valor": 29432},
       {"nome": "_MitKan22", "valor": 24200},
       {"nome": "_Flos7304", "valor": 19827},
       {"nome": "_Heisenberg22194", "valor": 7799},
@@ -48,9 +48,10 @@
       {"nome": "_Flos7304", "valor": 103},
       {"nome": "iTsuki_Reality", "valor": 86},
       {"nome": "_MitKan22", "valor": 68},
+      {"nome": "_TaylorZinNoa", "valor": 66},
       {"nome": "_xmatheusgmr", "valor": 46},
-      {"nome": "_TaylorZinNoa", "valor": 45},
       {"nome": "_Jpzin001", "valor": 27},
+      {"nome": "TagaYato_", "valor": 21},
       {"nome": "_Kroven_1611", "valor": 4}
      ],
      "premios": ["VIP+ 14 dias | $ 500.000 | Chave Rara x2 | Lucky Block Lendário x1 | 30 Moedas WH", "VIP+ 7 dias | $ 300.000 | Chave Rara x1 | Lucky Block Épico x1 | 20 Moedas WH", "VIP 5 dias | $ 150.000 | Chave Incomum x2 | Lucky Block Raro x1 | 10 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "$ 50.000 | Chave Normal x1 | 5 Moedas WH", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -65,18 +66,18 @@
       {"nome": "_Kroven_1611", "valor": 3198124.46},
       {"nome": "_MitKan22", "valor": 2499474.23},
       {"nome": "_Flos7304", "valor": 1341182.64},
-      {"nome": "TagaYato_", "valor": 1173067.87}
+      {"nome": "TagaYato_", "valor": 1183067.87}
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 226078.38},
-      {"nome": "TagaYato_", "valor": 138760.00},
+      {"nome": "TagaYato_", "valor": 148760.00},
       {"nome": "_MitKan22", "valor": 60360},
       {"nome": "_Jpzin001", "valor": 57130},
       {"nome": "_xmatheusgmr", "valor": 39749.52},
       {"nome": "_Kroven_1611", "valor": 33950},
       {"nome": "_Flos7304", "valor": 27650},
       {"nome": "iTsuki_Reality", "valor": 20480},
-      {"nome": "_TaylorZinNoa", "valor": 11000}
+      {"nome": "_TaylorZinNoa", "valor": 12670}
      ],
      "premios": ["Chave Rara x2 | Boost de XP x2 (3h) | 25 Moedas WH", "Chave Rara x1 | Boost de XP +50% (3h) | 15 Moedas WH", "Chave Incomum x2 | 10 Moedas WH", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "Chave Normal x1", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "rank", "titulo": "Rank", "formato": "nivel", "descricao": "Rank do /rank (AstralSkills).",
@@ -93,7 +94,7 @@
       {"nome": "_Corvus8910", "valor": 87.00, "texto": "Rank 87"}
      ],
      "mes": [
-      {"nome": "_TaylorZinNoa", "valor": 31},
+      {"nome": "_TaylorZinNoa", "valor": 47},
       {"nome": "_Kroven_1611", "valor": 1}
      ],
      "premios": ["$ 400.000 | Chave Rara x2 | Boost de XP x3 (4h) | 25 Moedas WH", "$ 250.000 | Chave Rara x1 | Boost de XP x2 (3h) | 15 Moedas WH", "$ 120.000 | Chave Incomum x2 | Boost de XP +50% (3h)", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "$ 30.000 | Chave Normal x1", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -106,12 +107,12 @@
       {"nome": "_Flos7304", "valor": 42},
       {"nome": "_Jpzin001", "valor": 23},
       {"nome": "_Heisenberg22194", "valor": 13},
-      {"nome": "_TaylorZinNoa", "valor": 11},
+      {"nome": "_TaylorZinNoa", "valor": 13},
       {"nome": "_M_na_voz", "valor": 8},
       {"nome": "_Corvus8910", "valor": 6}
      ],
      "mes": [
-      {"nome": "_TaylorZinNoa", "valor": 11},
+      {"nome": "_TaylorZinNoa", "valor": 13},
       {"nome": "DullLucasdeolro", "valor": 2}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -184,8 +185,8 @@
       {"nome": "_Corvus8910", "valor": 84}
      ],
      "mes": [
-      {"nome": "iTsuki_Reality", "valor": 74},
-      {"nome": "_TaylorZinNoa", "valor": 52}
+      {"nome": "_TaylorZinNoa", "valor": 82},
+      {"nome": "iTsuki_Reality", "valor": 74}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-machados", "titulo": "Machados", "formato": "nivel", "grupo": "Habilidades",
@@ -242,12 +243,12 @@
       {"nome": "_MitKan22", "valor": 150},
       {"nome": "_Maya06908", "valor": 100},
       {"nome": "_Sayko_ax", "valor": 67},
-      {"nome": "_TaylorZinNoa", "valor": 43},
+      {"nome": "_TaylorZinNoa", "valor": 55},
       {"nome": "_HICO2006", "valor": 30},
       {"nome": "_TioDoPave9665", "valor": 26}
      ],
      "mes": [
-      {"nome": "_TaylorZinNoa", "valor": 43},
+      {"nome": "_TaylorZinNoa", "valor": 55},
       {"nome": "iTsuki_Reality", "valor": 1}
      ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -298,13 +299,16 @@
      "jogadores": [
       {"nome": "DullLucasdeolro", "valor": 637},
       {"nome": "_HICO2006", "valor": 24},
+      {"nome": "_TaylorZinNoa", "valor": 7},
       {"nome": "_Maya06908", "valor": 5},
       {"nome": "_Flos7304", "valor": 2},
       {"nome": "_Sayko_ax", "valor": 2},
       {"nome": "DEF4LT021", "valor": 2},
       {"nome": "_TioDoPave9665", "valor": 1}
      ],
-     "mes": [],
+     "mes": [
+      {"nome": "_TaylorZinNoa", "valor": 7}
+     ],
      "premios": ["$ 40.000 | Boost de XP +25% (3h)", "$ 25.000", "$ 15.000", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
     {"id": "hab-forja", "titulo": "Forja", "formato": "nivel", "grupo": "Habilidades",
      "jogadores": [
@@ -344,7 +348,7 @@
      ],
      "mes": [
       {"nome": "DullLucasdeolro", "valor": 232},
-      {"nome": "_TaylorZinNoa", "valor": 32},
+      {"nome": "_TaylorZinNoa", "valor": 89},
       {"nome": "iTsuki_Reality", "valor": 2}
      ],
      "premios": ["$ 250.000 | Chave Rara x1 | Lucky Block Épico x1 | 15 Moedas WH", "$ 150.000 | Chave Incomum x2 | 10 Moedas WH", "$ 80.000 | Chave Incomum x1 | 5 Moedas WH", "$ 25.000 | Chave Normal x1", "$ 25.000 | Chave Normal x1", "$ 25.000 | Chave Normal x1", "$ 25.000 | Chave Normal x1", "$ 25.000 | Chave Normal x1", "$ 25.000 | Chave Normal x1", "$ 25.000 | Chave Normal x1", "P:$ 10.000 | Chave Normal x1 | 3 Moedas WH"]},
@@ -377,7 +381,7 @@
       {"nome": "_Maya06908", "valor": 66}
      ],
      "mes": [
-      {"nome": "_TaylorZinNoa", "valor": 17},
+      {"nome": "_TaylorZinNoa", "valor": 30},
       {"nome": "_xmatheusgmr", "valor": 5},
       {"nome": "iTsuki_Reality", "valor": 1}
      ],
